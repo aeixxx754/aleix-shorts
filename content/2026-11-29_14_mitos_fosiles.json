@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de fósiles y dinosaurios",
+ "formato": "vof",
+ "episodio": 28,
+ "hook_emoji": "🦴",
+ "cat": "EDUCATION",
+ "estilo_gancho": "reto",
+ "tendencia": "Dinosaurios: titanosaurio gigante de Lleida (29/11/2026)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #28 ¿Cuánto sabes de fósiles? 🦴",
+ "clips": [
+  "fossil close up",
+  "ammonite fossil macro",
+  "rock layers desert",
+  "amber stone macro",
+  "fern forest"
+ ],
+ "es": {
+  "hook": [
+   "¿CREES ESTO DE LOS FÓSILES?",
+   "¿cuántas aciertas?"
+  ],
+  "facts": [
+   [
+    "🦴",
+    "A los dinosaurios los estudian los arqueólogos",
+    false,
+    "Los estudian los paleontólogos"
+   ],
+   [
+    "💩",
+    "Hay cacas de animales convertidas en piedra",
+    true,
+    "Se llaman coprolitos y revelan qué comían"
+   ],
+   [
+    "🧬",
+    "Se ha sacado ADN de dinosaurio del ámbar",
+    false,
+    "El ADN no aguanta tantos millones de años"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Sabes de fósiles?",
+   [
+    "Los arqueólogos estudian dinosaurios.",
+    "¡Falso! Los paleontólogos."
+   ],
+   [
+    "Existen cacas de piedra.",
+    "¡Verdadero! Son coprolitos."
+   ],
+   [
+    "Del ámbar salió ADN de dinosaurio.",
+    "¡Falso! No aguanta."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #28 Fósiles y dinosaurios 🦕",
+  "descripcion": "¿Cuánto sabes de fósiles y dinosaurios? Tres preguntas rápidas. 🦴\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #dinosaurios #fósiles",
+  "tags": [
+   "fósiles",
+   "dinosaurios",
+   "paleontología",
+   "verdadero o falso",
+   "curiosidades de dinosaurios",
+   "sabías que"
+  ]
+ }
+}

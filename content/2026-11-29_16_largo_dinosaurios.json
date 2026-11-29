@@ -1,0 +1,152 @@
+{
+ "tipo": "largo",
+ "tema": "¿Cuál fue el dinosaurio más grande? 10 gigantes",
+ "hook_emoji": "🦕",
+ "cat": "EDUCATION",
+ "tendencia": "Dinosaurios: titanosaurio gigante de Lleida (29/11/2026)",
+ "es": {
+  "miniatura": {
+   "colores": [
+    "#FF6D00",
+    "#6A1B9A"
+   ],
+   "composicion": "emoji-derecha",
+   "emoji": "🦕",
+   "etiqueta": "TOP 10",
+   "texto": "¡CUELLO DE 15 METROS!"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#00C853",
+     "#00695C"
+    ],
+    "composicion": "emoji-izquierda",
+    "emoji": "🦴",
+    "etiqueta": "¿REAL?",
+    "texto": "¿TAN GRANDES ERAN?"
+   },
+   {
+    "colores": [
+     "#FFC400",
+     "#E53935"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "📏",
+    "etiqueta": "",
+    "texto": "MÁS LARGO QUE UN BUS"
+   }
+  ],
+  "intro": {
+   "clip": "",
+   "emoji": "🦕",
+   "texto": [
+    "10 DINOSAURIOS GIGANTES",
+    "¿cuál fue el más grande?"
+   ],
+   "voz": "¿Te imaginas un animal con un cuello más largo que un autobús? Existió, y no era el único gigante. Hoy vas a conocer diez dinosaurios enormes, con medidas calculadas por los científicos. Quédate hasta el final, porque el número uno es uno de los más grandes que se conocen."
+  },
+  "items": [
+   {
+    "clip": "",
+    "emoji": "🦖",
+    "numero": 10,
+    "texto": "Su mayor esqueleto pasa de los 12 metros de largo.",
+    "titulo": "El Tyrannosaurus rex",
+    "voz": "Número 10: el Tyrannosaurus rex, el más famoso de todos. Su esqueleto más grande y completo, expuesto en un museo de Chicago, mide más de 12 metros de largo y unos 4 metros de alto en la cadera. Es tan largo como un autobús, y aun así abre nuestra lista, porque los gigantes de verdad comían plantas."
+   },
+   {
+    "clip": "",
+    "emoji": "🦴",
+    "numero": 9,
+    "texto": "Un cazador de unos 13 metros que vivió en Argentina.",
+    "titulo": "El Giganotosaurus",
+    "voz": "Número 9: el Giganotosaurus, un cazador que vivió en lo que hoy es Argentina. Se calcula que medía unos 13 metros y pesaba cerca de 7 toneladas, como un elefante africano muy grande. Solo se ha encontrado una parte de su esqueleto, así que las medidas son estimaciones. Es de los mayores dinosaurios carnívoros conocidos."
+   },
+   {
+    "clip": "",
+    "emoji": "🦆",
+    "numero": 8,
+    "texto": "Un «pico de pato» de China con un cráneo de 1,6 metros.",
+    "titulo": "El Shantungosaurus",
+    "voz": "Número 8: el Shantungosaurus, de China. Era un dinosaurio de los llamados «pico de pato», porque su hocico era ancho y plano. Medía unos 15 metros y solo comía plantas. Lo más llamativo es su cabeza: el cráneo pasaba de 1,6 metros. Es decir, era más largo que la altura de muchos niños de 10 años."
+   },
+   {
+    "clip": "",
+    "emoji": "🦒",
+    "numero": 7,
+    "texto": "Su cabeza llegaba a unos 13 metros del suelo.",
+    "titulo": "El Brachiosaurus",
+    "voz": "Número 7: el Brachiosaurus. Su truco estaba en la forma del cuerpo: las patas delanteras eran más largas que las traseras, y su espalda bajaba hacia la cola, como en una jirafa. Gracias a eso y a su cuello, podía levantar la cabeza hasta unos 13 metros del suelo. Es como asomarse a un cuarto piso. Así llegaba a hojas muy altas."
+   },
+   {
+    "clip": "",
+    "emoji": "🌀",
+    "numero": 6,
+    "texto": "Vértebras del cuello de más de 1 metro cada una.",
+    "titulo": "El Sauroposeidon",
+    "voz": "Número 6: el Sauroposeidon, encontrado en Estados Unidos. Su nombre recuerda a Poseidón, el dios griego del mar y los terremotos. Se hizo famoso por unos huesos de su cuello que son enormes: cada vértebra pasaba de 1 metro. Por dentro tenían muchos huecos con aire, así que pesaban mucho menos de lo que parece."
+   },
+   {
+    "clip": "",
+    "emoji": "💪",
+    "numero": 5,
+    "texto": "Unos 26 metros, y se conoce buena parte de su esqueleto.",
+    "titulo": "El Dreadnoughtus",
+    "voz": "Número 5: el Dreadnoughtus, de Argentina. Su nombre significa algo así como «el que no teme a nada», y con unos 26 metros se entiende. Lo especial es que se ha encontrado cerca de la mitad de su esqueleto. En un gigante de este tamaño es muy raro, y ayuda a los científicos a estudiar cómo era su cuerpo."
+   },
+   {
+    "clip": "",
+    "emoji": "📏",
+    "numero": 4,
+    "texto": "Unos 26 metros de largo y «solo» unas 15 toneladas.",
+    "titulo": "El Diplodocus",
+    "voz": "Número 4: el Diplodocus, de Norteamérica. Medía unos 26 metros, más que dos autobuses en fila, pero pesaba «solo» unas 15 toneladas, poco para su tamaño. ¿El secreto? Buena parte de su longitud eran un cuello muy largo y una cola larguísima y fina. Era un gigante estirado que se alimentaba de plantas."
+   },
+   {
+    "clip": "",
+    "emoji": "🇪🇸",
+    "numero": 3,
+    "texto": "Turiasaurus: calculado en unos 30 metros y 40 toneladas.",
+    "titulo": "El gigante de Teruel",
+    "voz": "Número 3: el Turiasaurus, el gigante de Teruel, en España. Sus huesos aparecieron en el pueblo de Riodeva. Los primeros cálculos le dieron unos 30 metros de largo y más de 40 toneladas, tanto como varios elefantes juntos. Por eso se presentó como uno de los dinosaurios más grandes encontrados en Europa. ¡Y comía plantas!"
+   },
+   {
+    "clip": "",
+    "emoji": "🦕",
+    "numero": 2,
+    "texto": "Un cuello de unos 15 metros: más largo que un autobús.",
+    "titulo": "El Mamenchisaurus",
+    "voz": "Número 2: el Mamenchisaurus, de China. Tiene uno de los récords más increíbles: se calcula que su cuello medía unos 15 metros. Es más largo que un autobús y unas 6 veces el cuello de una jirafa. Para poder moverlo, sus vértebras estaban llenas de aire y eran muy ligeras. Quizá así comía muchas plantas sin apenas caminar."
+   },
+   {
+    "clip": "",
+    "emoji": "👑",
+    "numero": 1,
+    "texto": "Unos 35 metros y 70 toneladas: un titán de Argentina.",
+    "titulo": "El Argentinosaurus",
+    "voz": "Número 1: el Argentinosaurus. Este titanosaurio de Argentina es uno de los grandes candidatos a dinosaurio más grande conocido. Se calcula que medía unos 35 metros y pesaba cerca de 70 toneladas, como unos 10 elefantes africanos. Solo se han hallado algunos huesos, y una de sus vértebras es más alta que muchos niños."
+   }
+  ],
+  "outro": {
+   "texto": [
+    "¿Cuál es tu gigante favorito?",
+    "Comenta su número"
+   ],
+   "voz": "¿Cuál de estos gigantes te ha dejado con la boca abierta? Comenta su número y suscríbete para descubrir más datos curiosos."
+  },
+  "tags": [
+   "dinosaurio más grande del mundo",
+   "dinosaurios gigantes",
+   "dinosaurios",
+   "titanosaurio",
+   "paleontología",
+   "top 10 dinosaurios",
+   "datos curiosos",
+   "sabías que"
+  ],
+  "primer_comentario": "¿Cuál te sorprendió más? Comenta su número 👇",
+  "descripcion": "¿Cuál fue el dinosaurio más grande? Recorremos 10 dinosaurios gigantes, desde el Tyrannosaurus rex hasta un cuello de unos 15 metros, con un número uno que tendrás que descubrir. Las medidas son estimaciones de los científicos.\nSuscríbete para más datos curiosos\n\nCapítulos:\n0:00 Intro\n0:18 #10 El Tyrannosaurus rex\n0:41 #9 El Giganotosaurus\n1:04 #8 El Shantungosaurus\n1:28 #7 El Brachiosaurus\n1:53 #6 El Sauroposeidon\n2:16 #5 El Dreadnoughtus\n2:39 #4 El Diplodocus\n3:02 #3 El gigante de Teruel\n3:26 #2 El Mamenchisaurus\n3:51 #1 El Argentinosaurus\n4:15 Final\n\n#dinosaurios #paleontología #fósiles #datoscuriosos",
+  "titulo": "¿Cuál fue el dinosaurio más grande? 10 gigantes 🦕"
+ }
+}
