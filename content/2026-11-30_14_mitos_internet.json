@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de internet",
+ "formato": "vof",
+ "episodio": 29,
+ "hook_emoji": "💻",
+ "cat": "EDUCATION",
+ "estilo_gancho": "reto",
+ "tendencia": "Ciberlunes y Día de la Seguridad Informática (30/11/2026)",
+ "primer_comentario": "¿Cuántas acertaste: 0, 1, 2 o 3? 💻",
+ "prueba_titulo": "¿El modo incógnito te oculta? Verdadero o falso #29 💻",
+ "clips": [
+  "laptop screen close up",
+  "fiber optic lights",
+  "computer keyboard dark",
+  "coffee pot",
+  "server room lights"
+ ],
+ "es": {
+  "hook": [
+   "¿CAES EN ESTOS MITOS DE INTERNET?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🌐",
+    "Internet y la web son lo mismo",
+    false,
+    "La web es un servicio que usa internet"
+   ],
+   [
+    "🔒",
+    "En modo incógnito nadie puede ver lo que haces",
+    false,
+    "No guarda historial, pero no te oculta"
+   ],
+   [
+    "☕",
+    "La primera cámara web vigilaba una cafetera",
+    true,
+    "En la Universidad de Cambridge, en 1991"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Caes en estos?",
+   [
+    "Internet y la web, lo mismo.",
+    "¡Falso! Son distintos."
+   ],
+   [
+    "En incógnito nadie te ve.",
+    "¡Falso! No oculta."
+   ],
+   [
+    "La primera cámara web miraba café.",
+    "¡Verdadero! Una cafetera."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #29 Mitos de internet 💻",
+  "descripcion": "Mitos de internet para el ciberlunes: la web, el modo incógnito y la primera cámara web. ¿Aciertas las 3? 💻\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #internet #SeguridadInformática",
+  "tags": [
+   "mitos de internet",
+   "modo incógnito",
+   "internet y la web",
+   "verdadero o falso",
+   "seguridad informática",
+   "sabías que"
+  ]
+ }
+}

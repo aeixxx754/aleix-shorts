@@ -1,0 +1,64 @@
+{
+ "tema": "Los cables submarinos de internet",
+ "formato": "datos",
+ "hook_emoji": "🌊",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "estilo_gancho": "pregunta-tu",
+ "tendencia": "Internet (ciberlunes, 30/11/2026)",
+ "primer_comentario": "¿Sabías que internet cruza bajo el mar? Comenta SÍ o NO 🌊",
+ "prueba_titulo": "Cables submarinos: así cruza internet el océano 🌊",
+ "clips": [
+  "ocean surface aerial",
+  "underwater deep blue",
+  "garden hose close up",
+  "earth from space",
+  "fiber optic cable"
+ ],
+ "es": {
+  "hook": [
+   "¿SABES POR DÓNDE VA TU MENSAJE?",
+   "viaja por debajo del mar"
+  ],
+  "facts": [
+   [
+    "🌊",
+    "Entre países, internet",
+    "VA BAJO EL MAR",
+    "cerca del 99 % del tráfico"
+   ],
+   [
+    "🧵",
+    "En alta mar, el cable es",
+    "COMO UNA MANGUERA",
+    "de unos 2,5 cm de grosor"
+   ],
+   [
+    "🌍",
+    "Juntos darían",
+    "MÁS DE 30 VUELTAS",
+    "a la Tierra entera"
+   ]
+  ],
+  "outro": [
+   "¿Cuál no sabías?",
+   "Comenta SÍ si lo sabías"
+  ],
+  "voz": [
+   "¿Dónde va tu mensaje?",
+   "Casi todo el tráfico entre países va bajo el mar.",
+   "En alta mar, el cable es como una manguera.",
+   "Juntos, darían más de 30 vueltas a la Tierra.",
+   "¿Cuál no sabías?"
+  ],
+  "titulo": "¿Por dónde viaja internet? Cables bajo el mar 🌊",
+  "descripcion": "Cables submarinos de internet: por ellos van casi todos los datos que viajan entre continentes. 🌊\nSuscríbete para datos nuevos cada día\n\n#Shorts #internet #CablesSubmarinos #DatosCuriosos",
+  "tags": [
+   "cables submarinos",
+   "cómo funciona internet",
+   "internet bajo el mar",
+   "curiosidades de tecnología",
+   "sabías que",
+   "datos curiosos"
+  ]
+ }
+}
