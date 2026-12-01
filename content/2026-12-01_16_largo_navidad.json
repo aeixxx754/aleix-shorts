@@ -1,0 +1,152 @@
+{
+ "tipo": "largo",
+ "tema": "Curiosidades de Navidad: ¿conoces estas 10?",
+ "hook_emoji": "🎄",
+ "cat": "EDUCATION",
+ "tendencia": "Navidad: arranca diciembre, árbol y adornos (1/12/2026)",
+ "es": {
+  "miniatura": {
+   "colores": [
+    "#E53935",
+    "#00897B"
+   ],
+   "composicion": "emoji-izquierda",
+   "emoji": "🎄",
+   "etiqueta": "¿REAL?",
+   "texto": "¿NAVIDAD EN SEPTIEMBRE?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#1E3A8A",
+     "#FFB300"
+    ],
+    "composicion": "emoji-derecha",
+    "emoji": "⛰️",
+    "etiqueta": "TOP 10",
+    "texto": "¿ÁRBOL DE 600 METROS?"
+   },
+   {
+    "colores": [
+     "#6A1B9A",
+     "#FF6D00"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "📚",
+    "etiqueta": "",
+    "texto": "¡LIBROS EN NOCHEBUENA!"
+   }
+  ],
+  "intro": {
+   "clip": "christmas lights bokeh",
+   "emoji": "🎄",
+   "texto": [
+    "10 CURIOSIDADES DE NAVIDAD",
+    "¿cuántas conocías?"
+   ],
+   "voz": "¿Crees que lo sabes todo sobre la Navidad? Hay un país donde empieza en septiembre, un árbol tan grande que ocupa una montaña y regalos que se disfrutan leyendo. Hoy vas a descubrir diez curiosidades reales. Quédate hasta el final, porque el número uno es el que menos te esperas."
+  },
+  "items": [
+   {
+    "clip": "mistletoe",
+    "emoji": "🌿",
+    "numero": 10,
+    "texto": "Fabrica parte de su alimento y el resto lo saca de un árbol.",
+    "titulo": "El muérdago",
+    "voz": "Número 10: el muérdago, esa ramita con bolitas que muchos usan como adorno. En la naturaleza vive subido a las ramas de los árboles. Fabrica parte de su alimento, pero además les toma agua y nutrientes. Sus bayas son pequeñas y pegajosas, y los pájaros ayudan a repartir las semillas. Es como un invitado que se queda a vivir y come de tu nevera."
+   },
+   {
+    "clip": "nutcracker figurine christmas",
+    "emoji": "🩰",
+    "numero": 9,
+    "texto": "Se estrenó en 1892 y a muchos críticos no les gustó.",
+    "titulo": "El cascanueces",
+    "voz": "Número 9: El cascanueces, uno de los ballets más famosos de la Navidad. Se estrenó en diciembre de 1892 en San Petersburgo, en Rusia, y a muchos críticos no les convenció. Uno lamentó que se gastara tanta buena música en semejante tontería. Pasaron muchos años hasta que se volvió una tradición navideña. ¡Menos mal que tuvo una segunda oportunidad!"
+   },
+   {
+    "clip": "vintage christmas card",
+    "emoji": "💌",
+    "numero": 8,
+    "texto": "Primera tirada, en 1843: 1.000 tarjetas a un chelín cada una.",
+    "titulo": "La primera tarjeta",
+    "voz": "Número 8: la primera tarjeta de Navidad que se puso a la venta. Apareció en Inglaterra en 1843, y en la primera tirada se imprimieron 1.000 copias. Cada una costaba un chelín, un precio bastante alto para la época. En 1977 se hizo un recuento y solo se conocían 21. En 2001, una de ellas se subastó por 22.500 libras."
+   },
+   {
+    "clip": "glass christmas baubles",
+    "emoji": "🔮",
+    "numero": 7,
+    "texto": "En 1847, un artesano alemán imitó frutas y nueces en vidrio.",
+    "titulo": "Adornos de vidrio",
+    "voz": "Número 7: los adornos de vidrio no empezaron siendo solo bolas. En Lauscha, un pueblo de Alemania, ya soplaban vidrio desde 1597. Hacia 1847, un artesano de allí empezó a hacer adornos navideños con forma de frutas y nueces. Con los años se perfeccionó la técnica, y a partir de 1867 ya se soplaban bolas finísimas. ¡Brillantes y ligeras!"
+   },
+   {
+    "clip": "spruce tree snow forest",
+    "emoji": "🌲",
+    "numero": 6,
+    "texto": "Desde 1947, Oslo regala cada año un gran abeto a Londres.",
+    "titulo": "Un abeto de regalo",
+    "voz": "Número 6: un árbol que viaja de un país a otro. Desde 1947, la ciudad noruega de Oslo regala cada año a Londres un abeto como muestra de agradecimiento. Este año mide 21 metros, como un edificio de unos 6 pisos, y se enciende el 3 de diciembre. Cuando acaban las fiestas, se tritura y sirve para cuidar jardines."
+   },
+   {
+    "clip": "acoustic guitar close up",
+    "emoji": "🎶",
+    "numero": 5,
+    "texto": "En 1818 se estrenó con guitarra: el órgano estaba en arreglo.",
+    "titulo": "Noche de paz",
+    "voz": "Número 5: Noche de paz, uno de los villancicos más famosos. Se estrenó en la Nochebuena de 1818, en un pequeño pueblo de Austria. Aquella primera vez no sonó con órgano, porque lo estaban reparando, así que se tocó con guitarra. La letra estaba en alemán. Hoy aquella canción sencilla se canta en unos 300 idiomas y dialectos."
+   },
+   {
+    "clip": "star lantern night",
+    "emoji": "🏮",
+    "numero": 4,
+    "texto": "En Filipinas, la temporada empieza el 1 de septiembre.",
+    "titulo": "Navidad en septiembre",
+    "voz": "Número 4: en Filipinas, la Navidad empieza muchísimo antes que en otros sitios. La temporada arranca el 1 de septiembre, con los meses que terminan en «bre», y dura hasta el primer domingo de enero. Uno de sus símbolos es el parol, un farol que recuerda a una estrella. Hasta hay un festival de faroles gigantes. ¡Cuatro meses de fiesta!"
+   },
+   {
+    "clip": "books christmas lights cozy",
+    "emoji": "📚",
+    "numero": 3,
+    "texto": "En Islandia se regalan libros y se leen esa misma noche.",
+    "titulo": "Libros en Nochebuena",
+    "voz": "Número 3: en Islandia, un libro es un regalo muy especial en Navidad. La costumbre es entregarlo en Nochebuena y pasar el resto de la noche leyendo. Hasta tiene nombre: la inundación de libros. En otoño se reparte gratis un catálogo con las novedades para ir eligiendo. Imagina el plan: una manta, silencio y una historia recién estrenada."
+   },
+   {
+    "clip": "christmas lights mountain night",
+    "emoji": "⛰️",
+    "numero": 2,
+    "texto": "En Gubbio (Italia), un árbol de luces de más de 600 metros.",
+    "titulo": "El árbol de una montaña",
+    "voz": "Número 2: en Gubbio, Italia, cada diciembre aparece un árbol de Navidad gigantesco en el monte Ingino. No es un árbol de verdad: es un dibujo hecho con luces sobre la ladera. Mide más de 600 metros de alto, como unos 6 campos de fútbol puestos en fila. Se enciende desde 1981, y en 1991 entró en el libro de los récords."
+   },
+   {
+    "clip": "earth from space orbit",
+    "emoji": "🚀",
+    "numero": 1,
+    "texto": "En 1965 sonó «Navidad, Navidad» con armónica y cascabeles.",
+    "titulo": "Un villancico en el espacio",
+    "voz": "Número 1: lo primero que se tocó con instrumentos en el espacio fue un villancico. En diciembre de 1965, dos astronautas interpretaron «Navidad, Navidad» con una armónica diminuta, de solo cuatro agujeros, y unos cascabeles. Antes, en broma, avisaron por radio de que veían un objeto volador con un traje rojo. Hoy la armónica se guarda en un museo."
+   }
+  ],
+  "outro": {
+   "texto": [
+    "¿Cuál no conocías?",
+    "Comenta su número"
+   ],
+   "voz": "¿Cuál de estas curiosidades de Navidad no conocías? Comenta su número y suscríbete para descubrir más datos curiosos."
+  },
+  "tags": [
+   "curiosidades de navidad",
+   "navidad en el mundo",
+   "datos curiosos de navidad",
+   "tradiciones de navidad",
+   "origen de la navidad",
+   "top 10 navidad",
+   "datos curiosos",
+   "sabías que"
+  ],
+  "primer_comentario": "¿Cuál no conocías? Comenta su número 👇",
+  "descripcion": "Curiosidades de Navidad: países que la celebran de formas sorprendentes, adornos con historia, canciones famosas y un número uno que tendrás que descubrir.\nSuscríbete para más datos curiosos\n\n#Navidad #curiosidades #datoscuriosos #sabíasque",
+  "titulo": "Curiosidades de Navidad: ¿conoces estas 10? 🎄"
+ }
+}

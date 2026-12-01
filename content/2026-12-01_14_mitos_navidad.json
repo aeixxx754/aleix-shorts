@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de la Navidad",
+ "formato": "vof",
+ "episodio": 30,
+ "hook_emoji": "🎄",
+ "cat": "EDUCATION",
+ "estilo_gancho": "reto",
+ "tendencia": "Navidad: arranca diciembre, árbol y adornos (1/12/2026)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #30 ¿Cuánto sabes de Navidad? 🎄",
+ "clips": [
+  "christmas tree decorations close up",
+  "white feathers macro",
+  "christmas ornament close up",
+  "silver tinsel",
+  "christmas lights bokeh"
+ ],
+ "es": {
+  "hook": [
+   "¿CAES EN ESTOS MITOS NAVIDEÑOS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🪶",
+    "Hubo árboles de Navidad hechos con plumas",
+    true,
+    "Con plumas de ganso, en Alemania, hacia 1880"
+   ],
+   [
+    "🥒",
+    "Colgar un pepinillo en el árbol es tradición alemana",
+    false,
+    "En 2016, el 91 % de los alemanes no la conocía"
+   ],
+   [
+    "✨",
+    "El primer espumillón se hacía con plata de verdad",
+    true,
+    "Hilos de plata, en Alemania, hacia 1600"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Mitos de Navidad?",
+   [
+    "Hubo árboles hechos de plumas.",
+    "¡Verdadero! De ganso."
+   ],
+   [
+    "El pepinillo navideño es alemán.",
+    "¡Falso! Casi desconocido."
+   ],
+   [
+    "El primer espumillón era plata.",
+    "¡Verdadero! Plata auténtica."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #30 Mitos de la Navidad 🎄",
+  "descripcion": "Mitos de la Navidad: tres afirmaciones sobre el árbol y sus adornos, ¿cuántas aciertas? 🎄\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #Navidad #ÁrbolDeNavidad",
+  "tags": [
+   "mitos de navidad",
+   "árbol de navidad",
+   "adornos de navidad",
+   "verdadero o falso",
+   "curiosidades de navidad",
+   "sabías que"
+  ]
+ }
+}
