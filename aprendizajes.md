@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-01
+- Métricas: llegan datos del **27-28/11**. Arriba: escarcha 271, cerdo #23 245, luces de Navidad 174 (primer Short de Navidad), **vof #26 mitos del dinero 171**, franjas del césped 153, armadillo #24 112. Abajo: **vof #27 reglas del fútbol 0**, aceitunas 73, anzuelo del dinero 63 y el vídeo largo del dinero 6. Duración media vista 1-3 s de 15,2 s (7-20 %), más baja que la semana anterior.
+- **Conclusión**: (1) segunda vof que funciona (#26 dinero, 171) tras la #21 (frío): las dos de temas cotidianos y de bolsillo; la de fútbol (#27) se hunde igual → la vof rinde solo con algo que todo el mundo tiene en casa. (2) Los animales bajan de 730-930 a 110-250 con títulos «¿de verdad…?» / «¿se hace bola?»: el título que funciona es un rasgo **sorprendente y visual** («cambia de color», «estornuda sal»). (3) Navidad ya arranca (luces 174): buen momento para el nicho. (4) Vídeos largos siguen en 0-9 y los anzuelos bajan (63).
+- Qué se cambia hoy: plan de Navidad + Antártida mantenido. El animal sale con título de rasgo sorprendente «¿un pez sin sangre roja?» (el de Marco, «¿conoces al pez de hielo?», en `prueba_titulo`). La vof #30 es de un tema de casa (el árbol y sus adornos), como las dos que han funcionado. Anzuelo con título-pregunta visual («¿Un árbol de Navidad en una montaña?»). Idea nueva: primer vídeo largo de **Navidad** (tema de temporada que todo el mundo vive) para ver si el largo despega con algo cotidiano.
+- Verificación: la del plan (revisión de Irene, nota 8) y además: Londonist (abeto de Oslo para Trafalgar Square desde 1947, 21 m en 2026, se enciende el 3/12) y Smithsonian NASM (Gemini 6, dic. 1965: armónica Hohner «Little Lady» de 4 agujeros y cascabeles, «Jingle Bells»; broma de Santa por radio). En el #1 se quitó «de unos 4 centímetros» y «sorprendió a los astronautas de otra nave» (no confirmados) y se puso la broma del objeto con traje rojo (confirmada).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (búsquedas sin titulares nuevos de hoy; lotería de Navidad y elecciones descartadas) → se mantiene el plan. Tendencia por vídeo: 11 h pez de hielo #27 (segunda tendencia: Día de la Antártida), 14 h vof #30 mitos de la Navidad (tendencia), 16 h vídeo largo 10 curiosidades de Navidad (tendencia), 17 h flor de Nochebuena (tendencia), 20 h anzuelo del vídeo largo (tendencia).
+- Créditos ElevenLabs: 73 % (96.265 de 131.000) antes de renderizar, 72 % (94.288) después; se renuevan el 2026-12-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:42 con miniatura), todos con voz y primer comentario.
+
 ## 2026-11-30
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **26/11** (mismas cifras que ayer: superluna 928, pavo 928, zorro ártico 918, iguana marina 870, anzuelo de aves 673; vof #22-#25 en 1-8; vídeos largos 1-9). Menos de 10 Shorts nuevos → sin conclusiones nuevas.
 - Se mantiene lo aprendido: animales con título-pregunta sobre un rasgo sorprendente (730-930) y lo cotidiano/práctico mandan; la vof sigue en 0-10 salvo el #21 (frío); los «día de» y los vídeos largos no rinden.
