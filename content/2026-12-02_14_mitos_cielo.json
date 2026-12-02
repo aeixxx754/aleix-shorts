@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos del cielo de diciembre",
+ "formato": "vof",
+ "episodio": 31,
+ "hook_emoji": "🌠",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia: el cielo de diciembre (Gemínidas, solsticio) · plan del 2/12/2026",
+ "primer_comentario": "¿Cuántas acertaste: 0, 1, 2 o 3? 🌠",
+ "prueba_titulo": "¿Cuál es el día más corto del año? Verdadero o falso #31 🌠",
+ "clips": [
+  "night sky stars",
+  "winter sunset",
+  "sun low horizon winter",
+  "meteor shower night sky",
+  "starry sky mountains"
+ ],
+ "es": {
+  "hook": [
+   "¿CAES EN ESTOS MITOS DEL CIELO?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🌍",
+    "El 21 de diciembre es el día más corto en todo el mundo",
+    false,
+    "En el hemisferio sur es el más largo"
+   ],
+   [
+    "🌅",
+    "La palabra solsticio significa Sol quieto",
+    true,
+    "Del latín sol y sistere: quedarse quieto"
+   ],
+   [
+    "🌠",
+    "Para ver las Gemínidas necesitas un telescopio",
+    false,
+    "Se ven a simple vista, con cielo oscuro"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Caes en estos mitos?",
+   [
+    "Día más corto para todos.",
+    "¡Falso! En el sur, no."
+   ],
+   [
+    "Solsticio significa «Sol quieto».",
+    "¡Verdadero! Del latín."
+   ],
+   [
+    "Gemínidas: necesitas un telescopio.",
+    "¡Falso! A simple vista."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #31 Mitos del cielo de diciembre 🌠",
+  "descripcion": "Mitos del solsticio y de las Gemínidas: ¿cuántos aciertas? 🌠\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #solsticio #Gemínidas",
+  "tags": [
+   "mitos del solsticio",
+   "gemínidas",
+   "cielo de diciembre",
+   "verdadero o falso",
+   "curiosidades del espacio",
+   "sabías que"
+  ]
+ }
+}
