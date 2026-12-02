@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-02
+- Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **28/11** (mismas cifras que ayer; el zorro ártico #22 sube a 937). Menos de 10 Shorts nuevos → sin conclusiones nuevas.
+- Se mantiene lo aprendido: animales con título-pregunta sobre un rasgo sorprendente y visual (730-930); la vof solo rinde con temas que todo el mundo vive; anzuelos 60-180 y vídeos largos en 0-9.
+- Qué se cambia hoy: el plan (cielo de diciembre + frío) se mantiene. El animal pasa a título-pregunta «¿un pájaro que lee las estrellas?» (el de Marco en `prueba_titulo`). La vof #31 es de algo que todos vivimos (el día más corto, mirar el cielo). Idea nueva: Short «práctico» de un fenómeno con fecha (Gemínidas, máximo el 14/12), como la superluna (928), y segundo animal a las 20:00 (ardilla ártica) en vez de un «3 datos» de otra categoría.
+- Verificación: la del plan (revisión de Irene, nota 8) y además Smithsonian National Zoo y AllAboutBirds (brújula de estrellas del azulillo, experimentos de Emlen; aprende el eje de giro del cielo), NPS y Guinness (ardilla ártica: la temperatura más baja medida en un mamífero, ~−2,9 °C; tirita 12-15 h cada 2-3 semanas), IGN/IMO y Star Walk (Gemínidas: máximo el 14/12 hacia las 14 h UT, ZHR 120, Faetón). Voz acortada en 3 frases que no cabían; emoji de calendario cambiado por una luna (el calendario dibujaba «July 17»).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (lotería de Navidad y cine con marcas/personas) → se mantiene el plan. Tendencia por vídeo: 11 h azulillo #28 (relacionado: cielo de diciembre), 14 h vof #31 mitos del cielo (tendencia), 17 h Gemínidas (tendencia), 20 h ardilla ártica (segundo nicho: frío e hibernación). Sin vídeo largo (día impar).
+- Créditos ElevenLabs: 72 % (94.288 de 131.000) antes de renderizar, 72 % (93.926) después; la fecha de renovación sigue marcando el 2026-12-02 (aún no se han renovado).
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-01
 - Métricas: llegan datos del **27-28/11**. Arriba: escarcha 271, cerdo #23 245, luces de Navidad 174 (primer Short de Navidad), **vof #26 mitos del dinero 171**, franjas del césped 153, armadillo #24 112. Abajo: **vof #27 reglas del fútbol 0**, aceitunas 73, anzuelo del dinero 63 y el vídeo largo del dinero 6. Duración media vista 1-3 s de 15,2 s (7-20 %), más baja que la semana anterior.
 - **Conclusión**: (1) segunda vof que funciona (#26 dinero, 171) tras la #21 (frío): las dos de temas cotidianos y de bolsillo; la de fútbol (#27) se hunde igual → la vof rinde solo con algo que todo el mundo tiene en casa. (2) Los animales bajan de 730-930 a 110-250 con títulos «¿de verdad…?» / «¿se hace bola?»: el título que funciona es un rasgo **sorprendente y visual** («cambia de color», «estornuda sal»). (3) Navidad ya arranca (luces 174): buen momento para el nicho. (4) Vídeos largos siguen en 0-9 y los anzuelos bajan (63).
