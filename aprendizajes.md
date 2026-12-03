@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-03
+- Métricas: llegan datos del **29-30/11**. Arriba: **anzuelo de dinosaurios 892** (el mejor anzuelo hasta ahora, título-pregunta «¿Cuál fue el dinosaurio más grande? (adelanto)»), **ratón #26 830** («¿un ratón que canta?»), zorro ártico #22 sube a 944, jaguar #25 172, Luna y Júpiter 142. Abajo: **vof #29 internet 0** y #28 fósiles 7, vídeo largo de dinosaurios 0, cables 40, escarabajo 64.
+- **Conclusión**: (1) se confirma: animal con título-pregunta sobre un rasgo sorprendente = 800-950; con títulos tipo «¿conoces bien al…?» se queda en 100-250. (2) El anzuelo con pregunta concreta y visual funciona (892), aunque el vídeo largo no lo recoja (0): el Short rinde por sí solo. (3) La vof sigue hundida salvo temas de bolsillo (dinero 172): 0-7 en 3 de los últimos 4.
+- Qué se cambia hoy: el animal pasa a título-pregunta de rasgo sorprendente «¿un guepardo que pía?» (el de Marco, «el guepardo no sabe rugir», en `prueba_titulo`). El anzuelo, a pregunta concreta y visual «¿Una fruta prohibida en el metro? (adelanto)» (el de Marco en `prueba_titulo`). La vof #32 va de algo que todo el mundo tiene en casa (naranjas y vitamina C). Idea nueva: primer nicho de **fruta/comida de temporada** en el canal (Short, vof y vídeo largo).
+- Verificación: la del plan (revisión de Irene, nota 8) y además Smithsonian National Zoo (el guepardo no ruge; el piído intenso se oye a una milla, ~1,6 km), Meteored/El Imparcial (hilos blancos = haces vasculares que llevan nutrientes), Wikipedia/Alimentarium (clementina: naranja dulce × mandarina mediterránea, Argelia, 1892-1902 → «finales del siglo XIX»), USDA vía FoodData (guayaba ~228 mg y naranja ~53 mg de vitamina C/100 g), Mothership (durián prohibido en el metro de Singapur desde 1988), Wikipedia/Nature 1968/Cleveland Clinic (fruta del milagro: efecto de 1-2 h). En el Short de la mandarina se cambió «FINALES DEL S. XIX» por «SIGLO XIX» (se partía en dos líneas).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (lotería de Navidad, elecciones y cine con marcas/personas) → se mantiene el plan. Tendencia por vídeo: 11 h guepardo #29 (segunda tendencia: Día Internacional del Guepardo), 14 h vof #32 mitos de las naranjas (tendencia: mandarina y cítricos), 16 h vídeo largo 10 frutas que parecen inventadas (tendencia), 17 h la mandarina (tendencia), 20 h anzuelo del vídeo largo (tendencia).
+- Créditos ElevenLabs: **renovados**: 100 % (214.926) antes de renderizar, 99 % (213.030) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:24 con miniatura), todos con voz y primer comentario.
+
 ## 2026-12-02
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **28/11** (mismas cifras que ayer; el zorro ártico #22 sube a 937). Menos de 10 Shorts nuevos → sin conclusiones nuevas.
 - Se mantiene lo aprendido: animales con título-pregunta sobre un rasgo sorprendente y visual (730-930); la vof solo rinde con temas que todo el mundo vive; anzuelos 60-180 y vídeos largos en 0-9.
