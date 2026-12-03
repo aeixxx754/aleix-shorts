@@ -1,0 +1,153 @@
+{
+ "tipo": "largo",
+ "tema": "10 frutas que parecen inventadas",
+ "hook_emoji": "🍍",
+ "cat": "EDUCATION",
+ "tendencia": "Tendencia: la mandarina y la fruta de temporada (3/12/2026)",
+ "es": {
+  "miniatura": {
+   "colores": [
+    "#6A1B9A",
+    "#FFB300"
+   ],
+   "composicion": "emoji-derecha",
+   "emoji": "🍍",
+   "etiqueta": "TOP 10",
+   "texto": "¿ESTO ES UNA FRUTA?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#00897B",
+     "#FF6D00"
+    ],
+    "composicion": "emoji-izquierda",
+    "emoji": "🍉",
+    "etiqueta": "¿REAL?",
+    "por_que_no": "Muy visual, pero desvela uno de los puntos más curiosos.",
+    "texto": "¡SANDÍAS CUADRADAS!"
+   },
+   {
+    "colores": [
+     "#1565C0",
+     "#00BFA5"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "🥥",
+    "etiqueta": "",
+    "por_que_no": "Genera menos curiosidad y no deja claro que son frutas.",
+    "texto": "¿LA CONOCES?"
+   }
+  ],
+  "intro": {
+   "clip": "exotic fruits colorful",
+   "emoji": "🍍",
+   "texto": [
+    "10 FRUTAS QUE PARECEN INVENTADAS",
+    "¿cuántas conoces?"
+   ],
+   "voz": "¿Crees que ya conoces todas las frutas? Hay una que no puede subir al metro, otra que crece con forma de caja y un fruto que pesa como un niño pequeño. Hoy vas a descubrir diez frutas que parecen inventadas. Quédate hasta el final, porque el número uno parece magia."
+  },
+  "items": [
+   {
+    "clip": "coconut on beach waves",
+    "emoji": "🥥",
+    "numero": 10,
+    "texto": "Es una drupa, como el melocotón, y puede flotar en el mar.",
+    "titulo": "El coco viajero",
+    "voz": "Número 10: el coco. Aunque muchos lo llaman nuez, para los botánicos es una drupa, como el melocotón o la aceituna. Su cáscara tiene una capa gruesa de fibras que le ayuda a flotar. Así puede viajar por el mar y, si llega a una buena playa, brotar allí. Es como una semilla con su propio salvavidas."
+   },
+   {
+    "clip": "avocado tree fruit",
+    "emoji": "🥑",
+    "numero": 9,
+    "texto": "En el árbol no se ablanda: lo hace después de cortarlo.",
+    "titulo": "El aguacate paciente",
+    "voz": "Número 9: el aguacate. Puede estar crecido y listo en la rama, pero allí no se ablanda para comerlo. Eso solo ocurre después de cortarlo, y puede tardar desde unos días hasta una semana. Por eso algunos agricultores lo dejan en el árbol y lo recogen cuando lo necesitan. El árbol funciona como una despensa."
+   },
+   {
+    "clip": "banana plantation",
+    "emoji": "🍌",
+    "numero": 8,
+    "texto": "El plátano Cavendish no tiene semillas: cada planta es un clon.",
+    "titulo": "Plátanos clonados",
+    "voz": "Número 8: el plátano más famoso de las tiendas se llama Cavendish. No tiene semillas útiles, así que los agricultores sacan plantas nuevas a partir de otras plantas. El resultado son clones: copias con la misma información genética. Es como si millones de plataneras fueran gemelas. Los puntitos oscuros del centro son restos de semillas que no se desarrollan."
+   },
+   {
+    "clip": "watermelon field",
+    "emoji": "🍉",
+    "numero": 7,
+    "texto": "En Japón crecen dentro de cajas y sirven de adorno.",
+    "titulo": "Sandías cuadradas",
+    "voz": "Número 7: en Japón existen sandías cuadradas. No nacen así: se colocan dentro de una caja mientras crecen y van tomando su forma. Para conservarla, se cortan antes de madurar, por eso no son buenas para comer. Se usan como adorno y cuestan bastante más que una sandía normal. Es una escultura que crece sola en la planta."
+   },
+   {
+    "clip": "jackfruit tree",
+    "emoji": "🌳",
+    "numero": 6,
+    "texto": "El fruto de árbol más grande: algunos pasan de 20 kilos.",
+    "titulo": "La yaca gigante",
+    "voz": "Número 6: la yaca, también llamada jaca. Es el fruto más grande del mundo que crece en un árbol, y algunos ejemplares pasan de los 20 kilos. Imagina cargar con un niño pequeño hecho fruta. Muchas veces cuelga directamente del tronco. Por dentro tiene montones de porciones amarillas y dulces alrededor de sus semillas."
+   },
+   {
+    "clip": "pineapple plant growing",
+    "emoji": "🍍",
+    "numero": 5,
+    "texto": "Tarda de 18 a 24 meses y nace de muchas flores unidas.",
+    "titulo": "La piña lenta",
+    "voz": "Número 5: la piña. Desde que se planta hasta la cosecha suelen pasar entre 18 y 24 meses, ¡casi dos años de espera! Y lo que ves no sale de una sola flor. Muchas flores pequeñas se unen y forman un único fruto. Por eso su piel parece un mosaico: cada pieza recuerda a una de aquellas flores."
+   },
+   {
+    "clip": "citrus fruits cut",
+    "emoji": "🍋",
+    "numero": 4,
+    "texto": "La naranja dulce viene del cruce de mandarina y pomelo.",
+    "titulo": "La familia de los cítricos",
+    "voz": "Número 4: muchos cítricos son mezclas de otros más antiguos. La naranja dulce que conoces viene del cruce entre mandarinas y pomelos. Y el limón nació al cruzarse una naranja amarga con una cidra, una fruta grande de piel gruesa. Los científicos lo han descubierto leyendo sus genes. Es como un árbol familiar lleno de sorpresas."
+   },
+   {
+    "clip": "durian fruit",
+    "emoji": "🚇",
+    "numero": 3,
+    "texto": "Huele tan fuerte que no se puede llevar en el metro de Singapur.",
+    "titulo": "El durián",
+    "voz": "Número 3: el durián. Tiene la piel llena de pinchos y una pulpa cremosa que en Asia muchos adoran. El problema es su olor, fortísimo y muy difícil de quitar. Tanto que en el metro de Singapur está prohibido desde 1988, y muchos hoteles tampoco lo dejan entrar. A algunos les encanta y otros salen corriendo."
+   },
+   {
+    "clip": "fresh figs cut open",
+    "emoji": "🌸",
+    "numero": 2,
+    "texto": "Sus flores están escondidas dentro, en una cavidad cerrada.",
+    "titulo": "El higo secreto",
+    "voz": "Número 2: el higo guarda un secreto. Sus flores no se ven porque crecen hacia dentro, en una especie de bolsa cerrada. Cada granito que notas al morderlo viene de ese jardín escondido. En la higuera silvestre, una avispa diminuta entra a llevar el polen. Muchos higos frescos que se venden ni siquiera la necesitan."
+   },
+   {
+    "clip": "red berries on bush",
+    "emoji": "✨",
+    "numero": 1,
+    "texto": "Después de comerla, lo ácido puede saber dulce.",
+    "titulo": "La fruta del milagro",
+    "voz": "Número 1: la fruta del milagro, una pequeña baya roja de África occidental. Casi no sabe a nada especial, pero después de comerla ocurre algo increíble: un limón puede saberte dulce. La culpable es la miraculina, una proteína que engaña a los sensores del gusto cuando llega lo ácido. El efecto puede durar un buen rato, ¡a veces hasta dos horas!"
+   }
+  ],
+  "outro": {
+   "texto": [
+    "¿Cuál no conocías?",
+    "Comenta su número"
+   ],
+   "voz": "¿Cuál de estas diez frutas te ha sorprendido más? Comenta su número y suscríbete para descubrir más datos curiosos."
+  },
+  "tags": [
+   "frutas raras",
+   "frutas exóticas",
+   "frutas del mundo",
+   "curiosidades de frutas",
+   "top 10 frutas",
+   "datos curiosos",
+   "sabías que"
+  ],
+  "primer_comentario": "¿Cuál no conocías? Comenta su número 👇",
+  "descripcion": "Frutas raras y curiosas del mundo: diez frutas que parecen inventadas, desde sandías cuadradas hasta un fruto gigante. ¿Cuántas conocías?\nSuscríbete para más datos curiosos\n\n0:00 Intro\n0:17 #10 El coco viajero\n0:39 #9 El aguacate paciente\n1:01 #8 Plátanos clonados\n1:27 #7 Sandías cuadradas\n1:51 #6 La yaca gigante\n2:15 #5 La piña lenta\n2:40 #4 La familia de los cítricos\n3:04 #3 El durián\n3:29 #2 El higo secreto\n3:51 #1 La fruta del milagro\n4:16 Final\n\n#frutas #frutasraras #curiosidades #datoscuriosos",
+  "titulo": "10 frutas que parecen inventadas: ¿cuántas conoces? 🍍"
+ }
+}

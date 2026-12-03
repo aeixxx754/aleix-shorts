@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de las naranjas y la vitamina C",
+ "formato": "vof",
+ "episodio": 32,
+ "hook_emoji": "🍊",
+ "cat": "EDUCATION",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia: la mandarina y los cítricos de temporada (3/12/2026)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #32 ¿Cuánto sabes de vitamina C? 🍊",
+ "clips": [
+  "oranges close up",
+  "orange juice pouring",
+  "green oranges tree",
+  "guava fruit cut",
+  "orange slices macro"
+ ],
+ "es": {
+  "hook": [
+   "¿CAES EN 3 MITOS DE LA NARANJA?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🤧",
+    "La vitamina C evita que te resfríes",
+    false,
+    "En la mayoría de la gente no lo evita"
+   ],
+   [
+    "🍊",
+    "Una naranja puede estar madura y seguir verde",
+    true,
+    "Sin noches frescas no cambia de color"
+   ],
+   [
+    "🏆",
+    "La naranja es la fruta con más vitamina C",
+    false,
+    "La guayaba tiene unas 4 veces más"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Mitos de naranjas?",
+   [
+    "La vitamina C evita resfriados.",
+    "¡Falso! No los evita."
+   ],
+   [
+    "Hay naranjas maduras y verdes.",
+    "¡Verdadero! Pasa."
+   ],
+   [
+    "La naranja gana en vitamina C.",
+    "¡Falso! Gana guayaba."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #32 Mitos de las naranjas 🍊",
+  "descripcion": "Mitos de las naranjas y la vitamina C: tres afirmaciones, ¿cuántas aciertas? 🍊\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #naranjas #vitaminaC",
+  "tags": [
+   "mitos de la naranja",
+   "vitamina c",
+   "vitamina c y resfriado",
+   "verdadero o falso",
+   "mitos de la comida",
+   "sabías que"
+  ]
+ }
+}
