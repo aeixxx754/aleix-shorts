@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-04
+- Métricas: llegan datos del **30/11-1/12**. Arriba: **pez de hielo #27 838** y ratón #26 836 (animales con título-pregunta de rasgo sorprendente, otra vez 800+), anzuelo de dinosaurios sube a 924, flor de Nochebuena 196, anzuelo de Navidad 169, cables submarinos 85. Abajo: **vof #30 Navidad 1** y #29 internet 0, escarabajo 64. Vídeo largo de Navidad **37** (el mejor largo hasta ahora, 20 s de media vista; los anteriores 0-9).
+- **Conclusión**: (1) se confirma por tercera semana: animal + título-pregunta de rasgo sorprendente = 800-950, lo más fiable del canal. (2) La vof sigue hundida (0-1 en las dos últimas), también con temas de temporada: el problema es el formato, no el tema. (3) El largo con tema cotidiano de temporada (Navidad) es el primero que sube de 10 visitas.
+- Qué se cambia hoy: el animal sigue con título-pregunta de rasgo sorprendente («¿el quetzal tiene cola falsa?»). La vof #33 va con un mito cotidiano del tiempo (niebla/neblina) y título-pregunta, y se mantiene la **propuesta al equipo** de replantear la vof (1 sola afirmación polémica o cambiarla de hora). Idea nueva: primer Short de **fenómeno óptico del tiempo** (arcoíris blanco) y primer Short de **misión espacial en curso** (Mercurio).
+- Verificación: la del plan (revisión de Irene, nota 8) y además Wikipedia/ABC Birds (quetzal: cobertoras más largas que el cuerpo que tapan la cola; aguacates enteros y regurgita el hueso; incuban los dos), Wikipedia/National Geographic/Met Office (arco de niebla: gotas < 0,1 mm, Sol a la espalda), ESA (BepiColombo en órbita de Mercurio desde el 21/11; separación de los orbitadores el 9-10/12), NASA (Mercurio ~430 °C / ~−180 °C). Voz final del quetzal acortada («¿Lo sabías?») porque no cabía; emoji de calendario cambiado por telescopio (dibujaba «July 17»).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (búsquedas sin titulares nuevos; encuestas electorales: política) → se mantiene el plan. Tendencia por vídeo: 11 h quetzal #30 (relacionado: bosque nublado/nieblas), 14 h vof #33 mitos de la niebla (tendencia), 17 h arcoíris blanco (tendencia), 20 h Mercurio (segundo nicho: espacio). Sin vídeo largo (día impar).
+- Créditos ElevenLabs: 99 % (213.030 de 214.926) antes de renderizar; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-03
 - Métricas: llegan datos del **29-30/11**. Arriba: **anzuelo de dinosaurios 892** (el mejor anzuelo hasta ahora, título-pregunta «¿Cuál fue el dinosaurio más grande? (adelanto)»), **ratón #26 830** («¿un ratón que canta?»), zorro ártico #22 sube a 944, jaguar #25 172, Luna y Júpiter 142. Abajo: **vof #29 internet 0** y #28 fósiles 7, vídeo largo de dinosaurios 0, cables 40, escarabajo 64.
 - **Conclusión**: (1) se confirma: animal con título-pregunta sobre un rasgo sorprendente = 800-950; con títulos tipo «¿conoces bien al…?» se queda en 100-250. (2) El anzuelo con pregunta concreta y visual funciona (892), aunque el vídeo largo no lo recoja (0): el Short rinde por sí solo. (3) La vof sigue hundida salvo temas de bolsillo (dinero 172): 0-7 en 3 de los últimos 4.
