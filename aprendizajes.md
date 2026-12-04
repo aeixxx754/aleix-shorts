@@ -10,7 +10,7 @@ Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se
 - Verificación: la del plan (revisión de Irene, nota 8) y además Wikipedia/ABC Birds (quetzal: cobertoras más largas que el cuerpo que tapan la cola; aguacates enteros y regurgita el hueso; incuban los dos), Wikipedia/National Geographic/Met Office (arco de niebla: gotas < 0,1 mm, Sol a la espalda), ESA (BepiColombo en órbita de Mercurio desde el 21/11; separación de los orbitadores el 9-10/12), NASA (Mercurio ~430 °C / ~−180 °C). Voz final del quetzal acortada («¿Lo sabías?») porque no cabía; emoji de calendario cambiado por telescopio (dibujaba «July 17»).
 - Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
 - Tendencias: por la mañana nada apto más fuerte (búsquedas sin titulares nuevos; encuestas electorales: política) → se mantiene el plan. Tendencia por vídeo: 11 h quetzal #30 (relacionado: bosque nublado/nieblas), 14 h vof #33 mitos de la niebla (tendencia), 17 h arcoíris blanco (tendencia), 20 h Mercurio (segundo nicho: espacio). Sin vídeo largo (día impar).
-- Créditos ElevenLabs: 99 % (213.030 de 214.926) antes de renderizar; se renuevan el 2027-01-02.
+- Créditos ElevenLabs: 99 % (213.030 de 214.926) antes de renderizar, 99 % (212.679) después; se renuevan el 2027-01-02.
 - Programados 4 de 4, todos con voz y primer comentario.
 
 ## 2026-12-03
