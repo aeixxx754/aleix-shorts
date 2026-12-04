@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de la niebla y el frío",
+ "formato": "vof",
+ "episodio": 33,
+ "hook_emoji": "🌫️",
+ "cat": "EDUCATION",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 4/12/2026: nieblas del puente de diciembre (AEMET); segundo nicho: Mercurio",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 🌫️",
+ "prueba_titulo": "¿Niebla y neblina son lo mismo? 🌫️",
+ "clips": [
+  "fog forest morning",
+  "mist over lake",
+  "frost branches fog",
+  "sea of clouds mountain",
+  "foggy valley aerial"
+ ],
+ "es": {
+  "hook": [
+   "¿NIEBLA O NEBLINA? 3 MITOS",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🌫️",
+    "Niebla y neblina son exactamente lo mismo",
+    false,
+    "Con niebla se ve a menos de 1 km"
+   ],
+   [
+    "❄️",
+    "Hay niebla con gotas líquidas bajo cero",
+    true,
+    "Y se hielan al tocar las cosas"
+   ],
+   [
+    "⛰️",
+    "En invierno la montaña siempre está más fría que el valle",
+    false,
+    "Con inversión térmica, puede ser al revés"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Niebla o neblina?",
+   [
+    "Niebla y neblina: lo mismo.",
+    "¡Falso! Distinta visibilidad."
+   ],
+   [
+    "Hay niebla líquida bajo cero.",
+    "¡Verdadero! Y hiela."
+   ],
+   [
+    "La montaña siempre está más fría.",
+    "¡Falso! No siempre."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #33 ¿Niebla o neblina? 🌫️",
+  "descripcion": "Mitos de la niebla y del frío en el valle: tres afirmaciones, ¿cuántas aciertas? 🌫️\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #niebla #invierno",
+  "tags": [
+   "niebla y neblina diferencia",
+   "mitos de la niebla",
+   "inversión térmica",
+   "verdadero o falso",
+   "curiosidades del tiempo",
+   "sabías que"
+  ]
+ }
+}

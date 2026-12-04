@@ -1,0 +1,65 @@
+{
+ "tema": "Animales increíbles: el quetzal",
+ "formato": "datos",
+ "serie": "Animales increíbles",
+ "episodio": 30,
+ "hook_emoji": "🦜",
+ "cat": "PETS_ANIMALS",
+ "estilo_gancho": "misterio",
+ "tendencia": "Relacionado con la tendencia: el ave de los bosques nublados (nieblas del puente) · plan del 4/12/2026",
+ "primer_comentario": "Comenta 🦜 si creías que era su cola",
+ "clips": [
+  "cloud forest mist",
+  "green feathers close up",
+  "avocado tree fruit",
+  "tropical forest fog",
+  "cloud forest canopy"
+ ],
+ "es": {
+  "hook": [
+   "¿SU LARGA COLA NO ES SU COLA?",
+   "el quetzal"
+  ],
+  "facts": [
+   [
+    "🪶",
+    "Sus plumas más largas",
+    "NO SON LA COLA",
+    "solo la tapan por encima"
+   ],
+   [
+    "🥑",
+    "Traga enteros",
+    "AGUACATES",
+    "silvestres y escupe el hueso: siembra"
+   ],
+   [
+    "🥚",
+    "Papá y mamá",
+    "SE TURNAN",
+    "para dar calor a los huevos"
+   ]
+  ],
+  "outro": [
+   "¿Lo sabías?",
+   "Comenta SÍ si lo sabías"
+  ],
+  "voz": [
+   "¿Esa no es cola?",
+   "Sus plumas más largas solo tapan la cola.",
+   "Traga aguacates silvestres enteros y siembra el bosque.",
+   "Papá y mamá se turnan para incubar.",
+   "¿Lo sabías?"
+  ],
+  "titulo": "Animales increíbles #30: ¿el quetzal tiene cola falsa? 🦜",
+  "descripcion": "El quetzal y sus plumas larguísimas: no son lo que parecen. 🦜\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #quetzal #animales #aves",
+  "tags": [
+   "quetzal",
+   "cola del quetzal",
+   "aves del bosque nublado",
+   "curiosidades de animales",
+   "animales increíbles",
+   "datos curiosos"
+  ]
+ }
+}
