@@ -1,0 +1,154 @@
+{
+ "tipo": "largo",
+ "tema": "10 secretos que se esconden bajo tus pies",
+ "hook_emoji": "🌱",
+ "cat": "EDUCATION",
+ "tendencia": "Tendencia del 5/12/2026: Día Mundial del Suelo (FAO)",
+ "es": {
+  "miniatura": {
+   "colores": [
+    "#FF6F00",
+    "#2E7D32"
+   ],
+   "composicion": "emoji-izquierda",
+   "emoji": "👣",
+   "etiqueta": "TOP 10",
+   "texto": "¿QUIÉN VIVE AHÍ ABAJO?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#0277BD",
+     "#FF8F00"
+    ],
+    "composicion": "emoji-derecha",
+    "emoji": "🏙️",
+    "etiqueta": "¿REAL?",
+    "por_que_no": "Muy llamativa, pero adelanta el punto #3.",
+    "texto": "¡HAY UNA CIUDAD!"
+   },
+   {
+    "colores": [
+     "#C62828",
+     "#FDD835"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "⛏️",
+    "etiqueta": "",
+    "por_que_no": "Se entiende peor en un segundo.",
+    "texto": "NO MIRES ARRIBA"
+   }
+  ],
+  "intro": {
+   "clip": "soil roots macro",
+   "emoji": "🌱",
+   "texto": [
+    "10 SECRETOS BAJO TUS PIES",
+    "¿quién vive ahí abajo?"
+   ],
+   "voz": "Ahora mismo, bajo tus pies, hay un mundo que casi nadie ve. Allí hay ciudades con millones de vecinos, huertos secretos y una lombriz que puede ser más larga que una cama. Hoy, Día Mundial del Suelo, vas a descubrir diez secretos bajo tierra. Quédate hasta el final, porque el número uno es gigantesco."
+  },
+  "outro": {
+   "texto": [
+    "¿Cuál te sorprendió más?",
+    "Comenta su número"
+   ],
+   "voz": "¿Cuál de estos diez secretos bajo tierra te ha sorprendido más? Comenta su número y suscríbete para descubrir nuevos datos curiosos."
+  },
+  "tags": [
+   "animales bajo tierra",
+   "día mundial del suelo",
+   "curiosidades del suelo",
+   "animales curiosos",
+   "top 10 animales",
+   "naturaleza para niños",
+   "datos curiosos",
+   "sabías que"
+  ],
+  "primer_comentario": "¿Cuál te sorprendió más? Comenta su número 👇",
+  "descripcion": "Animales y secretos bajo tierra: diez cosas que se esconden en el suelo que pisas, desde ciudades de perritos de las praderas hasta una lombriz gigante. ¿Cuál conocías?\nSuscríbete para más datos curiosos\n\n0:00 Intro\n0:21 #10 El topo excavador\n0:42 #9 El búho que vive abajo\n1:04 #8 La cigarra paciente\n1:29 #7 La tortuga hospitalaria\n1:52 #6 El tesoro de las raíces\n2:15 #5 Hormigas agricultoras\n2:37 #4 La rata topo desnuda\n3:02 #3 La ciudad de los perritos\n3:26 #2 La lombriz gigante\n3:50 #1 El gigante escondido\n4:16 Final\n\n#animales #bajotierra #DiaMundialDelSuelo #curiosidades",
+  "titulo": "¿Qué se esconde bajo tus pies? 10 secretos increíbles 🌱",
+  "items": [
+   {
+    "clip": "mole animal soil",
+    "emoji": "⛏️",
+    "numero": 10,
+    "texto": "Puede abrir hasta 20 metros de túnel en un solo día.",
+    "titulo": "El topo excavador",
+    "voz": "Número 10: el topo. Con sus patas delanteras en forma de pala puede abrir hasta veinte metros de túnel en un solo día. Se mueve por la tierra casi como si nadara a braza. Y esos túneles no solo le sirven a él: dejan entrar aire en el suelo y ayudan a que el agua no se encharque."
+   },
+   {
+    "clip": "burrowing owl",
+    "emoji": "🦉",
+    "numero": 9,
+    "texto": "El búho de madriguera hace su nido bajo tierra.",
+    "titulo": "El búho que vive abajo",
+    "voz": "Número 9: el búho de madriguera. Mientras otros búhos viven en los árboles, este pone su nido bajo tierra, muchas veces en túneles que cavaron otros animales. Tiene las patas largas y está activo también de día. Y sus crías tienen un truco genial: hacen un sonido parecido al de una serpiente de cascabel."
+   },
+   {
+    "clip": "cicada insect close up",
+    "emoji": "⏳",
+    "numero": 8,
+    "texto": "Algunas pasan 13 o 17 años bajo tierra antes de salir.",
+    "titulo": "La cigarra paciente",
+    "voz": "Número 8: las cigarras periódicas de Norteamérica. Pasan trece o diecisiete años bajo tierra, según la especie, bebiendo el líquido de las raíces. Mientras tanto van creciendo muy despacio. Después salen casi todas a la vez y los machos forman coros enormes. Imagina esperar desde que naces hasta casi terminar el colegio para ver el sol."
+   },
+   {
+    "clip": "gopher tortoise burrow",
+    "emoji": "🐢",
+    "numero": 7,
+    "texto": "En sus madrigueras se refugian más de 350 especies.",
+    "titulo": "La tortuga hospitalaria",
+    "voz": "Número 7: la tortuga excavadora de Florida. Cava con sus patas fuertes unas madrigueras que suelen medir más de cuatro metros, y algunas pasan de los doce. Lo mejor es quién las usa: más de trescientas cincuenta especies se refugian en ellas, entre ellas algunos búhos. Es como construir una casa y acabar teniendo un hotel."
+   },
+   {
+    "clip": "truffles forest soil",
+    "emoji": "🌳",
+    "numero": 6,
+    "texto": "Las trufas y los árboles se intercambian alimento.",
+    "titulo": "El tesoro de las raíces",
+    "voz": "Número 6: la trufa. Es un hongo que crece escondido bajo tierra, unido a las raíces de árboles como robles o pinos. Y hacen un trato: el hongo le entrega al árbol agua y nutrientes, y el árbol le da azúcares. Cuando madura, la trufa suelta un aroma intenso que atrae a animales, y ellos reparten sus esporas."
+   },
+   {
+    "clip": "leafcutter ants",
+    "emoji": "🐜",
+    "numero": 5,
+    "texto": "Cultivan hongos en huertos subterráneos desde hace millones de años.",
+    "titulo": "Hormigas agricultoras",
+    "voz": "Número 5: las hormigas cortadoras de hojas. Cargan trozos de plantas hasta su nido, pero no se los comen. Los usan para alimentar un hongo que cultivan en huertos bajo tierra, y ese hongo es su comida. Las hormigas que cultivan hongos llevan en ello más de cincuenta millones de años, muchísimo antes que cualquier agricultor humano."
+   },
+   {
+    "clip": "naked mole rat",
+    "emoji": "🦷",
+    "numero": 4,
+    "texto": "Cava con los dientes y su colonia suma hasta 4 km de túneles.",
+    "titulo": "La rata topo desnuda",
+    "voz": "Número 4: la rata topo desnuda. Vive en colonias de unos setenta animales, con una sola reina que tiene las crías. Cava con sus grandes dientes, y sus labios se cierran por detrás para no tragar tierra. Entre todas pueden sumar unos cuatro kilómetros de túneles. Cuidadas por personas, algunas han vivido treinta años, muchísimo para un roedor."
+   },
+   {
+    "clip": "prairie dogs burrow",
+    "emoji": "🏙️",
+    "numero": 3,
+    "texto": "La mayor registrada sumaba unos 400 millones de vecinos.",
+    "titulo": "La ciudad de los perritos",
+    "voz": "Número 3: los perritos de las praderas. Sus madrigueras forman auténticas ciudades, y la más grande registrada, en Texas, medía unos cuatrocientos kilómetros de largo. Se calculó que vivían allí unos cuatrocientos millones de animales. Sus casas tienen varias habitaciones, y una está cerca de la entrada para escuchar lo que pasa fuera antes de salir."
+   },
+   {
+    "clip": "giant earthworm soil",
+    "emoji": "🪱",
+    "numero": 2,
+    "texto": "En Australia vive una que puede pasar de los 2 metros.",
+    "titulo": "La lombriz gigante",
+    "voz": "Número 2: la lombriz gigante de Gippsland, en Australia. Suele medir alrededor de un metro, pero algunas pasan de los dos. ¡Más que muchas personas adultas! Cuando se desliza por sus túneles húmedos hace un gorgoteo, como una bañera que se vacía. Y no tiene prisa: tarda unos cinco años en hacerse adulta y puede vivir diez o más."
+   },
+   {
+    "clip": "forest mushrooms ground",
+    "emoji": "🍄",
+    "numero": 1,
+    "texto": "Un solo hongo ocupa en Oregón casi 10 kilómetros cuadrados.",
+    "titulo": "El gigante escondido",
+    "voz": "Número 1: un hongo gigante de Oregón. Por encima solo ves grupos de setas, pero bajo el suelo se extiende un solo ser vivo que ocupa casi diez kilómetros cuadrados, como unos mil trescientos campos de fútbol. Crece con hilos parecidos a cordones oscuros, y los científicos calculan que podría tener más de ocho mil años. ¡Y estaba escondido bajo los pies!"
+   }
+  ]
+ }
+}

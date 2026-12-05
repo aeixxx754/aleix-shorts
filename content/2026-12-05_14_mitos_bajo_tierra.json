@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de la vida bajo tierra",
+ "formato": "vof",
+ "episodio": 34,
+ "hook_emoji": "🌱",
+ "cat": "EDUCATION",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 5/12/2026: Día Mundial del Suelo (FAO)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #34 Mitos de bajo tierra 🌱",
+ "clips": [
+  "mole animal soil",
+  "mole digging",
+  "earthworm soil macro",
+  "soil spoon close up",
+  "garden soil roots"
+ ],
+ "es": {
+  "hook": [
+   "¿EL TOPO TIENE OJOS? 3 MITOS",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🐾",
+    "El topo no tiene ojos",
+    false,
+    "Sí tiene: diminutos y escondidos en el pelo"
+   ],
+   [
+    "🪱",
+    "Las lombrices respiran por la piel",
+    true,
+    "Por eso necesitan tenerla húmeda"
+   ],
+   [
+    "🥄",
+    "Una cucharada de suelo tiene más seres vivos que humanos",
+    true,
+    "Más que personas en toda la Tierra"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Mitos bajo tierra?",
+   [
+    "El topo no tiene ojos.",
+    "¡Falso! Son diminutos."
+   ],
+   [
+    "Las lombrices respiran por la piel.",
+    "¡Verdadero! Así respiran."
+   ],
+   [
+    "Una cucharada: más seres que humanos.",
+    "¡Verdadero! De sobra."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿El topo tiene ojos? 🌱 Verdadero o falso #34",
+  "descripcion": "Topos, lombrices y suelo: tres afirmaciones sobre la vida bajo tierra, ¿cuántas aciertas? 🌱\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #animales #DiaMundialDelSuelo",
+  "tags": [
+   "el topo tiene ojos",
+   "lombrices",
+   "día mundial del suelo",
+   "verdadero o falso",
+   "mitos de animales",
+   "sabías que"
+  ]
+ }
+}
