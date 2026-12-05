@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-05
+- Métricas: llegan datos del **2-3/12**. Arriba: **Gemínidas 422** (fenómeno con fecha, como la superluna), **anzuelo de frutas 397** (título-pregunta visual «¿Una fruta prohibida en el metro?»), **vof #31 mitos del cielo 201** (la mejor vof en una semana), flor de Nochebuena 217. Abajo: **animales**: guepardo #29 102 y azulillo #28 97 (bajan de 800+ pese al título-pregunta), mandarina 72, ardilla ártica 76, vof #32 naranjas 3. Vídeo largo de frutas **1**.
+- **Conclusión**: (1) el título-pregunta no basta para los animales: los de 800+ (pez de hielo, ratón) eran animales poco conocidos con un rasgo imposible; guepardo y azulillo no sorprenden igual. (2) Los «prácticos con fecha» del cielo funcionan (Gemínidas 422, vof del cielo 201). (3) Los anzuelos con pregunta concreta y visual siguen rindiendo solos (397-913) aunque los largos se queden en 0-37.
+- Qué se cambia hoy: el animal es uno menos visto (elefante marino del sur) con un número imposible en el gancho («¿2 HORAS SIN RESPIRAR?»). El anzuelo mantiene la pregunta visual («¿Una ciudad bajo tus pies?»). La vof #34 prueba el título con la pregunta delante y el nº al final («¿El topo tiene ojos? 🌱 Verdadero o falso #34»; el clásico en `prueba_titulo`). Idea nueva: primer día con **fecha mundial (Día Mundial del Suelo)** como nicho de todo el día.
+- Verificación: la del plan (revisión de Irene, nota 8: FAO, Programa Antártico Australiano, Smithsonian, NPS, Oregon Encyclopedia…). En el Short del suelo la voz pasó de «3 centímetros» a «unos centímetros» (la FAO dice 2-3 cm). Elefante marino: 2 h y 1.500 m son máximos (en pantalla, «lo normal: media hora»).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (portadas de lotería y elecciones; sin noticias de ciencia/animales nuevas) → se mantiene el plan. Tendencia por vídeo: 11 h elefante marino #31 (segundo nicho: animales marinos; la noticia del Paraná no se confirmó como de hoy), 14 h vof #34 mitos bajo tierra (tendencia), 16 h vídeo largo 10 secretos bajo tus pies (tendencia), 17 h el suelo (tendencia), 20 h anzuelo (tendencia).
+- Créditos ElevenLabs: 99 % (212.679) antes de renderizar, 98 % (210.718) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:26 con miniatura), todos con voz y primer comentario.
+
 ## 2026-12-04
 - Métricas: llegan datos del **30/11-1/12**. Arriba: **pez de hielo #27 838** y ratón #26 836 (animales con título-pregunta de rasgo sorprendente, otra vez 800+), anzuelo de dinosaurios sube a 924, flor de Nochebuena 196, anzuelo de Navidad 169, cables submarinos 85. Abajo: **vof #30 Navidad 1** y #29 internet 0, escarabajo 64. Vídeo largo de Navidad **37** (el mejor largo hasta ahora, 20 s de media vista; los anteriores 0-9).
 - **Conclusión**: (1) se confirma por tercera semana: animal + título-pregunta de rasgo sorprendente = 800-950, lo más fiable del canal. (2) La vof sigue hundida (0-1 en las dos últimas), también con temas de temporada: el problema es el formato, no el tema. (3) El largo con tema cotidiano de temporada (Navidad) es el primero que sube de 10 visitas.
