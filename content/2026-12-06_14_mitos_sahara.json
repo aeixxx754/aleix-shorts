@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos del Sáhara y la calima",
+ "formato": "vof",
+ "episodio": 35,
+ "hook_emoji": "🐪",
+ "cat": "EDUCATION",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 6/12/2026: calima y desierto del Sáhara",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 🏜️",
+ "prueba_titulo": "¿Verdadero o falso? #35 El Sáhara y la calima 🏜️",
+ "clips": [
+  "sahara desert aerial",
+  "rocky desert landscape",
+  "desert oasis lake",
+  "hazy sky dust",
+  "sand dunes wind"
+ ],
+ "es": {
+  "hook": [
+   "¿EL SÁHARA ES TODO ARENA? 3 MITOS",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🐪",
+    "Casi todo el Sáhara está cubierto de arena",
+    false,
+    "Solo cerca de una cuarta parte es arena"
+   ],
+   [
+    "🌿",
+    "El Sáhara tuvo lagos y mucha vegetación",
+    true,
+    "Hace entre 11.000 y 5.000 años"
+   ],
+   [
+    "💨",
+    "La calima es un tipo de niebla",
+    false,
+    "La niebla es agua; la calima, polvo seco"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Sáhara, todo arena?",
+   [
+    "Casi todo el Sáhara es arena.",
+    "¡Falso! Una cuarta parte."
+   ],
+   [
+    "El Sáhara tuvo grandes lagos.",
+    "¡Verdadero! Hace milenios."
+   ],
+   [
+    "La calima es una niebla.",
+    "¡Falso! Es polvo."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿El Sáhara es todo arena? 🏜️ Verdadero o falso #35",
+  "descripcion": "Mitos del desierto del Sáhara y la calima: tres afirmaciones, ¿cuántas aciertas? 🏜️\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #Sáhara #calima",
+  "tags": [
+   "desierto del sáhara",
+   "qué es la calima",
+   "mitos del desierto",
+   "verdadero o falso",
+   "sabías que",
+   "datos curiosos"
+  ]
+ }
+}
