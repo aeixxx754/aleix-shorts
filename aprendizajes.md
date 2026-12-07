@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-07
+- Métricas: **sin datos nuevos** por tercer día: Metricool sigue trayendo solo hasta el **3/12** (pez de hielo #27 840, ratón #26 838, Gemínidas 422, anzuelo de frutas 397, vof #31 201; abajo vof #32 3, #30 1, #29 0, largo de frutas 1). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las de los días anteriores.
+- Tendencia frente a no tendencia (última semana, mismas cifras): rinden las tendencias con fecha o rasgo sorprendente (Gemínidas, vof del cielo, anzuelos 175-397); el animal poco conocido con rasgo imposible en título-pregunta sigue siendo lo más fiable (840).
+- Qué se cambia hoy: el animal (buey almizclero) va con título-pregunta de número imposible («¿lana 8 veces más cálida?»; el clásico en `prueba_titulo`). El anzuelo, con pregunta concreta y visual («¿Un pueblo a casi -68 °C?»). La vof #36 mantiene pregunta delante y nº al final. Idea nueva: primer nicho de **frío extremo** (Short, vof, vídeo largo y anzuelo) y primer Short de **fase lunar**.
+- Verificación: la del plan (Irene, nota 9) y además esta mañana: NPS (qiviut 8 veces más cálido y pelo exterior más largo de Norteamérica; otras fuentes lo repiten, sin medición independiente), UAF/Geophysical Institute (Upis ceramboides se congela a ~-7 °C y aguanta ~-76 °C), Britannica y Mitchell 2023 (bola de abejas: centro 32-37 °C según Britannica, 20-34 °C según Leeds → la voz dice «puede haber más de 30»). Vostok corregido a «unos 3.500 metros» (3.488 m). El hook de la vof pasó a «100 GRADOS» y el remate del escarabajo a «¡A -76 °C!» (el «°C» se partía en otra línea).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (portadas de lotería, política y vivienda; frío y heladas del puente confirmados por AEMET/medios) → se mantiene el plan. Tendencia por vídeo: 11 h buey almizclero #33 (relacionado: frío), 14 h vof #36 mitos del frío y del calor (tendencia), 16 h vídeo largo 10 rarezas del frío extremo (tendencia), 17 h Luna nueva (segundo nicho: cielo oscuro), 20 h anzuelo (tendencia).
+- Créditos ElevenLabs: 98 % (210.369) antes de renderizar, 97 % (208.394) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:38 con miniatura aceptada), todos con voz y primer comentario.
+
 ## 2026-12-06
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **3/12** (mismas cifras que ayer: anzuelo de dinosaurios 913, pez de hielo #27 840, ratón #26 838, Gemínidas 422, anzuelo de frutas 397, vof #31 201; abajo guepardo 102, azulillo 97, vof #32 3, largo de frutas 1). Menos de 10 Shorts nuevos → sin conclusiones nuevas.
 - Tendencia frente a no tendencia (última semana): las tendencias «con fecha y práctica» rinden (Gemínidas 422, vof del cielo 201, anzuelos 175-913); las de tendencia «de calendario» sin rasgo sorprendente no (mandarina 72, vof naranjas 3). Lo más fiable sigue siendo el animal poco conocido con un rasgo imposible en el título-pregunta (pez de hielo y ratón, 840).
