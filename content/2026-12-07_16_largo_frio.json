@@ -1,0 +1,155 @@
+{
+ "tipo": "largo",
+ "tema": "10 rarezas del frío extremo que parecen inventadas",
+ "hook_emoji": "❄️",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "tendencia": "Tendencia del 7/12/2026: frío y heladas del puente (AEMET)",
+ "es": {
+  "miniatura": {
+   "colores": [
+    "#00ACC1",
+    "#4A148C"
+   ],
+   "composicion": "emoji-centro",
+   "emoji": "🥶",
+   "etiqueta": "TOP 10",
+   "texto": "¿FRÍO O INVENTO?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#6A1B9A",
+     "#FFD600"
+    ],
+    "composicion": "emoji-derecha",
+    "emoji": "🧊",
+    "etiqueta": "¿REAL?",
+    "por_que_no": "Muy llamativa, pero adelanta el punto #2.",
+    "texto": "CONGELADO Y VIVO"
+   },
+   {
+    "colores": [
+     "#E53935",
+     "#0288D1"
+    ],
+    "composicion": "emoji-izquierda",
+    "emoji": "❄️",
+    "etiqueta": "#1 TE SORPRENDE",
+    "por_que_no": "Se entiende, pero es menos misteriosa y parece más genérica.",
+    "texto": "BAJO CERO"
+   }
+  ],
+  "intro": {
+   "clip": "snow frost macro",
+   "emoji": "❄️",
+   "texto": [
+    "10 RAREZAS DEL FRÍO EXTREMO",
+    "¿serán reales?"
+   ],
+   "voz": "¿Puede un escarabajo congelarse y seguir vivo? ¿Existe un gusano que se derrite? ¿Y una catarata roja en medio del hielo? Hoy vas a descubrir diez rarezas del frío extremo que parecen inventadas, pero son reales. Quédate hasta el final, porque el número uno es el frío más grande jamás medido."
+  },
+  "outro": {
+   "texto": [
+    "¿Cuál te sorprendió más?",
+    "Comenta su número"
+   ],
+   "voz": "¿Cuál de estas diez rarezas del frío te ha sorprendido más? Comenta su número y suscríbete para descubrir nuevos datos curiosos cada día."
+  },
+  "tags": [
+   "frío extremo",
+   "curiosidades del frío",
+   "datos curiosos",
+   "top 10",
+   "cosas que parecen inventadas",
+   "animales del frío",
+   "heladas",
+   "invierno",
+   "sabías que"
+  ],
+  "primer_comentario": "¿Cuál te sorprendió más? Comenta su número 👇",
+  "descripcion": "Diez rarezas reales del frío extremo: animales que se congelan y siguen vivos, una catarata roja en pleno hielo y lugares donde el invierno manda. ¿Con cuál te quedas?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:22 #10 Donde coinciden dos escalas\n0:47 #9 El metal que se congela\n1:13 #8 La escala Celsius al revés\n1:38 #7 Las abejas que tiritan\n2:03 #6 Patas que no se congelan\n2:25 #5 El gusano que se derrite\n2:47 #4 La catarata roja\n3:10 #3 El pueblo más frío\n3:36 #2 El escarabajo congelado\n4:00 #1 El frío récord de la Tierra\n4:27 Final\n\n#frio #curiosidades #datoscuriosos #invierno",
+  "titulo": "10 rarezas del frío extremo que parecen inventadas ❄️",
+  "items": [
+   {
+    "clip": "frozen thermometer snow",
+    "emoji": "🌡️",
+    "numero": 10,
+    "texto": "A 40 grados bajo cero, Celsius y Fahrenheit marcan lo mismo.",
+    "titulo": "Donde coinciden dos escalas",
+    "voz": "Número 10: el menos 40. Un termómetro Celsius y uno Fahrenheit casi nunca marcan lo mismo. Pero hay un único punto en el que coinciden: 40 grados bajo cero. Ahí, las dos escalas dicen exactamente el mismo número. Es como si dos idiomas distintos tuvieran una sola palabra igual. Y además es un frío de los que cuesta salir de casa."
+   },
+   {
+    "clip": "liquid metal silver",
+    "emoji": "🪞",
+    "numero": 9,
+    "texto": "El mercurio se vuelve sólido hacia los -39 °C.",
+    "titulo": "El metal que se congela",
+    "voz": "Número 9: el mercurio helado. Los termómetros antiguos llevaban mercurio, un metal que es líquido a temperatura ambiente. Pero hacia los 39 grados bajo cero se congela y se vuelve sólido. Por eso, en lugares muy fríos, se usaban termómetros con alcohol. Es un metal brillante que, con mucho frío, deja de fluir como el agua. ¿Te lo imaginabas?"
+   },
+   {
+    "clip": "old thermometer vintage",
+    "emoji": "🔄",
+    "numero": 8,
+    "texto": "En 1742 el agua hervía a 0 y se congelaba a 100.",
+    "titulo": "La escala Celsius al revés",
+    "voz": "Número 8: la escala del revés. En 1742, un científico sueco creó la escala Celsius, pero la hizo al contrario que la de hoy. En la suya, el agua hervía a 0 grados y se congelaba a 100. Imagina un termómetro que marcara más número cuanto más frío hiciera. Después, la escala se dio la vuelta, y así es como la usamos ahora."
+   },
+   {
+    "clip": "honey bees hive close up",
+    "emoji": "🐝",
+    "numero": 7,
+    "texto": "En invierno forman una bola que se calienta tiritando.",
+    "titulo": "Las abejas que tiritan",
+    "voz": "Número 7: las abejas que tiritan. En invierno, las abejas de la miel se juntan en una bola dentro de la colmena. Para dar calor, hacen vibrar sus músculos, como si tiritaran. En el centro de la bola puede haber más de 30 grados, y allí está la reina, bien calentita. En el borde, en cambio, hace solo unos 10. Es una calefacción hecha de abejas."
+   },
+   {
+    "clip": "duck on ice",
+    "emoji": "🦆",
+    "numero": 6,
+    "texto": "Un pato aguanta horas sobre el hielo sin dañarse.",
+    "titulo": "Patas que no se congelan",
+    "voz": "Número 6: los pies que no se congelan. Un pato puede pasar horas sobre el hielo sin hacerse daño en las patas. El truco es un sistema de tuberías: la sangre que baja caliente cede su calor a la que vuelve fría. Así, el calor no se escapa por los pies. Es como un radiador que recicla el calor."
+   },
+   {
+    "clip": "glacier ice blue",
+    "emoji": "🪱",
+    "numero": 5,
+    "texto": "Vive solo en el hielo; a temperatura ambiente se deshace.",
+    "titulo": "El gusano que se derrite",
+    "voz": "Número 5: el gusano que se derrite. En los glaciares de Norteamérica vive un gusano que solo existe dentro del hielo. Pasa el día bajo la superficie y sale al atardecer a comer algas y bacterias. Pero a temperatura ambiente se derrite: sus membranas se licúan. Se deshace con el calor de una habitación."
+   },
+   {
+    "clip": "antarctica glacier ice",
+    "emoji": "🩸",
+    "numero": 4,
+    "texto": "Del glaciar Taylor brota agua salada roja que no se congela.",
+    "titulo": "La catarata roja",
+    "voz": "Número 4: la catarata roja. En la Antártida, del glaciar Taylor brota un chorro rojizo que parece sangre. Pero no lo es: es agua muy salada y con mucho hierro. El glaciar está a unos 17 grados bajo cero de media, y esa agua no se congela, porque la sal baja su punto de congelación. Es una cinta roja sobre el hielo."
+   },
+   {
+    "clip": "snowy village winter",
+    "emoji": "🏘️",
+    "numero": 3,
+    "texto": "Oymyakon (Rusia): casi -68 °C, el lugar habitado más frío.",
+    "titulo": "El pueblo más frío",
+    "voz": "Número 3: el pueblo más frío. En Oymyakon, en Rusia, viven personas durante todo el año. Allí se midieron casi 68 grados bajo cero, el lugar habitado más frío del planeta. Es una temperatura que casi nadie podría soportar sin mucha ropa de abrigo. Y aun así, la vida sigue: es un lugar donde el invierno manda, pero hay quien lo llama hogar."
+   },
+   {
+    "clip": "beetle on snow",
+    "emoji": "🪲",
+    "numero": 2,
+    "texto": "Se congela y sobrevive hasta unos -76 °C en laboratorio.",
+    "titulo": "El escarabajo congelado",
+    "voz": "Número 2: el escarabajo que se congela y sigue vivo. En Alaska vive el escarabajo Upis ceramboides. Con mucho frío, su cuerpo se congela hacia los 7 grados bajo cero, pero no muere. Saca el agua de sus células, para que el hielo no las rompa. En el laboratorio ha aguantado hasta unos 76 grados bajo cero."
+   },
+   {
+    "clip": "ice crystals macro",
+    "emoji": "🥶",
+    "numero": 1,
+    "texto": "-89,2 °C en Vostok, la temperatura más baja medida en una estación.",
+    "titulo": "El frío récord de la Tierra",
+    "voz": "Número 1: el lugar más frío de la Tierra. En la estación Vostok, en la Antártida, el 21 de julio de 1983 se midieron 89,2 grados bajo cero. Es la temperatura más baja medida en una estación meteorológica de nuestro planeta. Está a unos 3.500 metros de altitud, en pleno hielo. Un frío que nada tiene que ver con un invierno normal."
+   }
+  ]
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos del frío y del calor",
+ "formato": "vof",
+ "episodio": 36,
+ "hook_emoji": "🌡️",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 7/12/2026: frío y heladas del puente (AEMET)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #36 Mitos del frío y del calor 🌡️",
+ "clips": [
+  "boiling water pot",
+  "snow mountain peak",
+  "polar ice landscape",
+  "dry ice fog",
+  "thermometer cold"
+ ],
+ "es": {
+  "hook": [
+   "¿HIERVE SIEMPRE A 100 GRADOS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "💧",
+    "El agua siempre hierve a 100 °C",
+    false,
+    "En lo alto de una montaña hierve a menos"
+   ],
+   [
+    "🧭",
+    "El Polo Norte es el lugar más frío de la Tierra",
+    false,
+    "La Antártida es mucho más fría"
+   ],
+   [
+    "🧊",
+    "El hielo seco no está hecho de agua",
+    true,
+    "Es dióxido de carbono sólido, a -78 °C"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Tres mitos helados?",
+   [
+    "El agua siempre hierve a 100.",
+    "¡Falso! Varía según altitud."
+   ],
+   [
+    "Polo Norte: el lugar más frío.",
+    "¡Falso! Gana la Antártida."
+   ],
+   [
+    "El hielo seco no es agua.",
+    "¡Verdadero! Es gas congelado."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Hierve siempre a 100 °C? 🌡️ Verdadero o falso #36",
+  "descripcion": "Tres mitos sobre el frío y el calor: el agua, los polos y el hielo seco. ¿Cuántos aciertas? 🌡️\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #frio #curiosidades",
+  "tags": [
+   "hierve a 100 grados",
+   "hielo seco",
+   "polo norte",
+   "verdadero o falso",
+   "mitos de ciencia",
+   "sabías que"
+  ]
+ }
+}
