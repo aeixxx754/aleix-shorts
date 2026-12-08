@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de los árboles",
+ "formato": "vof",
+ "episodio": 37,
+ "hook_emoji": "🌲",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 8/12/2026: árboles, pinos y piñas (festivo, montaje del árbol de Navidad)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #37 Mitos de los árboles 🌲",
+ "clips": [
+  "nail in tree trunk",
+  "forest trees growing",
+  "ancient bristlecone pine",
+  "evergreen pine needles",
+  "tree rings close up"
+ ],
+ "es": {
+  "hook": [
+   "¿SUBE UN CLAVO CON EL ÁRBOL?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🔨",
+    "Un clavo en el tronco sube cuando el árbol crece",
+    false,
+    "El árbol crece por la punta: el clavo no sube"
+   ],
+   [
+    "⏳",
+    "Hay árboles vivos más viejos que las pirámides",
+    true,
+    "Un pino de unos 4.800 años; Giza, unos 4.600"
+   ],
+   [
+    "🍃",
+    "Los árboles de hoja perenne nunca pierden hojas",
+    false,
+    "Las cambian poco a poco, sin quedarse pelados"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Tres mitos de árboles?",
+   [
+    "Un clavo sube con el árbol.",
+    "¡Falso! Se queda quieto."
+   ],
+   [
+    "Árboles más viejos que pirámides.",
+    "¡Verdadero! 4.800 años."
+   ],
+   [
+    "Los perennes nunca pierden hojas.",
+    "¡Falso! Las renuevan siempre."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #37: ¿sube un clavo con el árbol? 🌲",
+  "descripcion": "Tres mitos de los árboles: el clavo en el tronco, los árboles más viejos y las hojas perennes. ¿Cuántos aciertas? 🌲\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #arboles #curiosidades",
+  "tags": [
+   "mitos de los árboles",
+   "hoja perenne",
+   "árboles más viejos",
+   "verdadero o falso",
+   "mitos de naturaleza",
+   "sabías que"
+  ]
+ }
+}
