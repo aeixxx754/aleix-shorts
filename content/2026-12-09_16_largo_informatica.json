@@ -1,0 +1,153 @@
+{
+ "tipo": "largo",
+ "tema": "10 curiosidades de la informática que parecen inventadas",
+ "hook_emoji": "💻",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "tendencia": "Tendencia del 9/12/2026: Día de la Informática",
+ "es": {
+  "miniatura": {
+   "colores": [
+    "#6D28D9",
+    "#06B6D4"
+   ],
+   "composicion": "emoji-derecha",
+   "emoji": "💾",
+   "etiqueta": "TOP 10",
+   "texto": "¿ESTO ERA UN ORDENADOR?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#F97316",
+     "#DC2626"
+    ],
+    "composicion": "emoji-izquierda",
+    "emoji": "🖥️",
+    "etiqueta": "¿REAL?",
+    "texto": "1 TONELADA DE MEMORIA"
+   },
+   {
+    "colores": [
+     "#FACC15",
+     "#16A34A"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "📱",
+    "etiqueta": "#1 TE SORPRENDE",
+    "texto": "TU MÓVIL VS 1970"
+   }
+  ],
+  "intro": {
+   "clip": "computer circuit board",
+   "emoji": "💻",
+   "texto": [
+    "10 CURIOSIDADES DE LA INFORMÁTICA",
+    "¿serán reales?"
+   ],
+   "voz": "¿Cuánto pesaba el primer disco duro? ¿Por qué el ratón se llama ratón? ¿Y qué es un bicho informático? Hoy se celebra el Día de la Informática y vas a conocer diez curiosidades que parecen inventadas, pero son reales. Quédate hasta el final, porque el número uno es el más sorprendente."
+  },
+  "outro": {
+   "clip": "laptop keyboard typing",
+   "texto": [
+    "¿CUÁL ES TU FAVORITO?",
+    "Comenta su número y suscríbete"
+   ],
+   "voz": "¿Cuál es tu número favorito? Cuéntamelo en los comentarios y suscríbete para más curiosidades cada día."
+  },
+  "tags": [
+   "curiosidades de la informática",
+   "historia de los ordenadores",
+   "día de la informática",
+   "primer ordenador",
+   "top 10",
+   "datos curiosos",
+   "sabías que",
+   "tecnología"
+  ],
+  "primer_comentario": "¿Con qué número te quedas? Cuéntamelo y dime cuál no sabías 👇",
+  "descripcion": "Diez curiosidades de la informática que parecen inventadas: un disco duro de una tonelada, un ratón de madera, una polilla en un ordenador y la memoria tejida a mano que llegó a la Luna. ¿Con cuál te quedas?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:20 #10 El ladrillo del ordenador\n0:45 #9 Una palabra con orden\n1:12 #8 El salvapantallas no ahorra\n1:36 #7 De 2.300 a 10.000 millones\n2:01 #6 El ratón de madera\n2:26 #5 El bicho de verdad\n2:51 #4 El susto del año 2000\n3:19 #3 Un disco duro de 1 tonelada\n3:44 #2 ENIAC: 27 toneladas\n4:11 #1 El ordenador del Apolo\n4:36 Final\n\n#informática #curiosidades #datoscuriosos #tecnología",
+  "titulo": "10 curiosidades de la informática que parecen inventadas 💻",
+  "items": [
+   {
+    "clip": "binary code screen",
+    "emoji": "🧱",
+    "numero": 10,
+    "texto": "Un bit es un 0 o un 1; ocho bits forman un byte.",
+    "titulo": "El ladrillo del ordenador",
+    "voz": "Número 10: el bit. Un ordenador solo entiende ceros y unos. Cada cero o uno se llama bit, una palabra que viene de «binary digit», dígito binario. Y ocho bits juntos forman un byte. Con un solo byte puedes escribir una letra. Es como si todo lo que ves en una pantalla estuviera hecho con ladrillos diminutos de solo dos colores."
+   },
+   {
+    "clip": "paris eiffel tower",
+    "emoji": "🇫🇷",
+    "numero": 9,
+    "texto": "«Ordenador» nació en Francia en 1955: «el que pone orden».",
+    "titulo": "Una palabra con orden",
+    "voz": "Número 9: una palabra francesa. En España decimos «ordenador», pero esa palabra nació en Francia en 1955. Una empresa pidió ayuda para elegir un nombre, y propusieron «ordinateur», que significa el que pone orden. Era una forma elegante de decir computadora. Y mientras en España se dice ordenador, en América Latina se dice computadora."
+   },
+   {
+    "clip": "old computer monitor",
+    "emoji": "🖼️",
+    "numero": 8,
+    "texto": "Se creó para proteger pantallas antiguas, no para ahorrar energía.",
+    "titulo": "El salvapantallas no ahorra",
+    "voz": "Número 8: el salvapantallas. Mucha gente cree que ahorra energía, pero es falso. Se inventó para proteger las pantallas antiguas, que se podían quemar si mostraban la misma imagen durante horas. Hoy casi no hace falta, y además mantiene la pantalla encendida. Si quieres ahorrar energía de verdad, lo mejor es apagarla o dejarla en reposo."
+   },
+   {
+    "clip": "microchip circuit board macro",
+    "emoji": "🔬",
+    "numero": 7,
+    "texto": "1971: 2.300 transistores. Hoy: más de 10.000 millones.",
+    "titulo": "De 2.300 a 10.000 millones",
+    "voz": "Número 7: el primer microprocesador. En 1971 salió el primer microprocesador comercial, un chip con unos 2.300 transistores. Hoy, los chips de un móvil superan los 10.000 millones. Es como pasar de un pueblo pequeño a más habitantes que toda la población de la Tierra. Y lo más increíble es que todo eso cabe dentro de tu móvil."
+   },
+   {
+    "clip": "wooden box vintage",
+    "emoji": "🖱️",
+    "numero": 6,
+    "texto": "El primer ratón (1964) tenía una carcasa de madera.",
+    "titulo": "El ratón de madera",
+    "voz": "Número 6: el ratón de madera. El primer ratón de ordenador se diseñó en 1964, y su carcasa era de madera. Por dentro llevaba ruedas metálicas que detectaban cómo lo movías. Imagina trabajar hoy con una cajita de madera en la mano para mover el cursor. Parece una broma, pero fue un invento muy serio que cambió la forma de usar los ordenadores."
+   },
+   {
+    "clip": "moth close up",
+    "emoji": "🪲",
+    "numero": 5,
+    "texto": "En 1947 apareció una polilla dentro de un ordenador averiado.",
+    "titulo": "El bicho de verdad",
+    "voz": "Número 5: la polilla del ordenador. En 1947, unos ingenieros encontraron una polilla dentro de un ordenador gigante que fallaba. La pegaron en el cuaderno de registro y escribieron que era un caso real de bicho. La palabra «bug», bicho en inglés, ya se usaba antes en ingeniería, pero esta anécdota la hizo famosa en todo el mundo."
+   },
+   {
+    "clip": "calendar new year fireworks",
+    "emoji": "📅",
+    "numero": 4,
+    "texto": "El año se guardaba con 2 cifras para ahorrar memoria.",
+    "titulo": "El susto del año 2000",
+    "voz": "Número 4: el error del año 2000. Durante décadas, muchos programas guardaban el año con solo dos cifras para ahorrar memoria. Por eso, el 2000 podía confundirse con 1900. Se temía que fallaran muchos sistemas el 1 de enero. Se revisaron los programas durante años, y casi no hubo problemas. A veces un desastre se evita porque alguien se lo toma muy en serio."
+   },
+   {
+    "clip": "server room data storage",
+    "emoji": "💾",
+    "numero": 3,
+    "texto": "En 1956: más de 1 tonelada para 3,75 megas de datos.",
+    "titulo": "Un disco duro de 1 tonelada",
+    "voz": "Número 3: el primer disco duro. Salió en 1956 y pesaba más de una tonelada. Por dentro tenía 50 discos enormes que giraban sin parar, y guardaba menos de cuatro megabytes. Hoy eso es más o menos lo que ocupa una sola foto de tu móvil. Imagina necesitar una grúa para mover una fotografía. Era una maravilla de su tiempo."
+   },
+   {
+    "clip": "vacuum tubes glowing",
+    "emoji": "🏭",
+    "numero": 2,
+    "texto": "Pesaba unas 27 toneladas y tenía 17.468 válvulas.",
+    "titulo": "ENIAC: 27 toneladas",
+    "voz": "Número 2: ENIAC. En 1946 se terminó este ordenador gigante. Pesaba 27 toneladas y tenía más de 17.000 válvulas de vidrio, que se calentaban como bombillas. Hacía en segundos cálculos que a una persona le llevarían horas. Pero hoy una simple calculadora de bolsillo le gana en potencia. Es como si un camión entero hiciera el trabajo de un llavero."
+   },
+   {
+    "clip": "moon surface space",
+    "emoji": "🌙",
+    "numero": 1,
+    "texto": "Unos 4 KB de memoria de trabajo y 72 KB tejidos a mano con hilos.",
+    "titulo": "El ordenador del Apolo",
+    "voz": "Número 1: el ordenador de la Luna. Las naves Apolo llevaban un ordenador con unos 4 kilobytes de memoria de trabajo y 72 de memoria fija. Esa memoria fija se tejía a mano: un hilo que pasaba por un anillo era un uno, y uno que lo evitaba, un cero. Con menos memoria que una foto de móvil, ayudó a llevar astronautas hasta la Luna."
+   }
+  ]
+ }
+}

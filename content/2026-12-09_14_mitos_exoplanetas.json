@@ -1,0 +1,73 @@
+{
+ "tema": "Mitos de los exoplanetas",
+ "formato": "vof",
+ "episodio": 38,
+ "hook_emoji": "🪐",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 9/12/2026: noticias de exoplanetas (EFE, 8/12)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "starry sky galaxy",
+  "telescope night sky",
+  "nebula space",
+  "planet space orbit",
+  "stars milky way"
+ ],
+ "es": {
+  "hook": [
+   "¿CUÁNTO SABES DE EXOPLANETAS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "📸",
+    "Nunca se ha fotografiado un planeta de otra estrella",
+    false,
+    "Hay decenas captados con imagen directa"
+   ],
+   [
+    "☀️",
+    "Existen planetas que giran alrededor de dos soles",
+    true,
+    "Se llaman planetas circumbinarios"
+   ],
+   [
+    "🪐",
+    "Casi todos los exoplanetas son gigantes de gas",
+    false,
+    "Hay muchísimos rocosos y tipo Neptuno"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Otros planetas?",
+   [
+    "Nunca se fotografió uno.",
+    "¡Falso! Hay decenas."
+   ],
+   [
+    "Hay planetas con dos soles.",
+    "¡Verdadero! Sí existen."
+   ],
+   [
+    "Casi todos son gaseosos.",
+    "¡Falso! Hay rocosos."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #38: mitos de otros planetas 🪐",
+  "descripcion": "Tres mitos sobre los planetas de otras estrellas. ¿Cuántos aciertas? 🪐\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #exoplanetas #astronomía",
+  "tags": [
+   "exoplanetas",
+   "planetas de otras estrellas",
+   "verdadero o falso",
+   "mitos de astronomía",
+   "curiosidades del espacio",
+   "sabías que"
+  ]
+ }
+}
