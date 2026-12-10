@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de las estrellas fugaces y los meteoritos",
+ "formato": "vof",
+ "episodio": 39,
+ "hook_emoji": "🌠",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 10/12/2026: Gemínidas (máximo el 14/12)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "Estrellas fugaces: ¿verdadero o falso? #39 🌠",
+ "clips": [
+  "shooting star night sky",
+  "meteorite rock",
+  "meteor streak sky",
+  "starry sky timelapse",
+  "milky way night"
+ ],
+ "es": {
+  "hook": [
+   "ESTRELLAS FUGACES: ¿ACIERTAS 3?",
+   "antes de las Gemínidas"
+  ],
+  "facts": [
+   [
+    "🔥",
+    "Un meteorito recién caído quema al tocarlo",
+    false,
+    "Suele llegar frío o apenas tibio"
+   ],
+   [
+    "🪨",
+    "Si la roca llega al suelo, se llama meteorito",
+    true,
+    "En el aire es meteoro; en el suelo, meteorito"
+   ],
+   [
+    "🌍",
+    "Cada día cae a la Tierra polvo del espacio",
+    true,
+    "Toneladas cada día, según los estudios"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Aciertas las tres?",
+   [
+    "Un meteorito recién caído quema.",
+    "¡Falso! Llega frío."
+   ],
+   [
+    "Si llega al suelo, es meteorito.",
+    "¡Verdadero! Así se llama."
+   ],
+   [
+    "Cada día cae polvo espacial.",
+    "¡Verdadero! Toneladas."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Un meteorito quema al tocarlo? 🌠 Verdadero o falso #39",
+  "descripcion": "Tres mitos de las estrellas fugaces y los meteoritos, justo antes de las Gemínidas. ¿Cuántos aciertas? 🌠\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #Gemínidas #estrellasfugaces",
+  "tags": [
+   "estrellas fugaces",
+   "Gemínidas 2026",
+   "meteoritos",
+   "verdadero o falso",
+   "mitos del espacio",
+   "sabías que"
+  ]
+ }
+}

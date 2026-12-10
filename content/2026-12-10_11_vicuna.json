@@ -1,0 +1,65 @@
+{
+ "tema": "Animales increíbles: la vicuña",
+ "formato": "datos",
+ "serie": "Animales increíbles",
+ "episodio": 36,
+ "hook_emoji": "🦙",
+ "cat": "PETS_ANIMALS",
+ "estilo_gancho": "pregunta-tu",
+ "tendencia": "Relacionado con la tendencia (Día Internacional de las Montañas, 11/12: vive en los Andes) · plan del 10/12/2026",
+ "primer_comentario": "Comenta 🦙 si conocías a la vicuña",
+ "clips": [
+  "vicuna andes",
+  "vicuna close up",
+  "andes mountains",
+  "vicuna herd grassland",
+  "andes landscape"
+ ],
+ "es": {
+  "hook": [
+   "¿TUS DIENTES CRECEN SIEMPRE?",
+   "los de este animal, sí"
+  ],
+  "facts": [
+   [
+    "🦷",
+    "Sus dientes de delante",
+    "NO PARAN DE CRECER",
+    "toda su vida, como los de un roedor"
+   ],
+   [
+    "🏔️",
+    "Vive en los Andes",
+    "HASTA 4.800 METROS",
+    "a más de 3.200 metros de altura"
+   ],
+   [
+    "📈",
+    "En los años 60 quedaban",
+    "UNAS 10.000",
+    "hoy son más de 460.000"
+   ]
+  ],
+  "outro": [
+   "¿Cuál no sabías?",
+   "Comenta SÍ si lo sabías"
+  ],
+  "voz": [
+   "¿Tus dientes crecen siempre?",
+   "Los de la vicuña, sí: nunca dejan de crecer.",
+   "Vive en los Andes, hasta 4.800 metros de altura.",
+   "Quedaban unas 10.000. Hoy, más de 460.000.",
+   "¡Suscríbete!"
+  ],
+  "titulo": "Animales increíbles #36: la vicuña, ¿dientes sin fin? 🦙",
+  "descripcion": "La vicuña: dientes que no paran de crecer y una vida a más de 3.000 metros en los Andes. 🦙\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #animales #vicuña #DiaDeLasMontañas",
+  "tags": [
+   "vicuña",
+   "animales de los Andes",
+   "animales de montaña",
+   "animales increíbles",
+   "curiosidades de animales",
+   "datos curiosos"
+  ]
+ }
+}
