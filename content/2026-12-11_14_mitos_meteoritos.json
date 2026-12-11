@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de los meteoritos y las Gemínidas",
+ "formato": "vof",
+ "episodio": 40,
+ "hook_emoji": "☄️",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 11/12/2026: Gemínidas (máximo el 14/12) → meteoritos",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #40: mitos de los meteoritos ☄️",
+ "clips": [
+  "meteorite rock",
+  "magnet metal",
+  "mars surface",
+  "meteor shower",
+  "night sky southern"
+ ],
+ "es": {
+  "hook": [
+   "¿ACIERTAS 3 DE METEORITOS?",
+   "Gemínidas este finde"
+  ],
+  "facts": [
+   [
+    "🧲",
+    "Un imán no se pega a un meteorito",
+    false,
+    "Casi todos llevan hierro y lo atraen"
+   ],
+   [
+    "🔴",
+    "En la Tierra hay rocas que vinieron de Marte",
+    true,
+    "Se conocen cientos de meteoritos marcianos"
+   ],
+   [
+    "🌠",
+    "Las Gemínidas solo se ven desde el hemisferio norte",
+    false,
+    "También desde casi todo el sur, más bajas"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Aciertas tres de meteoritos?",
+   [
+    "Un imán no atrae meteoritos.",
+    "¡Falso! Casi siempre sí."
+   ],
+   [
+    "Hay rocas de Marte aquí.",
+    "¡Verdadero! Cientos."
+   ],
+   [
+    "Gemínidas: solo en el norte.",
+    "¡Falso! Y en el sur."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "Meteoritos: ¿cuántos mitos aciertas? ☄️",
+  "descripcion": "¿Verdadero o falso? #40: tres mitos de los meteoritos y las Gemínidas. ¿Cuántos aciertas? ☄️\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #meteoritos #Gemínidas",
+  "tags": [
+   "meteoritos",
+   "Gemínidas",
+   "mitos del espacio",
+   "verdadero o falso",
+   "curiosidades del espacio",
+   "sabías que"
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "tipo": "largo",
+ "tema": "10 meteoritos que parecen inventados",
+ "hook_emoji": "☄️",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "tendencia": "Tendencia del 11/12/2026: Gemínidas (máximo el 14/12) → meteoritos",
+ "es": {
+  "intro": {
+   "clip": "meteor shower night sky",
+   "emoji": "☄️",
+   "texto": [
+    "10 METEORITOS INCREÍBLES",
+    "¿parecen inventados?"
+   ],
+   "voz": "¿Una piedra del cielo que pesa como diez elefantes? ¿Agua escondida dentro de una roca del espacio? Este fin de semana llegan las Gemínidas, y hoy vas a conocer diez meteoritos que parecen inventados, pero son reales. Quédate hasta el final, porque el número uno es el más sorprendente de todos."
+  },
+  "items": [
+   {
+    "clip": "meteor crater desert",
+    "emoji": "🕳️",
+    "numero": 10,
+    "texto": "Arizona: un cráter de más de 1 km hecho hace unos 50.000 años.",
+    "titulo": "Un agujero de 1,2 km",
+    "voz": "Número 10: el Cráter del Meteorito, en Arizona. Mide más de un kilómetro de ancho y unos 180 metros de hondo. Lo hizo hace unos 50.000 años una roca de hierro de unos 50 metros. Es como un estadio gigante excavado en mitad del desierto. Hoy es uno de los cráteres mejor conservados de la Tierra, y se puede visitar."
+   },
+   {
+    "clip": "snowy forest",
+    "emoji": "🌧️",
+    "numero": 9,
+    "texto": "Rusia, 1947: miles de trozos de hierro y unas 23 toneladas recogidas.",
+    "titulo": "Una lluvia de hierro",
+    "voz": "Número 9: la lluvia de hierro de Sijoté-Alín, en el este de Rusia. En 1947, un meteorito de hierro se rompió en el aire y cayó como una lluvia de trozos. Dejó más de cien cráteres pequeños en un bosque nevado. Se recogieron unas 23 toneladas de metal. Es como si el cielo hubiera granizado hierro durante unos segundos."
+   },
+   {
+    "clip": "metal texture macro",
+    "emoji": "🔷",
+    "numero": 8,
+    "texto": "Al cortar un meteorito de hierro aparece una rejilla de cristales.",
+    "titulo": "Cristales imposibles",
+    "voz": "Número 8: el dibujo secreto de los meteoritos de hierro. Si cortas uno, lo pules y le pones un líquido especial, aparece una rejilla de cristales brillantes. Se formó en el corazón de un asteroide, que se enfrió poquito a poco durante millones de años. En la Tierra no se puede fabricar igual. Es como la huella dactilar del espacio."
+   },
+   {
+    "clip": "dry plains landscape",
+    "emoji": "🌌",
+    "numero": 7,
+    "texto": "Argentina: al menos 26 cráteres y más de 100 toneladas de hierro.",
+    "titulo": "Campo del Cielo",
+    "voz": "Número 7: Campo del Cielo, en el Chaco, Argentina. Hace entre 4.000 y 5.000 años cayó allí una lluvia de meteoritos de hierro. Dejó al menos 26 cráteres en una franja de unos 20 kilómetros. Desde entonces se han recogido más de 100 toneladas de hierro. Su propio nombre ya lo dice todo: un campo que cayó del cielo."
+   },
+   {
+    "clip": "asteroid space",
+    "emoji": "🪨",
+    "numero": 6,
+    "texto": "Alrededor del 6 % de los meteoritos vienen del asteroide Vesta.",
+    "titulo": "Trocitos de Vesta",
+    "voz": "Número 6: hay trocitos de un asteroide concreto en museos de todo el mundo. Se llama Vesta y es uno de los más grandes del cinturón de asteroides. Hace muchísimo tiempo sufrió un choque enorme que lanzó rocas al espacio. Hoy, alrededor del 6 % de los meteoritos que encontramos vienen de allí. Una nave espacial lo visitó y lo confirmó."
+   },
+   {
+    "clip": "salt crystals macro",
+    "emoji": "💧",
+    "numero": 5,
+    "texto": "Texas, 1998: cristales de sal con gotitas de agua muy antigua.",
+    "titulo": "Agua de otro tiempo",
+    "voz": "Número 5: un meteorito con agua dentro. Cayó en Texas en 1998, y en su interior tenía cristales de sal de color morado. Al mirarlos con el microscopio, los científicos vieron algo increíble: gotitas de agua líquida atrapadas desde los comienzos del sistema solar. Es agua de hace unos 4.500 millones de años. Como una botella con un mensaje del pasado."
+   },
+   {
+    "clip": "rock close up",
+    "emoji": "✨",
+    "numero": 4,
+    "texto": "México, 1969: guarda los sólidos más antiguos del sistema solar.",
+    "titulo": "Lo más antiguo",
+    "voz": "Número 4: el meteorito de Allende, que cayó en Chihuahua, México, en 1969. Se rompió en miles de trozos y se recogieron más de 2 toneladas. Dentro tiene unas manchitas blancas que son los sólidos más antiguos del sistema solar: unos 4.567 millones de años. Son más viejas que la propia Tierra. Tenerlas en la mano es tocar el comienzo de todo."
+   },
+   {
+    "clip": "yucatan coast",
+    "emoji": "🦖",
+    "numero": 3,
+    "texto": "México: un asteroide de 10 km dejó un cráter de unos 180 km.",
+    "titulo": "El cráter escondido",
+    "voz": "Número 3: el cráter de Chicxulub, en la península de Yucatán, México. Hace 66 millones de años chocó allí un asteroide de unos 10 kilómetros. Dejó un cráter de unos 180 kilómetros, que hoy está escondido bajo tierra y bajo el mar. Ese choque cambió el clima de todo el planeta y se relaciona con el final de los grandes dinosaurios."
+   },
+   {
+    "clip": "african savanna",
+    "emoji": "⚖️",
+    "numero": 2,
+    "texto": "Namibia: el mayor meteorito conocido, y sigue donde cayó.",
+    "titulo": "60 toneladas de hierro",
+    "voz": "Número 2: el meteorito de Hoba, en Namibia. Es el más grande que se conoce: unas 60 toneladas de hierro y níquel, más o menos lo que pesan diez elefantes juntos. Lo encontraron en 1920, cuando un arado chocó con él. Es tan pesado que nunca se ha movido de donde cayó. Y lo más raro de todo: no dejó cráter."
+   },
+   {
+    "clip": "stars milky way",
+    "emoji": "🌟",
+    "numero": 1,
+    "texto": "Australia, 1969: lleva polvo de estrellas más antiguo que el Sol.",
+    "titulo": "Más viejo que el Sol",
+    "voz": "Número 1: el meteorito de Murchison, que cayó en Australia en 1969. Dentro lleva granitos de polvo de estrellas que se formaron antes que el Sol. Algunos tienen más de 5.500 millones de años, y el Sol tiene unos 4.600 millones. Es el material más antiguo que se ha encontrado en la Tierra. Cabe en tu mano y es más viejo que el propio Sol."
+   }
+  ],
+  "outro": {
+   "clip": "night sky stars",
+   "texto": [
+    "¿Cuál te sorprendió más?",
+    "Comenta tu número favorito"
+   ],
+   "voz": "¿Cuál te ha sorprendido más? Comenta tu número favorito y suscríbete para descubrir datos increíbles cada día."
+  },
+  "miniatura": {
+   "colores": [
+    "#F97316",
+    "#7C3AED"
+   ],
+   "composicion": "emoji-derecha",
+   "emoji": "☄️",
+   "etiqueta": "TOP 10",
+   "texto": "¿ESTO CAYÓ DEL CIELO?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#DC2626",
+     "#FACC15"
+    ],
+    "composicion": "emoji-izquierda",
+    "emoji": "🪨",
+    "etiqueta": "¿REAL?",
+    "texto": "60 TONELADAS DEL CIELO"
+   },
+   {
+    "colores": [
+     "#0EA5E9",
+     "#1E3A8A"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "🌟",
+    "etiqueta": "#1 TE SORPRENDE",
+    "texto": "¿MÁS VIEJO QUE EL SOL?"
+   }
+  ],
+  "titulo": "10 meteoritos que parecen inventados (y son reales) ☄️",
+  "descripcion": "Diez meteoritos que parecen inventados: una lluvia de hierro, un cráter escondido en México, un gigante de 60 toneladas en Namibia y una roca con agua de los comienzos del sistema solar. Justo a tiempo para las Gemínidas. ¿Cuál es tu favorito?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:20 #10 Un agujero de 1,2 km\n0:45 #9 Una lluvia de hierro\n1:10 #8 Cristales imposibles\n1:34 #7 Campo del Cielo\n1:59 #6 Trocitos de Vesta\n2:25 #5 Agua de otro tiempo\n2:53 #4 Lo más antiguo\n3:20 #3 El cráter escondido\n3:45 #2 60 toneladas de hierro\n4:09 #1 Más viejo que el Sol\n4:36 Final\n\n#meteoritos #Gemínidas #espacio #datoscuriosos #curiosidades",
+  "tags": [
+   "meteoritos",
+   "meteoritos famosos",
+   "Gemínidas 2026",
+   "rocas del espacio",
+   "cráteres de meteorito",
+   "curiosidades del espacio",
+   "top 10",
+   "datos curiosos"
+  ],
+  "primer_comentario": "¿Cuál te sorprendió más? Comenta el número 👇☄️"
+ }
+}
