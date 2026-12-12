@@ -11,7 +11,7 @@ Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se
 - Verificación: el plan (Irene, nota 8) y además esta mañana: cobertura del estudio de Nature 2025 (Dreyer et al.: brújula estelar, hasta 1.000 km, primer invertebrado conocido; con nubes se guían por el campo magnético). En el turrón, el dato «dura 10-12 meses» se ha cambiado: las fuentes no coinciden (10-12, 12 o 15-18 meses) → **«mejor fuera de la nevera, en sitio fresco y seco» (OCU)**. Voces acortadas (no cabían): finales de polilla, Géminis y turrón → «¡Suscríbete!», gancho de la vof → «¿Aciertas los mitos?». Textos de Géminis reajustados para que no quede una palabra sola en una línea.
 - Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
 - Tendencias: por la mañana nada apto más fuerte (balance de búsquedas del año, política, sucesos) → se mantiene el plan. Tendencia por vídeo: 11 h polilla bogong #38 (relacionado: Gemínidas/estrellas), 14 h vof #41 mitos de las estrellas (tendencia: Gemínidas), 17 h Géminis, Cástor y Pólux (tendencia: Gemínidas), 20 h turrón (segundo nicho: Navidad). Sin vídeo largo (37 días desde el 5/11, impar).
-- Créditos ElevenLabs: 95 % (203.528) antes de renderizar, 95 % (~203.200) después; se renuevan el 2027-01-02.
+- Créditos ElevenLabs: 95 % (203.528) antes de renderizar, 94 % (203.069) después; se renuevan el 2027-01-02.
 - Programados 4 de 4, todos con voz y primer comentario.
 
 ## 2026-12-11
