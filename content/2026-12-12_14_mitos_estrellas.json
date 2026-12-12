@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de las estrellas",
+ "formato": "vof",
+ "episodio": 41,
+ "hook_emoji": "🌟",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 12/12/2026: Gemínidas (máximo el 14/12) → estrellas y Géminis",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Parpadean las estrellas? Verdadero o falso #41 🌟",
+ "clips": [
+  "night sky stars",
+  "twinkling stars",
+  "planet jupiter space",
+  "blue star nebula",
+  "milky way night"
+ ],
+ "es": {
+  "hook": [
+   "¿ACIERTAS 3 MITOS DE ESTRELLAS?",
+   "antes de las Gemínidas"
+  ],
+  "facts": [
+   [
+    "✨",
+    "Las estrellas parpadean por sí solas",
+    false,
+    "Es la atmósfera la que mueve su luz"
+   ],
+   [
+    "🪐",
+    "Los planetas parpadean menos que las estrellas",
+    true,
+    "Se ven como discos, no como puntos"
+   ],
+   [
+    "🔴",
+    "Las estrellas rojas son las más calientes",
+    false,
+    "Las azules son las más calientes"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Aciertas los mitos?",
+   [
+    "Las estrellas parpadean solas.",
+    "¡Falso! Es el aire."
+   ],
+   [
+    "Los planetas parpadean menos.",
+    "¡Verdadero! Son discos."
+   ],
+   [
+    "Las estrellas rojas son más calientes.",
+    "¡Falso! Son más frías."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "Estrellas: ¿cuántos mitos aciertas? 🌟 Verdadero o falso #41",
+  "descripcion": "¿Verdadero o falso? #41: tres mitos de las estrellas, justo antes de las Gemínidas. ¿Cuántos aciertas? 🌟\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #estrellas #Gemínidas",
+  "tags": [
+   "estrellas",
+   "mitos de las estrellas",
+   "Gemínidas 2026",
+   "verdadero o falso",
+   "curiosidades del espacio",
+   "sabías que"
+  ]
+ }
+}
