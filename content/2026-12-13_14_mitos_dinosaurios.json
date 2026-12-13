@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de dinosaurios",
+ "formato": "vof",
+ "episodio": 42,
+ "hook_emoji": "🦕",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 13/12/2026: dinosaurios (estudio del Velociraptor, PNAS 7/12)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #42: mitos de dinosaurios 🦕",
+ "clips": [
+  "fossil museum",
+  "fern forest",
+  "grass wind",
+  "rock layers canyon",
+  "volcano landscape"
+ ],
+ "es": {
+  "hook": [
+   "¿ACIERTAS 3 DE DINOSAURIOS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🦎",
+    "El Dimetrodon, el de la vela, era un dinosaurio",
+    false,
+    "Es más pariente de los mamíferos"
+   ],
+   [
+    "🌾",
+    "Algunos dinosaurios comían hierba",
+    true,
+    "Hallada en sus cacas fósiles"
+   ],
+   [
+    "🦕",
+    "El Triceratops conoció al Estegosaurio",
+    false,
+    "Los separan unos 80 millones de años"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Aciertas tres de dinosaurios?",
+   [
+    "Dimetrodon era un dinosaurio.",
+    "¡Falso! Ni cerca."
+   ],
+   [
+    "Algunos comían hierba.",
+    "¡Verdadero! Lo hacían."
+   ],
+   [
+    "Triceratops vio al Estegosaurio.",
+    "¡Falso! Jamás coincidieron."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "Dinosaurios: ¿cuántos mitos aciertas? 🦕",
+  "descripcion": "¿Verdadero o falso? #42: tres mitos de dinosaurios que engañan a casi cualquiera. 🦕\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #dinosaurios #VerdaderoOFalso",
+  "tags": [
+   "mitos de dinosaurios",
+   "dinosaurios",
+   "Dimetrodon",
+   "Triceratops",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}

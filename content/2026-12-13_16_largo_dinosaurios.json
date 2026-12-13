@@ -1,0 +1,153 @@
+{
+ "tipo": "largo",
+ "tema": "10 secretos de dinosaurios que la ciencia ha descubierto",
+ "hook_emoji": "🦖",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "tendencia": "Tendencia del 13/12/2026: dinosaurios (estudio del Velociraptor, PNAS 7/12)",
+ "es": {
+  "intro": {
+   "clip": "rock layers canyon",
+   "emoji": "🦖",
+   "texto": [
+    "10 SECRETOS DE DINOSAURIOS",
+    "¿cómo lo sabemos?"
+   ],
+   "voz": "¿De qué color eran los dinosaurios? ¿Cómo dormían? ¿Cuántos años vivían? Parece imposible saberlo, pero los fósiles guardan pistas asombrosas. Hoy vas a descubrir diez secretos que la ciencia ha conseguido desenterrar. Quédate hasta el final, porque el número uno parece de otro mundo."
+  },
+  "items": [
+   {
+    "numero": 10,
+    "emoji": "🌳",
+    "titulo": "Anillos en los huesos",
+    "texto": "Muchos huesos guardan líneas que se cuentan como en un árbol.",
+    "voz": "Número 10: los huesos de dinosaurio tienen anillos, como los árboles. Al cortar un hueso muy fino y mirarlo al microscopio aparecen líneas de crecimiento. Contándolas, los científicos calculan la edad del animal y lo rápido que crecía. Así han descubierto que el Tyrannosaurus rex daba un enorme estirón cuando era adolescente.",
+    "clip": "fossil bone close up"
+   },
+   {
+    "numero": 9,
+    "emoji": "🪺",
+    "titulo": "Nidos en grupo",
+    "texto": "Maiasaura anidaba en colonias y cuidaba de sus crías.",
+    "voz": "Número 9: la Maiasaura, cuyo nombre significa «buena madre lagarto». En Montana aparecieron muchos nidos juntos, así que anidaban en grupo, como hacen hoy muchas aves. Las crías crecían a toda velocidad y los adultos seguramente las cuidaban. En unos ocho años ya eran adultos de más de dos toneladas, más que un coche grande.",
+    "clip": "bird nest eggs"
+   },
+   {
+    "numero": 8,
+    "emoji": "👣",
+    "titulo": "La pared de huellas",
+    "texto": "Bolivia: miles de huellas en una pared casi vertical.",
+    "voz": "Número 8: en Cal Orck'o, junto a la ciudad de Sucre, en Bolivia, hay una pared gigante con miles de huellas de dinosaurio. ¿Caminaban por las paredes? No. Hace unos 68 millones de años aquello era suelo blando junto al agua. Después, al formarse las montañas, el terreno se levantó hasta quedar casi vertical.",
+    "clip": "rock cliff"
+   },
+   {
+    "numero": 7,
+    "emoji": "🔍",
+    "titulo": "Eran cuatro",
+    "texto": "Un estudio nuevo separa al Velociraptor en cuatro especies.",
+    "voz": "Número 7: el Velociraptor no era uno solo. Un estudio publicado este mes compara con detalle sus cráneos y concluye que aquellos fósiles eran cuatro especies distintas. Una es tan diferente que recibe otro nombre: Pterolestes. Casi todos salieron del desierto de Gobi, en Asia. Otros científicos quieren comprobarlo mejor.",
+    "clip": "gobi desert"
+   },
+   {
+    "numero": 6,
+    "emoji": "🎨",
+    "titulo": "Cola a rayas",
+    "texto": "Sinosauropteryx: pardo rojizo y con la cola a rayas.",
+    "voz": "Número 6: ya sabemos de qué color era algún dinosaurio. El Sinosauropteryx, un pequeño dinosaurio de China, conservaba restos de plumitas sencillas. Dentro había diminutas estructuras que guardan el color. Gracias a ellas, los científicos creen que era de un tono pardo rojizo y que tenía la cola a rayas, con anillos claros y oscuros.",
+    "clip": "red panda tail"
+   },
+   {
+    "numero": 5,
+    "emoji": "🥚",
+    "titulo": "Sentado en su nido",
+    "texto": "Citipati apareció sobre sus huevos, como un ave.",
+    "voz": "Número 5: un dinosaurio sentado sobre su nido. En Mongolia se encontró un Citipati colocado encima de sus huevos, con los brazos abiertos alrededor, igual que hace hoy un ave cuando los incuba. Este animal tenía pico y se parecía bastante a un pájaro grande. Es como una foto de familia de hace unos 75 millones de años.",
+    "clip": "bird sitting nest"
+   },
+   {
+    "numero": 4,
+    "emoji": "🐾",
+    "titulo": "Momias con pezuñas",
+    "texto": "Edmontosaurus: el reptil con pezuñas más antiguo conocido.",
+    "voz": "Número 4: las momias de Edmontosaurus. No llevan vendas: son fósiles donde una capa finísima de arcilla copió la forma de la piel. Se encontraron en Wyoming, en Estados Unidos, y muestran una cresta, pinchos en la cola y pezuñas en las patas traseras. Es el primer reptil con pezuñas que se conoce.",
+    "clip": "badlands landscape"
+   },
+   {
+    "numero": 3,
+    "emoji": "🩵",
+    "titulo": "Huevos de colores",
+    "texto": "Algunos ponían huevos verde azulados, como muchas aves.",
+    "voz": "Número 3: ¿te imaginas un huevo de dinosaurio de color? Los científicos analizaron cáscaras fósiles de China y encontraron restos de los mismos pigmentos que colorean los huevos de muchas aves. Algunos dinosaurios parecidos a pájaros ponían huevos verde azulados. Quizá ese color les ayudaba a esconder el nido entre las plantas.",
+    "clip": "blue bird eggs"
+   },
+   {
+    "numero": 2,
+    "emoji": "😴",
+    "titulo": "La siesta eterna",
+    "texto": "Mei long: acurrucado, con la cabeza metida bajo el brazo.",
+    "voz": "Número 2: un dinosaurio en postura de dormir. Se llama Mei long, que en chino significa «dragón profundamente dormido». Era pequeño, de menos de sesenta centímetros. Apareció sentado sobre sus patas, con la cola alrededor del cuerpo y la cabeza metida junto al brazo, como duermen muchas aves. Tiene unos 125 millones de años.",
+    "clip": "sleeping bird"
+   },
+   {
+    "numero": 1,
+    "emoji": "🗿",
+    "titulo": "Parece una estatua",
+    "texto": "Borealopelta: conservado en 3D y con rastros de su color.",
+    "voz": "Número 1: el Borealopelta, un dinosaurio acorazado hallado en una mina de Canadá. Está tan bien conservado que parece una estatua dormida: se ven sus placas, sus púas y restos de piel, después de unos 110 millones de años. Hasta quedan pistas de su color: los científicos creen que era rojizo por arriba y más claro por debajo.",
+    "clip": "stone statue texture"
+   }
+  ],
+  "outro": {
+   "clip": "sunset mountains",
+   "texto": [
+    "¿Cuál te sorprendió más?",
+    "Comenta tu número favorito"
+   ],
+   "voz": "¿Qué secreto te ha sorprendido más? Comenta tu número favorito y suscríbete para descubrir datos increíbles cada día."
+  },
+  "miniatura": {
+   "colores": [
+    "#0D9488",
+    "#4C1D95"
+   ],
+   "composicion": "emoji-izquierda",
+   "emoji": "🦖",
+   "etiqueta": "TOP 10",
+   "texto": "¿ESTÁ DORMIDO?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#F59E0B",
+     "#DC2626"
+    ],
+    "composicion": "emoji-derecha",
+    "emoji": "🥚",
+    "etiqueta": "¿REAL?",
+    "texto": "¿HUEVOS AZULES?"
+   },
+   {
+    "colores": [
+     "#16A34A",
+     "#0F766E"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "🔍",
+    "etiqueta": "DINOSAURIOS",
+    "texto": "¿CÓMO LO SABEMOS?"
+   }
+  ],
+  "titulo": "10 secretos de dinosaurios que la ciencia ha descubierto 🦖",
+  "descripcion": "Diez secretos de dinosaurios que la ciencia ha descubierto: huellas en una pared, nidos, colores, huevos y un fósil que parece una estatua. ¿Cuál es tu favorito?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:20 #10 Anillos en los huesos\n0:44 #9 Nidos en grupo\n1:09 #8 La pared de huellas\n1:32 #7 Eran cuatro\n1:57 #6 Cola a rayas\n2:22 #5 Sentado en su nido\n2:46 #4 Momias con pezuñas\n3:07 #3 Huevos de colores\n3:30 #2 La siesta eterna\n3:56 #1 Parece una estatua\n4:20 Final\n\n#dinosaurios #fósiles #paleontología #datoscuriosos",
+  "tags": [
+   "dinosaurios",
+   "secretos de dinosaurios",
+   "fósiles",
+   "Velociraptor",
+   "huevos de dinosaurio",
+   "paleontología",
+   "curiosidades de dinosaurios",
+   "top 10"
+  ],
+  "primer_comentario": "¿Cuál te sorprendió más? Comenta el número 👇🦖"
+ }
+}
