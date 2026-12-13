@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-13
+- Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **10/12** (mismas cifras que ayer: Luna nueva 904, avión 857, buey #33 413, piña 301, píxeles 288; abajo vof #36-#39 entre 0 y 3, montañas-alpacas 6, largo de informática 34). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 12/12.
+- Tendencia frente a no tendencia (misma semana): la tendencia rinde si responde una pregunta cotidiana y visual (Luna nueva 904); las efemérides sin pregunta sobre TI se hunden (montañas 6, Gemínidas con cifra 54).
+- Qué se cambia hoy: el 17:00 es **guía práctica para hoy mismo** («¿verás fugaces esta noche?», con hora y truco), como lo que mejor funciona. Nicho nuevo: **dinosaurios** (lo que más se ve según el playbook) con noticia real (Velociraptor = 4 especies, PNAS). La vof #42 repite el título sin la serie delante («Dinosaurios: ¿cuántos mitos aciertas?») para sumar datos a la prueba de #40/#41. Animal raro pero con rasgo imposible y visible (hoacín, garras en las alas) y gancho de misterio. El anzuelo lleva el número imposible en el título («¿125 millones de años dormido?»).
+- Verificación: el plan (Irene, nota 8) y además esta mañana: AMNH/National Geographic/Smithsonian (estudio del Velociraptor, PNAS 7/12/2026: V. mongoliensis, V. galtuul, V. djadokhtari y Pterolestes). **Mei long**: Wikipedia/AMNH lo datan hoy en ~125,8 M años (130 era la cifra de 2004) → gancho, título y voz pasan de 130 a **125 millones**. **Maiasaura**: no se confirma «crías de menos de un kilo» → fuera; queda «en unos ocho años, adultos de más de dos toneladas» (Woodward 2015: 2,3 t en 8 años). NASA (Gemínidas: máximo la noche del 13 al 14). Voces acortadas: «Triceratops vio al Estegosaurio.» y gancho del anzuelo «¿Dormido tanto tiempo?».
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balance de búsquedas del año, política) → se mantiene el plan. Tendencia por vídeo: 11 h hoacín #39 (relacionado: dinosaurios/aves), 14 h vof #42 mitos de dinosaurios (tendencia), 16 h vídeo largo 10 secretos de dinosaurios (tendencia), 17 h Gemínidas esta noche (tendencia: máximo), 20 h anzuelo del largo (tendencia).
+- Créditos ElevenLabs: 94 % (203.069) antes de renderizar, 94 % (201.087) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:28 con miniatura aceptada), todos con voz y primer comentario.
+
 ## 2026-12-12
 - Métricas: llegan datos hasta el **10/12** (8 Shorts nuevos del 8 al 10/12). Arriba siguen Luna nueva 904, Día del Suelo 891, avión 857, elefante marino #31 800; de los nuevos, solo píxeles 288 y piña de pino 301 pasan de 150. Abajo: vof #37-#39 entre 0 y 2, montañas-alpacas 6, vicuña #36 45, Gemínidas (126.000 km/h) 54, anzuelo de informática 23, largo de informática 34 (29 s de media vista). Retención ~1-3 s de 15,2 s. Ojo: los del 9-10/12 aún pueden estar sumando.
 - Tendencia frente a no tendencia: la tendencia rinde cuando responde una pregunta cotidiana y visual (Luna nueva, suelo); la Gemínidas con cifra (54) y el Día de las Montañas (6) no han arrancado. Los temas «de efeméride» sin pregunta sobre TI se hunden.
