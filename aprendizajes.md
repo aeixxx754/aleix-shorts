@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-14
+- Métricas: **sin datos nuevos** por tercer día: Metricool sigue trayendo solo hasta el **10/12** (Luna nueva 904, avión 857, buey #33 413, piña 301, píxeles 288; abajo vof #36-#39 entre 0 y 3, montañas-alpacas 6). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 12/12.
+- Tendencia frente a no tendencia: igual que ayer (la tendencia rinde si es pregunta cotidiana y visual; las efemérides sin pregunta sobre TI se hunden). Hoy el nicho es una efeméride (Día del Mono), así que todos los ganchos son pregunta visual («¿un mono con nariz de 10 cm?», «¿un mono que lava su comida?»).
+- Qué se cambia hoy: primer día con **un mismo animal-nicho en 3 Shorts** (monos) para medir si la tendencia de calendario de animales funciona mejor que la del cielo; el 20:00 prueba pregunta cotidiana de Navidad sobre algo de casa («¿sabes cuál es el polvorón?», final «Comenta P o M»). La vof #43 sigue la prueba de título sin la serie delante («Monos: ¿cuántos mitos aciertas?»). Hashtag de tendencia #DíaDelMono en los tres de monos.
+- Verificación: el plan (Irene, nota 8) y además esta mañana: mono narigudo (ADW, National Geographic, Primate Info Net): la nariz llega a **unos 10 cm** → «pasa de 10 cm» cambia a «¡hasta 10 cm!»; los 20 m son **distancia buceando**, no profundidad → «bucea 20 metros seguidos». Texto de pantalla retocado para que no quedara «pies» solo en una línea.
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balance de búsquedas del año, Lotería, política) → se mantiene el plan. Tendencia por vídeo: 11 h mono narigudo #40 (Día del Mono), 14 h vof #43 mitos de monos (Día del Mono), 17 h monos listos (Día del Mono), 20 h polvorón o mantecado (segundo nicho: Navidad). Sin vídeo largo (39 días desde el 5/11, impar).
+- Créditos ElevenLabs: 94 % (201.087) antes de renderizar, 93 % (200.769) después; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-13
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **10/12** (mismas cifras que ayer: Luna nueva 904, avión 857, buey #33 413, piña 301, píxeles 288; abajo vof #36-#39 entre 0 y 3, montañas-alpacas 6, largo de informática 34). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 12/12.
 - Tendencia frente a no tendencia (misma semana): la tendencia rinde si responde una pregunta cotidiana y visual (Luna nueva 904); las efemérides sin pregunta sobre TI se hunden (montañas 6, Gemínidas con cifra 54).
