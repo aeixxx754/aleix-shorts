@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de monos",
+ "formato": "vof",
+ "episodio": 43,
+ "hook_emoji": "🐒",
+ "cat": "PETS_ANIMALS",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 14/12/2026: Día del Mono (monos)",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #43: mitos de monos 🐒",
+ "clips": [
+  "chimpanzee close up",
+  "chimpanzee sitting",
+  "spider monkey hanging tail",
+  "pygmy marmoset",
+  "rainforest canopy"
+ ],
+ "es": {
+  "hook": [
+   "¿ACIERTAS 3 DE MONOS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🦍",
+    "Los chimpancés tienen cola",
+    false,
+    "Son simios, y los simios no tienen cola"
+   ],
+   [
+    "🐒",
+    "Todos los monos se cuelgan de la cola",
+    false,
+    "Solo algunos monos de América pueden"
+   ],
+   [
+    "⚖️",
+    "Hay monos que pesan unos 120 gramos",
+    true,
+    "Es el tití pigmeo, de Sudamérica"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Aciertas tres de monos?",
+   [
+    "Los chimpancés tienen cola.",
+    "¡Falso! No tienen."
+   ],
+   [
+    "Todos los monos cuelgan del rabo.",
+    "¡Falso! Solo algunos."
+   ],
+   [
+    "Hay monos de 120 gramos.",
+    "¡Verdadero! El tití."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "Monos: ¿cuántos mitos aciertas? 🐒",
+  "descripcion": "¿Verdadero o falso? #43: tres mitos de monos que engañan a casi cualquiera. 🐒\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #monos #VerdaderoOFalso",
+  "tags": [
+   "mitos de monos",
+   "Día del Mono",
+   "chimpancé",
+   "monos",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}
