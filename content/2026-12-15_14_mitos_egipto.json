@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos del Antiguo Egipto",
+ "formato": "vof",
+ "episodio": 44,
+ "hook_emoji": "🐫",
+ "cat": "EDUCATION",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 15/12/2026: Antiguo Egipto (tumba intacta hallada en Luxor) · plan del 15/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "¿Verdadero o falso? #44: mitos de Egipto 🐫",
+ "clips": [
+  "camel desert",
+  "pyramids desert",
+  "sphinx giza",
+  "hieroglyphs wall",
+  "egypt sunset"
+ ],
+ "es": {
+  "hook": [
+   "¿ACIERTAS 3 DE EGIPTO?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🐫",
+    "Las pirámides se hicieron con camellos",
+    false,
+    "Arrastraban las piedras en trineos"
+   ],
+   [
+    "🦁",
+    "La Gran Esfinge estuvo pintada de colores",
+    true,
+    "Aún quedan restos de pintura roja"
+   ],
+   [
+    "📜",
+    "Los jeroglíficos siempre se leen hacia la derecha",
+    false,
+    "Depende de hacia dónde miran los signos"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Aciertas tres de Egipto?",
+   [
+    "Camellos construyeron las pirámides.",
+    "¡Falso! Usaban trineos."
+   ],
+   [
+    "La Esfinge tenía colores.",
+    "¡Verdadero! Estaba pintada."
+   ],
+   [
+    "Jeroglíficos: siempre hacia la derecha.",
+    "¡Falso! Según miren."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "Antiguo Egipto: ¿cuántos mitos aciertas? 🐫",
+  "descripcion": "¿Verdadero o falso? #44: tres mitos del Antiguo Egipto sobre pirámides, la Esfinge y los jeroglíficos. 🐫\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #AntiguoEgipto #VerdaderoOFalso",
+  "tags": [
+   "mitos de Egipto",
+   "Antiguo Egipto",
+   "pirámides",
+   "jeroglíficos",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}

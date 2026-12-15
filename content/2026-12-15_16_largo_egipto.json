@@ -1,0 +1,151 @@
+{
+ "tipo": "largo",
+ "tema": "10 secretos del Antiguo Egipto",
+ "hook_emoji": "🔺",
+ "cat": "EDUCATION",
+ "tendencia": "Tendencia del 15/12/2026: Antiguo Egipto (tumba intacta hallada en Luxor) · plan del 15/12/2026",
+ "es": {
+  "intro": {
+   "clip": "pyramids desert",
+   "emoji": "🔺",
+   "texto": [
+    "10 SECRETOS DE EGIPTO",
+    "¿cuál no sabías?"
+   ],
+   "voz": "En Egipto acaban de encontrar una tumba intacta después de tres mil quinientos años. Y esa es solo una de sus sorpresas. Hoy vas a descubrir diez secretos del Antiguo Egipto que parecen inventados. Quédate hasta el final, porque el número uno te va a descolocar el calendario."
+  },
+  "items": [
+   {
+    "clip": "stone blocks wall",
+    "emoji": "🧱",
+    "numero": 10,
+    "texto": "La Gran Pirámide tiene unos 2,3 millones de bloques de piedra.",
+    "titulo": "Millones de bloques",
+    "voz": "Número 10: la Gran Pirámide de Guiza tiene unos 2,3 millones de bloques de piedra. De media, cada uno pesa más que un coche pequeño. Si colocaras uno cada minuto, sin parar ni para dormir, tardarías más de cuatro años en terminar. Y los egipcios la levantaron sin grúas ni camiones, con rampas, trineos y muchísimo trabajo en equipo."
+   },
+   {
+    "clip": "limestone texture white",
+    "emoji": "✨",
+    "numero": 9,
+    "texto": "La recubría una piedra caliza blanca y lisa que brillaba al sol.",
+    "titulo": "Antes era blanca",
+    "voz": "Número 9: la Gran Pirámide no siempre tuvo ese aspecto escalonado. Cuando se terminó, estaba cubierta de piedra caliza blanca, pulida y muy lisa. Bajo el sol del desierto debía de brillar como un espejo gigante. Con los siglos, casi toda esa capa se desprendió o se reutilizó en otros edificios. Hoy vemos sobre todo los bloques de dentro."
+   },
+   {
+    "clip": "pyramids of giza aerial",
+    "emoji": "🏔️",
+    "numero": 8,
+    "texto": "Fue la construcción más alta del planeta durante unos 3.800 años.",
+    "titulo": "La más alta del mundo",
+    "voz": "Número 8: durante unos 3.800 años, nada construido por el ser humano fue más alto que la Gran Pirámide. Medía unos 146 metros, casi como un edificio de cincuenta pisos. Ese récord no se superó hasta la Edad Media, cuando en Inglaterra levantaron una catedral con una aguja altísima. Es como si un récord deportivo durara casi cuarenta siglos."
+   },
+   {
+    "clip": "board game pieces close up",
+    "emoji": "🎲",
+    "numero": 7,
+    "texto": "El senet se jugaba entre dos, sobre un tablero de 30 casillas.",
+    "titulo": "Juegos de mesa",
+    "voz": "Número 7: los antiguos egipcios también tenían juegos de mesa. Uno de sus favoritos se llamaba senet. Jugaban dos personas sobre un tablero de treinta casillas, y en vez de dados lanzaban unos palitos para saber cuánto avanzar. Había casillas con premio y otra con trampa de agua. Se han encontrado tableros de hace más de tres mil años."
+   },
+   {
+    "clip": "papyrus plant",
+    "emoji": "📜",
+    "numero": 6,
+    "texto": "La palabra «papel» viene de «papiro», una planta del Nilo.",
+    "titulo": "Del papiro al papel",
+    "voz": "Número 6: cada vez que dices «papel», te acuerdas un poco de Egipto. La palabra viene de «papiro», una planta que crecía a orillas del río Nilo. Los egipcios cortaban su tallo en tiras finas, las cruzaban, las prensaban y las dejaban secar. Así conseguían hojas ligeras donde escribir. Algunas han aguantado miles de años gracias al clima seco."
+   },
+   {
+    "clip": "calendar pages",
+    "emoji": "📅",
+    "numero": 5,
+    "texto": "12 meses de 30 días y 5 días extra al final.",
+    "titulo": "Un año de 365 días",
+    "voz": "Número 5: los egipcios ya usaban un año de 365 días. Lo repartían en doce meses de treinta días y añadían cinco días extra al final. También dividían el año en tres estaciones, relacionadas con el Nilo: la crecida, la siembra y la cosecha. Les faltaba el año bisiesto, así que su calendario se iba desplazando muy poquito a poco."
+   },
+   {
+    "clip": "eye makeup macro",
+    "emoji": "👁️",
+    "numero": 4,
+    "texto": "Hombres, mujeres y niños se pintaban una raya alrededor de los ojos.",
+    "titulo": "Ojos pintados",
+    "voz": "Número 4: en el Antiguo Egipto no solo las mujeres se maquillaban. Hombres, mujeres y hasta niños se pintaban una raya oscura o verde alrededor de los ojos. No era solo por belleza. Creían que los protegía, y además podía ayudar contra el reflejo del sol y las molestias del polvo. Imagínate a toda una clase con los ojos pintados."
+   },
+   {
+    "clip": "blue pigment powder",
+    "emoji": "🔵",
+    "numero": 3,
+    "texto": "El azul egipcio emite una luz infrarroja que el ojo no ve.",
+    "titulo": "Un azul con brillo secreto",
+    "voz": "Número 3: los egipcios fabricaron un color que no existía así en la naturaleza. Se llama azul egipcio y se considera el primer pigmento artificial. Lo conseguían calentando arena, cobre y cal. Y tiene un secreto: al iluminarlo, emite luz infrarroja, invisible para nosotros. Con cámaras especiales, los restos de pintura antigua parecen encenderse."
+   },
+   {
+    "clip": "desert dunes sunset",
+    "emoji": "🔺",
+    "numero": 2,
+    "texto": "Sudán tiene más pirámides que Egipto.",
+    "titulo": "El país de las pirámides",
+    "voz": "Número 2: si te preguntan qué país tiene más pirámides, seguro que dices Egipto. Pues no. Sudán, justo al sur, tiene más. Allí estaba el antiguo reino de Kush, que construyó muchísimas pirámides para sus reyes y reinas. Son más pequeñas y puntiagudas que las de Guiza, y todavía se pueden ver juntas en medio del desierto."
+   },
+   {
+    "clip": "snowy tundra landscape",
+    "emoji": "🦣",
+    "numero": 1,
+    "texto": "Cuando se construyó la Gran Pirámide aún quedaban mamuts vivos.",
+    "titulo": "Mamuts y pirámides",
+    "voz": "Número 1: cuando los egipcios terminaron la Gran Pirámide, todavía había mamuts vivos. No paseaban por Egipto, claro. Un pequeño grupo de mamuts lanudos sobrevivía en la isla de Wrangel, en el helado norte de Rusia. Allí aguantaron hasta hace unos cuatro mil años. La pirámide es anterior: tiene unos cuatro mil quinientos. ¡Coincidieron en el tiempo!"
+   }
+  ],
+  "outro": {
+   "texto": [
+    "¿Cuál es tu favorito?",
+    "Comenta el número y suscríbete"
+   ],
+   "voz": "¿Qué secreto te ha sorprendido más? Escribe su número en los comentarios y suscríbete para descubrir más datos curiosos cada día."
+  },
+  "miniatura": {
+   "colores": [
+    "#F59E0B",
+    "#7C2D12"
+   ],
+   "composicion": "emoji-derecha",
+   "emoji": "🔺",
+   "etiqueta": "TOP 10",
+   "texto": "¿PASÓ A LA VEZ?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#0D9488",
+     "#1E3A8A"
+    ],
+    "composicion": "emoji-izquierda",
+    "emoji": "🐫",
+    "etiqueta": "#1 SORPRENDE",
+    "texto": "NO TE LO CREES"
+   },
+   {
+    "colores": [
+     "#DB2777",
+     "#4C1D95"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "📜",
+    "etiqueta": "TOP 10",
+    "texto": "¿EGIPTO O NO?"
+   }
+  ],
+  "titulo": "10 secretos del Antiguo Egipto que parecen inventados 🔺",
+  "descripcion": "Diez secretos del Antiguo Egipto: pirámides, juegos de mesa, ojos pintados, un azul con brillo invisible y una coincidencia que parece imposible. ¿Cuál es tu favorito?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:19 #10 Millones de bloques\n0:43 #9 Antes era blanca\n1:07 #8 La más alta del mundo\n1:33 #7 Juegos de mesa\n1:56 #6 Del papiro al papel\n2:22 #5 Un año de 365 días\n2:48 #4 Ojos pintados\n3:12 #3 Un azul con brillo secreto\n3:37 #2 El país de las pirámides\n4:02 #1 Mamuts y pirámides\n4:27 Final\n\n#AntiguoEgipto #pirámides #historia #datoscuriosos",
+  "tags": [
+   "Antiguo Egipto",
+   "pirámides de Egipto",
+   "secretos de Egipto",
+   "curiosidades de Egipto",
+   "Gran Pirámide",
+   "top 10",
+   "datos curiosos"
+  ],
+  "primer_comentario": "¿Qué número te ha sorprendido más? Escríbelo 👇"
+ }
+}
