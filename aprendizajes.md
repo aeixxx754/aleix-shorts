@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-15
+- Métricas: llegan datos hasta el **12/12** (4 Shorts nuevos): el día de Gemínidas + turrón se ha hundido (Géminis 31, polilla bogong #38 9, turrón 5, vof #41 0). De la semana, solo píxeles 289 y piñas 308 pasan de 150; lechuza #37 107 y águila #35 143 sostienen la serie de animales; vof #37-#41 entre 0 y 2; largos 2-49. Ojo: los del 11-12/12 aún pueden estar sumando.
+- Tendencia frente a no tendencia: el cielo como tendencia ya no tira (Gemínidas 1-54) y el primer tema de Navidad (turrón 5) tampoco; lo que mejor rinde sigue siendo la pregunta cotidiana y visual sobre algo que ves (píxeles, piñas). Los animales muy conocidos (lechuza, águila) aguantan mejor que los raros (polilla 9).
+- Qué se cambia hoy: nicho nuevo de **historia/arqueología** (Antiguo Egipto, por la tumba intacta de Luxor) para ver si un nicho "de noticia" rinde más que el cielo; animal **muy conocido** (hipopótamo) con gancho de comparación («¿un animal con crema solar?»). La vof #44 sigue la prueba de título sin la serie delante. Primer vídeo largo de historia.
+- Verificación: plan de Irene (nota 8) y esta mañana la tumba de Luxor (Archaeology Magazine, El Heraldo, 12/12: tumba intacta de un alto funcionario cerca del templo de Hatshepsut, ~3.500 años). No se nombra al funcionario ni se habla de restos humanos. Pantalla del hipopótamo retocada («Su piel echa un líquido», cabía en 24 car.).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (Lotería de Navidad, balance anual de búsquedas, política) → se mantiene el plan. Tendencia por vídeo: 11 h hipopótamo #41 (relacionado: Nilo/Egipto), 14 h vof #44 mitos de Egipto (tendencia), 16 h vídeo largo 10 secretos del Antiguo Egipto (tendencia), 17 h tumba intacta de Luxor (tendencia), 20 h anzuelo del largo (tendencia).
+- Créditos ElevenLabs: 93 % (200.769) antes de renderizar, 92 % (198.748) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:37 con miniatura aceptada), todos con voz y primer comentario.
+
 ## 2026-12-14
 - Métricas: **sin datos nuevos** por tercer día: Metricool sigue trayendo solo hasta el **10/12** (Luna nueva 904, avión 857, buey #33 413, piña 301, píxeles 288; abajo vof #36-#39 entre 0 y 3, montañas-alpacas 6). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 12/12.
 - Tendencia frente a no tendencia: igual que ayer (la tendencia rinde si es pregunta cotidiana y visual; las efemérides sin pregunta sobre TI se hunden). Hoy el nicho es una efeméride (Día del Mono), así que todos los ganchos son pregunta visual («¿un mono con nariz de 10 cm?», «¿un mono que lava su comida?»).
