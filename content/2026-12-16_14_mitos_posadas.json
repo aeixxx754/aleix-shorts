@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de las posadas y la piñata",
+ "formato": "vof",
+ "episodio": 45,
+ "hook_emoji": "🪅",
+ "cat": "EDUCATION",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 16/12/2026: posadas navideñas (empiezan hoy) y cielo de invierno (solsticio 21/12) · plan del 16/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "prueba_titulo": "Posadas: ¿cuántos mitos aciertas? 🪅",
+ "clips": [
+  "christmas pinata",
+  "colorful pinata star",
+  "christmas candles night",
+  "mexican christmas decorations",
+  "candy and fruit basket"
+ ],
+ "es": {
+  "hook": [
+   "¿CUÁNTO SABES DE POSADAS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🕯️",
+    "Las posadas empiezan en Nochebuena",
+    false,
+    "Van del 16 al 24 de diciembre"
+   ],
+   [
+    "🪅",
+    "La piñata tradicional tiene siete picos",
+    true,
+    "Por los siete pecados capitales"
+   ],
+   [
+    "📜",
+    "Las posadas tienen menos de 100 años",
+    false,
+    "Su origen se remonta a 1587"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Sabes de posadas?",
+   [
+    "Las posadas empiezan en Nochebuena.",
+    "¡Falso! Desde el 16."
+   ],
+   [
+    "La piñata tiene siete picos.",
+    "¡Verdadero! Son siete."
+   ],
+   [
+    "Las posadas tienen menos de cien años.",
+    "¡Falso! Desde 1587."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "Posadas: ¿cuántos mitos aciertas? 🪅",
+  "descripcion": "¿Verdadero o falso? #45: tres preguntas sobre las posadas y la piñata navideña. 🪅\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #posadas #Navidad #VerdaderoOFalso",
+  "tags": [
+   "posadas",
+   "piñata navideña",
+   "posadas navideñas",
+   "Navidad en México",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}
