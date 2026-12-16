@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-16
+- Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **12/12** (mismas cifras que ayer: píxeles 289, águila #35 143, lechuza #37 107; el día de Gemínidas + turrón hundido: Géminis 31, polilla #38 9, turrón 5, vof #41 0). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 15/12 (pregunta cotidiana y visual sobre algo que ves o te pasa; animales muy conocidos mejor que raros).
+- Tendencia frente a no tendencia: aún sin datos de los días de monos (14/12) ni de Egipto (15/12) para comparar nichos de noticia con los de calendario.
+- Qué se cambia hoy: el 17:00 es **pregunta cotidiana sobre TI** de algo que te pasa ahora en invierno («¿por qué das calambre?», final «¿Te pasa? SÍ o NO»), lo que mejor ha funcionado. Animal **muy conocido** y fácil de ver (búho nival) con gancho de misterio. Nicho nuevo: **tradición navideña de Latinoamérica** (posadas, empiezan hoy) para medir si llega público de México. La vof #45 sigue la prueba de título sin la serie delante («Posadas: ¿cuántos mitos aciertas?»).
+- Verificación: el plan (Irene, nota 8) y además esta mañana: FWS (búho nival diurno, patas emplumadas «como zapatillas», macho casi blanco y hembra rayada); IGN (solsticio el 21/12/2026 a las 21:50, invierno de casi 89 días; Madrid ~9 h 17 min de Sol frente a 15 h 3 min en junio); prensa mexicana (Chilango, Matador, TV Azteca: misas de aguinaldo del 16 al 24/12 desde 1587 en Acolman; piñata de siete picos = siete pecados capitales). Revelaciones de la vof más concretas en la voz («¡Falso! Desde el 16.», «¡Falso! Desde 1587.»). Emoji 📅 cambiado por 🌍 en el solsticio (el calendario mostraba «July 17»).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balance de búsquedas del año, taquilla, gripe, política) → se mantiene el plan. Tendencia por vídeo: 11 h búho nival #42 (relacionado: invierno/nieve), 14 h vof #45 mitos de las posadas (tendencia: empiezan hoy), 17 h calambre de estática (segundo nicho: invierno, pregunta cotidiana), 20 h día más corto del año (tendencia: solsticio 21/12). Sin vídeo largo (41 días desde el 5/11, impar).
+- Créditos ElevenLabs: 92 % (198.748) antes de renderizar, 92 % (198.436) después; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-15
 - Métricas: llegan datos hasta el **12/12** (4 Shorts nuevos): el día de Gemínidas + turrón se ha hundido (Géminis 31, polilla bogong #38 9, turrón 5, vof #41 0). De la semana, solo píxeles 289 y piñas 308 pasan de 150; lechuza #37 107 y águila #35 143 sostienen la serie de animales; vof #37-#41 entre 0 y 2; largos 2-49. Ojo: los del 11-12/12 aún pueden estar sumando.
 - Tendencia frente a no tendencia: el cielo como tendencia ya no tira (Gemínidas 1-54) y el primer tema de Navidad (turrón 5) tampoco; lo que mejor rinde sigue siendo la pregunta cotidiana y visual sobre algo que ves (píxeles, piñas). Los animales muy conocidos (lechuza, águila) aguantan mejor que los raros (polilla 9).
