@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de la nieve (tendencia: tren de borrascas y nevadas)",
+ "formato": "vof",
+ "episodio": 46,
+ "hook_emoji": "❄️",
+ "estilo_gancho": "pregunta-tu",
+ "tendencia": "Tendencia del 17/12/2026: la nieve (avisos de AEMET por nevadas en el norte); 2.º nicho: Lewisuchus, el «abuelo de los dinosaurios» (estudio del 16/12) · plan del 17/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "igloo snow",
+  "snowflakes falling close up",
+  "winter storm clouds",
+  "snow shelter",
+  "snowy mountains"
+ ],
+ "cat": "EDUCATION",
+ "prueba_titulo": "¿Verdadero o falso? #46: mitos de la nieve ❄️",
+ "es": {
+  "hook": [
+   "¿HACE FRÍO DENTRO DE UN IGLÚ?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🌨️",
+    "Los copos más grandes caen con un frío extremo",
+    false,
+    "Se forman cerca de cero grados"
+   ],
+   [
+    "⚡",
+    "En plena nevada puede haber truenos",
+    true,
+    "Es una tormenta de nieve con truenos"
+   ],
+   [
+    "🏠",
+    "Dentro de un iglú hace tanto frío como fuera",
+    false,
+    "El calor del cuerpo lo templa mucho"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Frío dentro del iglú?",
+   [
+    "Con más frío, copos gigantes.",
+    "¡Falso! Cerca de cero."
+   ],
+   [
+    "Puede tronar mientras nieva.",
+    "¡Verdadero! Sí truena."
+   ],
+   [
+    "Un iglú es un congelador.",
+    "¡Falso! Abriga mucho."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Hace frío dentro de un iglú? 3 mitos de la nieve ❄️",
+  "descripcion": "¿Verdadero o falso? #46: tres mitos de la nieve, los copos y los iglús. ❄️\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #nieve #VerdaderoOFalso",
+  "tags": [
+   "mitos de la nieve",
+   "iglú por dentro",
+   "nieve",
+   "copos de nieve",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}
