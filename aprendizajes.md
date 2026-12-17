@@ -3,6 +3,17 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-17
+- Métricas: llegan datos hasta el **14/12** (12 Shorts nuevos del 12 al 14/12 y cifras actualizadas). Todo el bloque está muy bajo: mejor Géminis 68 (antes 31), mono narigudo #40 18, Gemínidas esta noche 22, largo de dinosaurios 31 (19 s de media vista); abajo polvorón 1, vof #42 1, anzuelo de dinosaurios 2, vof #43 5, monos listos 8. De la semana solo la lechuza #37 (104) pasa de 100. Retención ~1-5 s de 15,2 s.
+- Tendencia frente a no tendencia: ni el animal-nicho de calendario (Día del Mono: 1-18) ni los dinosaurios de noticia (1-31) han rendido más que los temas sin tendencia; el que más tira del bloque es el que responde una pregunta visual («¿una estrella que en realidad son seis?», 68). La vof sigue en 0-5 con el título nuevo (#42, #43) igual que con el viejo: la prueba de título no cambia nada por ahora.
+- Conclusiones: (1) la pregunta visual sobre algo que puedes ver sigue siendo lo único que despega. (2) Las efemérides de calendario (Día del Mono) no atraen más que un tema normal. (3) La vof no mejora con el título: el problema parece el formato, no el título.
+- Qué se cambia hoy: nicho de **tiempo real que la gente está viviendo** (nevadas con avisos de AEMET hoy) en vof, largo y anzuelo, con ganchos de pregunta visual («¿hace frío dentro de un iglú?», «¿pinchos de nieve de 5 metros?»). La vof #46 lleva por primera vez **la pregunta del gancho como título** («¿Hace frío dentro de un iglú? 3 mitos de la nieve»), para comparar con #40-#45. Idea nueva: animal ligado a la nieve muy visual (liebre de raquetas) y noticia de paleontología latinoamericana (Lewisuchus) para medir público de Argentina.
+- Verificación: el plan (Irene, nota 8) y además esta mañana: AEMET con avisos amarillos por nevadas hoy (Pirineo, Cordillera Cantábrica, Sanabria); Lewisuchus en CONICET, Infobae y La Nación (16/12/2026, Nature Ecology & Evolution: ejemplar más completo, primer cráneo completo, ~236 M años, ~1 m, grupo hermano de los dinosaurios, no su antepasado). Cierre en pantalla «de los dinosaurios, no su antepasado» por la aclaración de Ezcurra.
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balance anual de búsquedas, política) → se mantiene el plan. Tendencia por vídeo: 11 h liebre de raquetas #43 (relacionado: nieve), 14 h vof #46 mitos de la nieve (tendencia: nevadas), 16 h vídeo largo 10 curiosidades de la nieve (tendencia), 17 h Lewisuchus (segundo nicho: hallazgo del 16/12), 20 h anzuelo del largo (tendencia).
+- Créditos ElevenLabs: 92 % (198.436) antes de renderizar, 91 % (196.463) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:30 con miniatura aceptada), todos con voz y primer comentario.
+
 ## 2026-12-16
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **12/12** (mismas cifras que ayer: píxeles 289, águila #35 143, lechuza #37 107; el día de Gemínidas + turrón hundido: Géminis 31, polilla #38 9, turrón 5, vof #41 0). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 15/12 (pregunta cotidiana y visual sobre algo que ves o te pasa; animales muy conocidos mejor que raros).
 - Tendencia frente a no tendencia: aún sin datos de los días de monos (14/12) ni de Egipto (15/12) para comparar nichos de noticia con los de calendario.
