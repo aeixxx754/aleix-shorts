@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de los superpoderes animales (tendencia: superpoderes reales)",
+ "formato": "vof",
+ "episodio": 47,
+ "hook_emoji": "🦈",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 18/12/2026: superpoderes reales (estreno doble de cine de superhéroes y del desierto, sin nombrarlos); 2.º nicho: desiertos y dunas · plan del 18/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "elephant walking savanna",
+  "porcupine close up",
+  "shark swimming blue ocean",
+  "savanna sunset",
+  "wildlife nature"
+ ],
+ "cat": "PETS_ANIMALS",
+ "prueba_titulo": "Superpoderes animales: ¿cuántos mitos aciertas? 🦈",
+ "es": {
+  "hook": [
+   "¿QUÉ SUPERPODERES SON REALES?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🐘",
+    "Los elefantes pueden oír con las patas",
+    true,
+    "Notan las vibraciones del suelo"
+   ],
+   [
+    "🦔",
+    "Los puercoespines lanzan sus púas como flechas",
+    false,
+    "Se sueltan solo al tocarlas"
+   ],
+   [
+    "🦈",
+    "Los tiburones sienten la electricidad de otros animales",
+    true,
+    "Con poros sensores en el hocico"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Superpoderes reales?",
+   [
+    "Los elefantes oyen con las patas.",
+    "¡Verdadero! Sienten vibraciones."
+   ],
+   [
+    "Los puercoespines lanzan sus púas.",
+    "¡Falso! Solo se sueltan."
+   ],
+   [
+    "Los tiburones notan electricidad.",
+    "¡Verdadero! Tienen sensores."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #47: superpoderes animales 🦈",
+  "descripcion": "¿Verdadero o falso? #47: tres superpoderes de animales, ¿cuáles son reales? 🦈\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #animales #verdaderoofalso",
+  "tags": [
+   "superpoderes de animales",
+   "elefantes",
+   "tiburones",
+   "puercoespín",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}
