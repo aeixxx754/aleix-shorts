@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-18
+- Métricas: llegan datos hasta el **15/12** (solo 5 vídeos nuevos, el día de Egipto): hipopótamo #41 12, tumba de Luxor 3, vof #44 2, largo de Egipto 0, anzuelo 1. Siguen sumando los anteriores (mono narigudo #40 47, Géminis 73, lechuza #37 103). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 17/12 (la pregunta visual sobre algo que puedes ver es lo único que despega; las efemérides no tiran más; la vof no mejora con el título).
+- Tendencia frente a no tendencia: el nicho de noticia (Egipto) se ha hundido igual que el de calendario (Día del Mono): de momento ninguna tendencia rinde más que un tema normal con pregunta visual.
+- Qué se cambia hoy: nicho de **estreno de cine** (superhéroes + saga del desierto, sin nombrar películas ni personajes) contado como «superpoderes reales» y «desiertos». Ganchos de pregunta visual o sobre TI («¿camina por el techo?», «¿sabías que TU cuerpo brilla?», «¿la arena puede cantar?»). Idea nueva: primer tema de **superpoderes del cuerpo humano**. La vof #47 vuelve al título con la serie delante (el de la prueba en `prueba_titulo`).
+- Verificación: el plan (Irene, nota 8) y además esta mañana: estudio de PLoS ONE 2009 (Kobayashi et al.: luz del cuerpo ~1.000 veces por debajo de la sensibilidad del ojo), Caltech/Scientific American (dunas que suenan, tono de 70-105 Hz). Voz de la vof acortada («Los tiburones notan electricidad.», no cabía). Emojis 🔁/🔄 (parecían iconos) cambiados por 🌱 y 🩺; 🚶 (persona) por 💨 en las dunas.
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (Lotería de Navidad, balance anual de búsquedas, taquilla, política) → se mantiene el plan. Tendencia por vídeo: 11 h gecko #44 (relacionado: superpoderes/desierto), 14 h vof #47 superpoderes animales (tendencia), 17 h superpoderes de tu cuerpo (tendencia), 20 h dunas que cantan (segundo nicho: desiertos). Sin vídeo largo (43 días desde el 5/11, impar).
+- Créditos ElevenLabs: 91 % (196.463) antes de renderizar, 91 % (196.070) después; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-17
 - Métricas: llegan datos hasta el **14/12** (12 Shorts nuevos del 12 al 14/12 y cifras actualizadas). Todo el bloque está muy bajo: mejor Géminis 68 (antes 31), mono narigudo #40 18, Gemínidas esta noche 22, largo de dinosaurios 31 (19 s de media vista); abajo polvorón 1, vof #42 1, anzuelo de dinosaurios 2, vof #43 5, monos listos 8. De la semana solo la lechuza #37 (104) pasa de 100. Retención ~1-5 s de 15,2 s.
 - Tendencia frente a no tendencia: ni el animal-nicho de calendario (Día del Mono: 1-18) ni los dinosaurios de noticia (1-31) han rendido más que los temas sin tendencia; el que más tira del bloque es el que responde una pregunta visual («¿una estrella que en realidad son seis?», 68). La vof sigue en 0-5 con el título nuevo (#42, #43) igual que con el viejo: la prueba de título no cambia nada por ahora.
