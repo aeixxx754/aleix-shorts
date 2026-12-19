@@ -1,0 +1,73 @@
+{
+ "tema": "Mitos de la superluna y la noche (tendencia: superluna de Nochebuena)",
+ "formato": "vof",
+ "episodio": 48,
+ "hook_emoji": "🌕",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 19/12/2026: la superluna de Nochebuena (Luna Fría, 24/12) y la noche más larga del año (solsticio, 21/12); 2.º nicho: el invierno · plan del 19/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "full moon night",
+  "moon clouds night",
+  "stars night sky",
+  "winter night landscape",
+  "night sky timelapse"
+ ],
+ "cat": "SCIENCE_TECHNOLOGY",
+ "prueba_titulo": "¿Verdadero o falso? #48: mitos de la superluna 🌕",
+ "es": {
+  "hook": [
+   "¿ACIERTAS ESTOS MITOS DE LA LUNA?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🌕",
+    "Una superluna puede provocar terremotos",
+    false,
+    "Los sismólogos no ven relación"
+   ],
+   [
+    "✨",
+    "La Luna llena esconde las estrellas más débiles",
+    true,
+    "Su luz aclara el cielo"
+   ],
+   [
+    "🌙",
+    "La noche más larga del año es la de Nochebuena",
+    false,
+    "Es la del solsticio, hacia el 21/12"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Mitos de la superluna?",
+   [
+    "Las superlunas provocan terremotos.",
+    "¡Falso! Sin relación."
+   ],
+   [
+    "La Luna llena tapa estrellas.",
+    "¡Verdadero! Aclara el cielo."
+   ],
+   [
+    "La noche más larga es Nochebuena.",
+    "¡Falso! Es el solsticio."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Una superluna provoca terremotos? 3 mitos de la Luna 🌕",
+  "descripcion": "¿Verdadero o falso? #48: tres mitos de la superluna y la noche más larga. 🌕\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #superluna #VerdaderoOFalso",
+  "tags": [
+   "mitos de la superluna",
+   "superluna de Nochebuena",
+   "la Luna",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}

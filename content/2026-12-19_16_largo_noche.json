@@ -1,0 +1,142 @@
+{
+ "tipo": "largo",
+ "tema": "10 cosas de la noche que parecen inventadas",
+ "hook_emoji": "🌙",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "tendencia": "Tendencia del 19/12/2026: la superluna de Nochebuena (Luna Fría, 24/12) y la noche más larga del año (solsticio, 21/12); 2.º nicho: el invierno · plan del 19/12/2026",
+ "es": {
+  "intro": {
+   "clip": "night sky stars",
+   "emoji": "🌙",
+   "texto": [
+    "10 COSAS DE LA NOCHE",
+    "¿cuál no sabías?"
+   ],
+   "voz": "En pocos días llegan el solsticio, la noche más larga del año, y la superluna de Nochebuena. Es un buen momento para mirar al cielo. Hoy vas a descubrir diez cosas de la noche que parecen inventadas. Quédate hasta el final, porque el número uno es un lugar donde el agua brilla en la oscuridad."
+  },
+  "items": [
+   {
+    "clip": "night blooming flower white",
+    "emoji": "🌸",
+    "titulo": "Flor de una noche",
+    "texto": "La reina de la noche abre sus flores una sola noche.",
+    "voz": "Número 10: hay una planta que florece solo de noche. Se llama reina de la noche. Sus grandes flores blancas se abren al anochecer, perfuman el aire y se marchitan antes de que salga el Sol. Es una cita de una sola noche. Si te la pierdes, tendrás que esperar a la próxima floración. Mucha gente se queda despierta para verla abrirse."
+   },
+   {
+    "clip": "cat eyes dark night",
+    "emoji": "🐱",
+    "titulo": "Ojos espejo",
+    "texto": "Los gatos ven mejor de noche gracias a una capa reflectante.",
+    "voz": "Número 9: los gatos ven de noche mucho mejor que tú. El secreto está detrás de sus ojos, en una capa que funciona como un espejo, el tapetum lucidum. Devuelve la luz a la retina y le da una segunda oportunidad de aprovecharla. Por eso sus ojos brillan en la oscuridad cuando les da un foco. Las personas no tenemos esa capa."
+   },
+   {
+    "clip": "owl night forest",
+    "emoji": "🦉",
+    "titulo": "Cabeza giratoria",
+    "texto": "Un búho puede girar la cabeza hasta 270 grados.",
+    "voz": "Número 8: el búho caza de noche y puede girar la cabeza hasta unos 270 grados. Es casi una vuelta completa, tres cuartos de círculo. Lo necesita porque sus grandes ojos apenas se mueven: si quiere mirar a un lado, tiene que girar todo el cuello. Es como si tú pudieras mirar por encima de tu hombro sin esfuerzo, y además en plena oscuridad."
+   },
+   {
+    "clip": "aurora borealis green sky",
+    "emoji": "🌌",
+    "titulo": "Luces verdes",
+    "texto": "Las auroras son verdes por el oxígeno del aire.",
+    "voz": "Número 7: las auroras suelen verse verdes. Ocurren cuando partículas del Sol chocan con los gases de la atmósfera, a entre 100 y 300 kilómetros de altura. El oxígeno brilla de color verde. Más arriba puede verse rojo, y el nitrógeno da tonos azules y violetas. Es una luz que baila en el cielo, y no la enciende nadie: la hace el aire."
+   },
+   {
+    "clip": "moon surface craters",
+    "emoji": "🌑",
+    "titulo": "Noche de 14 días",
+    "texto": "En la Luna la noche dura unos 14 días terrestres.",
+    "voz": "Número 6: en la Luna la noche dura unos catorce días terrestres. Gira tan despacio que cada lugar recibe unas dos semanas de Sol y otras dos de oscuridad. Durante la noche, la temperatura baja a más de cien grados bajo cero. Un solo día lunar, con su noche, equivale a casi un mes entero aquí. ¡Menuda noche más larga!"
+   },
+   {
+    "clip": "milky way night sky stars",
+    "emoji": "✨",
+    "titulo": "Cielo sin Vía Láctea",
+    "texto": "Un tercio de la humanidad no puede ver la Vía Láctea.",
+    "voz": "Número 5: una de cada tres personas en el mundo no puede ver la Vía Láctea. Las luces de las ciudades iluminan tanto el cielo que borran las estrellas más débiles. Un estudio de 2016 calculó que afectaba a un tercio de la humanidad. Para verla como un río de luz, hay que alejarse de las ciudades, a un lugar muy oscuro y despejado."
+   },
+   {
+    "clip": "space station orbit earth night",
+    "emoji": "🛰️",
+    "titulo": "Nave a la vista",
+    "texto": "La Estación Espacial se ve de noche como una estrella en marcha.",
+    "voz": "Número 4: puedes ver una nave espacial desde casa. La Estación Espacial Internacional se ve de noche como una estrella muy brillante que se mueve sin parpadear. Cruza el cielo en pocos minutos, a unos 28.000 kilómetros por hora, y da una vuelta a la Tierra en unos 90 minutos. Hay una web de la NASA que avisa de cuándo pasa."
+   },
+   {
+    "clip": "arctic ice polar landscape",
+    "emoji": "🧊",
+    "titulo": "Un solo amanecer",
+    "texto": "En el Polo Norte hay un solo amanecer y un solo atardecer al año.",
+    "voz": "Número 3: en el Polo Norte solo amanece una vez al año. El Sol sale hacia el 21 de marzo y no se pone hasta el 21 de septiembre. Después llega la oscuridad, que dura hasta principios de marzo. Es como un único día y una única noche, de unos seis meses cada uno. Allí, el reloj no dice si es de día."
+   },
+   {
+    "clip": "starry night universe",
+    "emoji": "🔭",
+    "titulo": "Noche con estrellas",
+    "texto": "¿Por qué es de noche con tantas estrellas? Por la edad del universo.",
+    "voz": "Número 2: ¿por qué es de noche si hay tantísimas estrellas? Parece una pregunta tonta, pero desconcertó a los científicos durante siglos. Se llama la paradoja de Olbers. La clave es que las estrellas no brillan para siempre y el universo tiene una edad limitada. Entre ellas quedan huecos oscuros, y parte de su luz aún no ha llegado hasta nosotros."
+   },
+   {
+    "clip": "bioluminescent water night",
+    "emoji": "🌊",
+    "titulo": "Agua que brilla",
+    "texto": "En una bahía de Puerto Rico el agua brilla de noche al moverla.",
+    "voz": "Número 1: en una bahía de Puerto Rico, el agua brilla de noche. Si mueves la mano, deja una estela de luz azul verdosa. La culpa la tienen unos seres diminutos, de una sola célula, que se encienden cuando algo los agita. En cada litro de agua hay muchísimos. El libro Guinness la nombró la bahía más brillante del mundo. ¡Es como nadar entre estrellas!"
+   }
+  ],
+  "outro": {
+   "texto": [
+    "¿Cuál es tu favorita?",
+    "Comenta el número y suscríbete"
+   ],
+   "voz": "¿Qué curiosidad de la noche te ha sorprendido más? Escribe su número en los comentarios y suscríbete para descubrir datos nuevos cada día."
+  },
+  "miniatura": {
+   "colores": [
+    "#5B21B6",
+    "#F97316"
+   ],
+   "composicion": "emoji-izquierda",
+   "emoji": "🌙",
+   "etiqueta": "TOP 10",
+   "texto": "¿POR QUÉ HAY NOCHE?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#0D9488",
+     "#FACC15"
+    ],
+    "composicion": "emoji-derecha",
+    "emoji": "🌌",
+    "etiqueta": "#1 TE SORPRENDE",
+    "texto": "¿NOCHES DE MESES?"
+   },
+   {
+    "colores": [
+     "#DB2777",
+     "#2563EB"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "🦉",
+    "etiqueta": "¿REAL?",
+    "texto": "LA NOCHE ES RARA"
+   }
+  ],
+  "titulo": "10 cosas de la noche que parecen inventadas 🌙",
+  "descripcion": "Diez cosas de la noche que parecen inventadas: una flor de una noche, gatos con ojos espejo, auroras verdes, la noche de la Luna, el Polo Norte y un mar que brilla. ¿Cuál es tu favorita?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:20 #10 Flor de una noche\n0:43 #9 Ojos espejo\n1:06 #8 Cabeza giratoria\n1:32 #7 Luces verdes\n1:58 #6 Noche de 14 días\n2:21 #5 Cielo sin Vía Láctea\n2:45 #4 Nave a la vista\n3:08 #3 Un solo amanecer\n3:30 #2 Noche con estrellas\n3:55 #1 Agua que brilla\n4:21 Final\n\n#noche #curiosidades #ciencia #datoscuriosos",
+  "tags": [
+   "curiosidades de la noche",
+   "cosas de la noche",
+   "la noche más larga",
+   "solsticio de invierno",
+   "superluna",
+   "auroras",
+   "top 10",
+   "datos curiosos"
+  ],
+  "primer_comentario": "¿Qué número te ha sorprendido más? Escríbelo 👇"
+ }
+}
