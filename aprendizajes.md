@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-19
+- Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **15/12** (mismas cifras: lechuza #37 103, Géminis 73, mono narigudo #40 47, largo de dinosaurios 39; el día de Egipto entre 0 y 12). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 17/12 (la pregunta visual sobre algo que puedes ver es lo único que despega; las efemérides no tiran más; la vof no mejora con el título).
+- Tendencia frente a no tendencia: aún sin datos de la nieve (17/12) ni de superpoderes (18/12); de momento ningún nicho de tendencia rinde más que un tema normal con pregunta visual.
+- Qué se cambia hoy: nicho de **cielo que la gente va a mirar** (superluna de Nochebuena + noche más larga), que es pregunta visual sobre algo que verás tú; vuelve el cielo tras la Luna nueva (904). La vof #48 lleva la **pregunta del gancho como título** («¿Una superluna provoca terremotos?») con la variante de serie delante en `prueba_titulo`. Idea nueva: #1 del vídeo largo en **Latinoamérica** (bahía bioluminiscente de Puerto Rico).
+- Verificación: el plan (Irene, nota 8) y además esta mañana: superluna del 24/12 a las 2:28 (Star Walk, Que.es, N+), USGS (sin relación entre superlunas y terremotos grandes; explicación «Los sismólogos no ven relación»). **El #1 del plan (vencejo, 10 meses volando) ya fue el #1 del largo de aves del 23/11** → cambiado por Mosquito Bay (PBS NOVA, Guinness: la bahía bioluminiscente más brillante); intro y descripción ajustadas. Tarsero: «más de 180 grados» → «hasta 180 grados» (ADW). Voz final «¿Lo sabías? ¡Sígueme!» no cabía (tarsero, Luna Fría) → «¡Suscríbete!».
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balance anual de búsquedas, economía, política) → se mantiene el plan. Tendencia por vídeo: 11 h tarsero #45 (relacionado: animal nocturno), 14 h vof #48 mitos de la superluna (tendencia), 16 h vídeo largo 10 cosas de la noche (tendencia), 17 h Luna Fría (tendencia), 20 h anzuelo del largo (tendencia).
+- Créditos ElevenLabs: 91 % (196.070) antes de renderizar, 90 % (194.098) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:30 con miniatura aceptada), todos con voz y primer comentario.
+
 ## 2026-12-18
 - Métricas: llegan datos hasta el **15/12** (solo 5 vídeos nuevos, el día de Egipto): hipopótamo #41 12, tumba de Luxor 3, vof #44 2, largo de Egipto 0, anzuelo 1. Siguen sumando los anteriores (mono narigudo #40 47, Géminis 73, lechuza #37 103). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 17/12 (la pregunta visual sobre algo que puedes ver es lo único que despega; las efemérides no tiran más; la vof no mejora con el título).
 - Tendencia frente a no tendencia: el nicho de noticia (Egipto) se ha hundido igual que el de calendario (Día del Mono): de momento ninguna tendencia rinde más que un tema normal con pregunta visual.
