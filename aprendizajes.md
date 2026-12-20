@@ -3,6 +3,17 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-20
+- Métricas: llegan datos hasta el **17/12** (10 vídeos nuevos del 16 y 17/12). Arriba los animales **muy conocidos**: mono narigudo #40 sube a 53, búho nival #42 25; Lewisuchus 12 (8 s de 15,2: ~53 % de retención, la mejor del bloque). La vof de las posadas #45 (título sin la serie delante) hace 7 con 8 s de 16,4 (~49 %), la mejor vof en días; la de la nieve #46 (pregunta del gancho como título) 0. El día de la nieve se hunde entero: vof 0, vídeo largo 0, anzuelo 4, liebre #43 4. El largo de dinosaurios sigue siendo el mejor largo (41 y 33 s de media).
+- Tendencia frente a no tendencia: el nicho de tiempo/nieve (17/12) no rindió nada; lo que tira es el animal conocido y los dinosaurios, con o sin tendencia.
+- Conclusiones: (1) animal muy conocido > animal raro (mono narigudo, búho nival frente a liebre, hipopótamo 12). (2) Los nichos de calendario/tiempo no atraen por sí solos. (3) Dinosaurios siguen siendo el mejor tema de vídeo largo.
+- Qué se cambia hoy: animal **muy conocido** (murciélago) con gancho de número; la vof #49 usa en pantalla la pregunta visual «¿HIBERNAN TODOS LOS OSOS?» en vez de «¿Aciertas los mitos…?» (título con la serie delante; la pregunta en `prueba_titulo`). Idea nueva: «3 datos» sobre **algo que puedes comprobar tú hoy** (tu sombra a mediodía) y nicho para **Latinoamérica** (verano en el sur, Ushuaia y Quito). Para el próximo vídeo largo: proponer a la oficina volver a dinosaurios o animales conocidos si la tendencia no es fuerte.
+- Verificación: el plan (Irene, nota 8) y además esta mañana: NPS (corazón de 200-300 a 10 lpm al hibernar), longevidad de 41 años del murciélago de Brandt, altura del Sol en Madrid por cálculo (90 − 40,4 ∓ 23,44 → 26° y 73°; sombra 1/tan 26° ≈ 2,0). Quitado «más ligero que una moneda grande» de la descripción (dudoso, Irene lo marcó). Revelación de la vof «¡Falso! Solo hembras preñadas.» no cabía → «¡Falso! Solo las madres.».
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balance anual de búsquedas, Lotería de Navidad, política) → se mantiene el plan. Tendencia por vídeo: 11 h murciélago #46 (relacionado: hibernación), 14 h vof #49 mitos de la hibernación (tendencia: invierno), 17 h tu sombra del solsticio (tendencia), 20 h verano en el sur (segundo nicho). Sin vídeo largo (45 días desde el 5/11, impar).
+- Créditos ElevenLabs: 90 % (194.098) antes de renderizar, 90 % (193.856) después; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-19
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **15/12** (mismas cifras: lechuza #37 103, Géminis 73, mono narigudo #40 47, largo de dinosaurios 39; el día de Egipto entre 0 y 12). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 17/12 (la pregunta visual sobre algo que puedes ver es lo único que despega; las efemérides no tiran más; la vof no mejora con el título).
 - Tendencia frente a no tendencia: aún sin datos de la nieve (17/12) ni de superpoderes (18/12); de momento ningún nicho de tendencia rinde más que un tema normal con pregunta visual.
