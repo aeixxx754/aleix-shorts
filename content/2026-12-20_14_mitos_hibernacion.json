@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de la hibernación (tendencia: empieza el invierno)",
+ "formato": "vof",
+ "episodio": 49,
+ "hook_emoji": "🐻",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 20/12/2026: llegada del invierno (solsticio el lunes 21/12); 2.º nicho: el verano del hemisferio sur · plan del 20/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "snow forest winter",
+  "brown bear walking snow",
+  "bear in forest",
+  "marmot on rock",
+  "winter mountains snow"
+ ],
+ "cat": "PETS_ANIMALS",
+ "prueba_titulo": "¿Hibernan todos los osos? Mitos del invierno 🐻",
+ "es": {
+  "hook": [
+   "¿HIBERNAN TODOS LOS OSOS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "❄️",
+    "Los osos polares hibernan todo el invierno",
+    false,
+    "Solo las hembras preñadas, para parir"
+   ],
+   [
+    "🐻",
+    "Un oso negro pasa 100 días sin comer ni beber",
+    true,
+    "Recicla el agua y casi no hace pis"
+   ],
+   [
+    "🐿️",
+    "La marmota duerme de un tirón todo el invierno",
+    false,
+    "Se despierta varias veces"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Duermen todo el invierno?",
+   [
+    "Los osos polares hibernan.",
+    "¡Falso! Solo las madres."
+   ],
+   [
+    "Un oso, 100 días sin comer.",
+    "¡Verdadero! Tampoco bebe."
+   ],
+   [
+    "La marmota duerme de un tirón.",
+    "¡Falso! Despierta a ratos."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #49: mitos de la hibernación 🐻",
+  "descripcion": "Osos y marmotas: ¿cuántos mitos de la hibernación aciertas? 🐻\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #hibernación #VerdaderoOFalso",
+  "tags": [
+   "mitos de la hibernación",
+   "osos polares",
+   "oso negro",
+   "marmotas",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}

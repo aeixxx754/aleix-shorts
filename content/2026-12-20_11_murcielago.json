@@ -1,0 +1,65 @@
+{
+ "tema": "El murciélago (relacionado con la tendencia: hiberna en invierno)",
+ "formato": "datos",
+ "serie": "Animales increíbles",
+ "episodio": 46,
+ "hook_emoji": "🦇",
+ "estilo_gancho": "numero",
+ "tendencia": "Tendencia del 20/12/2026: llegada del invierno (solsticio el lunes 21/12); 2.º nicho: el verano del hemisferio sur · plan del 20/12/2026 (relacionado: hibernación)",
+ "primer_comentario": "Comenta 🦇 si lo sabías",
+ "clips": [
+  "bat flying night",
+  "bat hanging cave",
+  "bat close up",
+  "bat wings",
+  "night sky stars"
+ ],
+ "cat": "PETS_ANIMALS",
+ "es": {
+  "hook": [
+   "¿8 GRAMOS Y 41 AÑOS?",
+   "el murciélago"
+  ],
+  "facts": [
+   [
+    "⚖️",
+    "Pesa hasta 8 gramos",
+    "¡Y VIVIÓ 41 AÑOS!",
+    "el murciélago de Brandt, todo un récord"
+   ],
+   [
+    "❤️",
+    "Hibernando, su corazón",
+    "¡10 LATIDOS!",
+    "por minuto, en vez de 200 o 300"
+   ],
+   [
+    "🦇",
+    "Es el único mamífero",
+    "¡QUE VUELA!",
+    "de verdad: los demás solo planean"
+   ]
+  ],
+  "outro": [
+   "¿Cuál no sabías?",
+   "Comenta SÍ si lo sabías"
+  ],
+  "voz": [
+   "¿8 gramos, 41 años?",
+   "Pesa hasta 8 gramos y vivió 41 años.",
+   "Hibernando, su corazón late unas 10 veces por minuto.",
+   "Es el único mamífero que vuela de verdad.",
+   "¡Suscríbete!"
+  ],
+  "titulo": "Animales increíbles #46: el murciélago 🦇",
+  "descripcion": "Un murciélago de solo unos gramos puede vivir 41 años, y al hibernar su corazón casi se para. 🦇\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #murciélagos #animales",
+  "tags": [
+   "murciélago",
+   "murciélago que vive 41 años",
+   "hibernación de animales",
+   "único mamífero que vuela",
+   "animales increíbles",
+   "curiosidades de animales"
+  ]
+ }
+}
