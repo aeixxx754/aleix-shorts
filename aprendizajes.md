@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-21
+- Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **17/12** (mismas cifras: mono narigudo #40 53, búho nival #42 25, Lewisuchus 12; el día de la nieve entre 0 y 4). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 20/12 (animal muy conocido > animal raro; los nichos de calendario/tiempo no atraen solos; dinosaurios, el mejor vídeo largo).
+- Tendencia frente a no tendencia: aún sin datos del 18 al 20/12 (superpoderes, superluna/noche, hibernación).
+- Qué se cambia hoy: animal **muy conocido** (lobo gris #47) con gancho de misterio («¿CADA LOBO TIENE SU PROPIA VOZ?»). La vof #50 lleva la serie delante en el título y la pregunta visual («¿Un cometa cruza el cielo en segundos?») en `prueba_titulo` y en pantalla. Idea nueva: vídeo largo de **cometas** (cielo que la gente va a mirar: Úrsidas el 22/12). Si el de cometas tampoco rinde, el próximo largo vuelve a dinosaurios o animales conocidos.
+- Verificación: el plan (Irene, nota 8) y además esta mañana: el mito 1 de la vof («los cometas son bolas de fuego», hielo y polvo) **repetía la composición del núcleo ya dicha el 16/11** → cambiado por «un cometa cruza el cielo en segundos» (FALSO: se ve semanas casi en el mismo sitio; OpenStax Astronomy). Pánico de 1910: píldoras, máscaras de gas y «paraguas anticometa» (Guinness, Science History Institute, Sky at Night). 3I/ATLAS a >200.000 km/h (NASA). Úrsidas: remate «¡EL 22 A LAS 23 H!» se partía → «¡EL 22!» y la hora en el cierre. Final del largo: «Comenta su número» (el botón ya pide suscribirse).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balance anual de búsquedas, Lotería de Navidad, política) → se mantiene el plan. Tendencia por vídeo: 11 h lobo gris #47 (segundo nicho: animales de invierno), 14 h vof #50 mitos de los cometas (tendencia), 16 h vídeo largo 10 cosas de los cometas (tendencia, 4:39), 17 h Úrsidas (tendencia), 20 h anzuelo del largo (tendencia).
+- Créditos ElevenLabs: 90 % (193.778) antes de renderizar, 89 % (191.842) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:39 con miniatura aceptada), todos con voz y primer comentario.
+
 ## 2026-12-20
 - Métricas: llegan datos hasta el **17/12** (10 vídeos nuevos del 16 y 17/12). Arriba los animales **muy conocidos**: mono narigudo #40 sube a 53, búho nival #42 25; Lewisuchus 12 (8 s de 15,2: ~53 % de retención, la mejor del bloque). La vof de las posadas #45 (título sin la serie delante) hace 7 con 8 s de 16,4 (~49 %), la mejor vof en días; la de la nieve #46 (pregunta del gancho como título) 0. El día de la nieve se hunde entero: vof 0, vídeo largo 0, anzuelo 4, liebre #43 4. El largo de dinosaurios sigue siendo el mejor largo (41 y 33 s de media).
 - Tendencia frente a no tendencia: el nicho de tiempo/nieve (17/12) no rindió nada; lo que tira es el animal conocido y los dinosaurios, con o sin tendencia.
