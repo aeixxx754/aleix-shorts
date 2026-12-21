@@ -1,0 +1,73 @@
+{
+ "tema": "Mitos de los cometas (tendencia: Úrsidas y cielo de invierno)",
+ "formato": "vof",
+ "episodio": 50,
+ "hook_emoji": "☄️",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 21/12/2026: Úrsidas (máximo el 22/12) y cometas; 2.º nicho: animales de invierno · plan del 21/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "comet night sky",
+  "comet tail stars",
+  "starry night sky",
+  "asteroid space",
+  "galaxy stars"
+ ],
+ "cat": "SCIENCE_TECHNOLOGY",
+ "prueba_titulo": "¿Un cometa cruza el cielo en segundos? ☄️",
+ "es": {
+  "hook": [
+   "¿UN COMETA PASA EN SEGUNDOS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "⏱️",
+    "Un cometa cruza el cielo en unos segundos",
+    false,
+    "Se ve semanas casi en el mismo sitio"
+   ],
+   [
+    "☄️",
+    "Un cometa puede tener dos colas",
+    true,
+    "Una de polvo y otra de gas"
+   ],
+   [
+    "🪨",
+    "Cometa y asteroide son lo mismo",
+    false,
+    "Cometa: hielo. Asteroide: roca y metal"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Aciertas estos mitos?",
+   [
+    "Un cometa pasa en segundos.",
+    "¡Falso! Dura semanas."
+   ],
+   [
+    "Un cometa puede tener dos colas.",
+    "¡Verdadero! Polvo y gas."
+   ],
+   [
+    "Cometa y asteroide, lo mismo.",
+    "¡Falso! Hielo y roca."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #50: mitos de los cometas ☄️",
+  "descripcion": "¿Un cometa cruza el cielo en segundos? Tres mitos de los cometas. ☄️\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #cometas #VerdaderoOFalso",
+  "tags": [
+   "mitos de los cometas",
+   "cometas",
+   "verdadero o falso",
+   "curiosidades del espacio",
+   "sabías que"
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "tipo": "largo",
+ "tema": "10 cosas de los cometas que parecen inventadas",
+ "hook_emoji": "☄️",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "tendencia": "Tendencia del 21/12/2026: Úrsidas (máximo el 22/12) y cometas; 2.º nicho: animales de invierno · plan del 21/12/2026",
+ "es": {
+  "intro": {
+   "clip": "comet night sky",
+   "emoji": "☄️",
+   "texto": [
+    "10 COSAS DE LOS COMETAS",
+    "¿cuál no sabías?"
+   ],
+   "voz": "Los cometas llevan miles de años mirándonos desde el cielo, y esta semana las Úrsidas, una lluvia de estrellas, nos los recuerdan. Hoy te cuento diez cosas de los cometas que parecen inventadas. Hay cometas que vienen de otra estrella y uno que se acercó al Sol y sobrevivió. Quédate hasta el final, porque el número uno te sorprenderá."
+  },
+  "items": [
+   {
+    "emoji": "☄️",
+    "titulo": "La palabra «cometa»",
+    "texto": "«Cometa» significa «con cabellera» en griego.",
+    "voz": "Número 10: la palabra cometa viene del griego «kometes», que significa «con cabellera». Los antiguos griegos miraban al cielo y veían una estrella con una larga melena de luz. Aristóteles ya hablaba de ellos hace más de dos mil años. Hoy sabemos que esa melena no es pelo, sino polvo y gas que brillan con el Sol. Pero el nombre se quedó para siempre.",
+    "clip": "comet night sky"
+   },
+   {
+    "emoji": "🌌",
+    "titulo": "Dos colas distintas",
+    "texto": "Un cometa puede tener una cola de polvo y otra de gas.",
+    "voz": "Número 9: un cometa puede tener dos colas a la vez. Una es de polvo, clara y un poco curvada. La otra es de gas, recta y de color azulado. La luz del Sol empuja el polvo y el viento solar arrastra el gas. Es como ver dos banderas ondeando de forma distinta con el mismo viento.",
+    "clip": "comet tail stars"
+   },
+   {
+    "emoji": "🌠",
+    "titulo": "Estrellas fugaces",
+    "texto": "Las lluvias de estrellas son restos de cometas.",
+    "voz": "Número 8: las estrellas fugaces son restos de cometas. Cada vez que un cometa pasa cerca del Sol, deja un rastro de polvo por el camino. Cuando la Tierra cruza ese rastro, los granitos arden en el cielo. Las Perseidas de agosto vienen del cometa Swift-Tuttle. Así que, cuando pides un deseo a una estrella fugaz, estás viendo un trocito de cometa.",
+    "clip": "meteor shower night sky"
+   },
+   {
+    "emoji": "⚫",
+    "titulo": "Negro como el carbón",
+    "texto": "El núcleo del Halley refleja solo entre el 2 y el 4 % de la luz.",
+    "voz": "Número 7: el núcleo del cometa Halley es casi tan oscuro como el carbón. En 1986 la sonda Giotto, de la Agencia Espacial Europea, pasó muy cerca de él. Descubrió que apenas refleja entre el 2 y el 4 por ciento de la luz. Lo que brilla en el cielo no es el núcleo, sino el polvo y el gas que suelta.",
+    "clip": "dark rock texture"
+   },
+   {
+    "emoji": "👀",
+    "titulo": "Récord a simple vista",
+    "texto": "El Hale-Bopp se vio sin telescopio más de 18 meses.",
+    "voz": "Número 6: el cometa Hale-Bopp se vio a simple vista durante más de 18 meses, un récord. Apareció en 1997 y fue tan brillante que muchísima gente lo miró sin telescopio. El récord anterior eran unos nueve meses. Es decir, estuvo en el cielo el doble de tiempo que cualquier cometa visto con los ojos.",
+    "clip": "starry night sky"
+   },
+   {
+    "emoji": "🚀",
+    "titulo": "De otra estrella",
+    "texto": "El 3I/ATLAS es un cometa que llegó de fuera del Sistema Solar.",
+    "voz": "Número 5: hay cometas que vienen de otra estrella. En 2025 se descubrió el 3I/ATLAS, el tercer objeto interestelar que conocemos. Llegó desde fuera del Sistema Solar, pasó de largo y no volverá. Viaja a más de 200.000 kilómetros por hora. Los científicos lo observaron con telescopios y sondas para saber de qué está hecho. Es un visitante de otro lugar de la galaxia.",
+    "clip": "galaxy stars"
+   },
+   {
+    "emoji": "🔥",
+    "titulo": "Sobrevivió al Sol",
+    "texto": "El Lovejoy pasó por la corona del Sol en 2011 y siguió.",
+    "voz": "Número 4: en diciembre de 2011 el cometa Lovejoy se acercó al Sol y no se rompió. Pasó a unos 140.000 kilómetros de su superficie, dentro de la atmósfera exterior del Sol, que supera el millón de grados. Muchos cometas que se acercan tanto no sobreviven. Este salió por el otro lado, con su cola, y los telescopios de la NASA lo grabaron en vídeo.",
+    "clip": "sun solar flare"
+   },
+   {
+    "emoji": "🪐",
+    "titulo": "Choque con Júpiter",
+    "texto": "En 1994 un cometa chocó con Júpiter en unos 21 trozos.",
+    "voz": "Número 3: en julio de 1994, un cometa chocó contra Júpiter. Se llamaba Shoemaker-Levy 9 y antes se había partido en unos 21 trozos. Los pedazos fueron cayendo uno tras otro durante seis días. Fue la primera vez que vimos chocar dos objetos del Sistema Solar. Los impactos dejaron en Júpiter manchas oscuras, algunas tan grandes como la Tierra.",
+    "clip": "jupiter planet"
+   },
+   {
+    "emoji": "🧬",
+    "titulo": "Polvo con ingredientes",
+    "texto": "Stardust trajo polvo de un cometa con glicina, ingrediente de la vida.",
+    "voz": "Número 2: una sonda trajo a la Tierra polvo de un cometa. Se llamaba Stardust, visitó el cometa Wild 2 y atrapó granitos con un material muy ligero. En 2006 volvió con ellos en una cápsula. Al estudiarlos se encontró glicina, un componente básico de la vida. Quizá los cometas llevaron esos ingredientes a la Tierra.",
+    "clip": "space satellite earth"
+   },
+   {
+    "emoji": "💊",
+    "titulo": "Píldoras anticometa",
+    "texto": "En 1910 la Tierra cruzó la cola del Halley y no pasó nada.",
+    "voz": "Número 1: en 1910 la Tierra atravesó la cola del cometa Halley. ¿Y qué pasó? Nada. La cola es tan fina que casi es un vacío, y ni se notó. Pero antes mucha gente se asustó y compró píldoras anticometa para protegerse. Hubo hasta paraguas anticometa. Hoy nos parece una locura, pero aquel miedo al cielo era muy real.",
+    "clip": "comet night sky"
+   }
+  ],
+  "outro": {
+   "clip": "starry night sky",
+   "texto": [
+    "¿Cuál es tu favorito?",
+    "Comenta su número"
+   ],
+   "voz": "¿Cuál es tu número favorito? Cuéntamelo en los comentarios y suscríbete para descubrir más curiosidades cada día."
+  },
+  "miniatura": {
+   "colores": [
+    "#0891B2",
+    "#F97316"
+   ],
+   "composicion": "emoji-derecha",
+   "emoji": "☄️",
+   "etiqueta": "TOP 10",
+   "texto": "¿DE OTRA ESTRELLA?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#DC2626",
+     "#FACC15"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "🌠",
+    "etiqueta": "¿REAL?",
+    "texto": "VISITANTES DEL CIELO"
+   },
+   {
+    "colores": [
+     "#16A34A",
+     "#1E3A8A"
+    ],
+    "composicion": "emoji-izquierda",
+    "emoji": "🌌",
+    "etiqueta": "",
+    "texto": "¿NEGRO COMO CARBÓN?"
+   }
+  ],
+  "titulo": "10 cosas de los cometas que parecen inventadas ☄️",
+  "descripcion": "Diez cosas de los cometas que parecen inventadas: de dónde viene su nombre, cometas con dos colas, uno que viene de otra estrella, otro que sobrevivió al Sol y un choque con Júpiter. ¿Cuál es tu favorita?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:22 #10 La palabra «cometa»\n0:48 #9 Dos colas distintas\n1:09 #8 Estrellas fugaces\n1:34 #7 Negro como el carbón\n1:58 #6 Récord a simple vista\n2:22 #5 De otra estrella\n2:50 #4 Sobrevivió al Sol\n3:15 #3 Choque con Júpiter\n3:42 #2 Polvo con ingredientes\n4:06 #1 Píldoras anticometa\n4:31 Final\n\n#cometas #espacio #curiosidades #datoscuriosos",
+  "tags": [
+   "cometas",
+   "10 cosas de los cometas",
+   "curiosidades del espacio",
+   "cometa Halley",
+   "lluvia de estrellas",
+   "Úrsidas",
+   "datos curiosos",
+   "top 10",
+   "astronomía"
+  ],
+  "primer_comentario": "¿Cuál es tu número favorito? Comenta del 1 al 10 👇"
+ }
+}
