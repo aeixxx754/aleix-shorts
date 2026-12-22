@@ -3,6 +3,17 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-22
+- Métricas: llegan datos hasta el **19/12** y hay un **salto grande de alcance**: gecko #44 869 reproducciones, adelanto del largo de la noche 760, Luna Fría 736, tarsero #45 662, dunas que cantan 228 (antes, lo normal eran 5-60). La retención baja algo con el alcance (3-6 s de 15,2: 20-40 %). Las **vof** del 17, 18 y 19/12 siguen en **0** (y los vídeos largos 0-3, aunque el de la noche retiene 48 s): la serie vof no despega haga lo que haga con el título.
+- Tendencia frente a no tendencia: el nicho del **cielo que vas a mirar** (Luna Fría, adelanto de la noche) y los **animales** (con relación suave a la tendencia) son lo que ha explotado; el nicho de noticia/tiempo (nieve, Egipto) no.
+- Conclusiones: (1) animal conocido o muy curioso + gancho de pregunta sigue siendo lo mejor; (2) cielo/Navidad visible funciona; (3) la vof no funciona: si sigue en 0 tres días más, proponer a la oficina cambiar su formato (p. ej. una sola pregunta con la respuesta al final) o su hora.
+- Qué se cambia hoy: oso pardo #48 con gancho de número; estrella Polar (cielo de las Úrsidas) a las 17 h. La vof #51 lleva en pantalla la pregunta visual «¿FROTAR NIEVE CALIENTA LAS MANOS?». Idea nueva: **villancicos** (música + Navidad) a las 20 h.
+- Verificación (además del plan de Irene, nota 8): el mito «pierdes el calor por la cabeza» **ya salió en la vof #10 (11/11)** → cambiado por «frotar nieve en las manos heladas las calienta» (FALSO, Mayo Clinic, CDC). El tema de las 20 h (termómetro) **repetía dos datos del largo del frío del 7/12** (Celsius al revés y −89,2 °C en Vostok) → cambiado por villancicos (Smithsonian, Guinness, UNESCO Austria). Polaris: puesto 47-50 según la fuente → «hacia el puesto 48»; 430 años luz (Hipparcos ~433). Final de voz «¿Lo sabías? ¡Sígueme!» → «¡Suscríbete!» (no cabe).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (Lotería de Navidad, que no es apta; política) → se mantiene el nicho del plan. Tendencia por vídeo: 11 h oso pardo #48 (relacionado: la Osa), 14 h vof #51 mitos del frío (invierno), 17 h estrella Polar (Úrsidas), 20 h villancicos (Navidad). Sin vídeo largo (47 días desde el 5/11, impar).
+- Créditos ElevenLabs: 89 % (191.842) antes de renderizar, 89 % (191.549) después; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-21
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **17/12** (mismas cifras: mono narigudo #40 53, búho nival #42 25, Lewisuchus 12; el día de la nieve entre 0 y 4). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 20/12 (animal muy conocido > animal raro; los nichos de calendario/tiempo no atraen solos; dinosaurios, el mejor vídeo largo).
 - Tendencia frente a no tendencia: aún sin datos del 18 al 20/12 (superpoderes, superluna/noche, hibernación).
