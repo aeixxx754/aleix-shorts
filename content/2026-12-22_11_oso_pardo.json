@@ -1,0 +1,65 @@
+{
+ "tema": "El oso pardo (relacionado con la tendencia: Úrsidas, la lluvia de la Osa)",
+ "formato": "datos",
+ "serie": "Animales increíbles",
+ "episodio": 48,
+ "hook_emoji": "🐻",
+ "estilo_gancho": "numero",
+ "tendencia": "Tendencia del 22/12/2026: cielo de invierno y Úrsidas (máximo el 22/12); 2.º nicho: frío y Navidad · plan del 22/12/2026 (relacionado: la Osa)",
+ "primer_comentario": "Comenta 🐻 si lo sabías",
+ "clips": [
+  "brown bear",
+  "grizzly bear river",
+  "bear walking forest",
+  "bear eating",
+  "bear claws close up"
+ ],
+ "cat": "PETS_ANIMALS",
+ "es": {
+  "hook": [
+   "¿UN OSO QUE COME 20.000 KCAL?",
+   "el oso pardo"
+  ],
+  "facts": [
+   [
+    "🍓",
+    "Antes de hibernar come",
+    "¡20.000 KCAL!",
+    "al día, para engordar"
+   ],
+   [
+    "💨",
+    "Pese a su tamaño corre",
+    "¡A 50 KM/H!",
+    "y aún más en distancias cortas"
+   ],
+   [
+    "🐾",
+    "Sus garras pueden medir",
+    "¡15 CENTÍMETROS!",
+    "las más largas; de media, 4,5 cm"
+   ]
+  ],
+  "outro": [
+   "¿Cuál no sabías?",
+   "Comenta SÍ si lo sabías"
+  ],
+  "voz": [
+   "¿20.000 calorías? ¡Un oso!",
+   "Antes de hibernar, come 20.000 calorías al día.",
+   "Y corre a más de 50 kilómetros por hora.",
+   "Sus garras miden hasta 15 centímetros.",
+   "¡Suscríbete!"
+  ],
+  "titulo": "Animales increíbles #48: el oso pardo 🐻",
+  "descripcion": "El oso pardo llega a comer unas 20.000 kcal al día antes de hibernar. 🐻\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #osopardo #animales",
+  "tags": [
+   "oso pardo",
+   "oso que come 20.000 calorías",
+   "animales increíbles",
+   "curiosidades de animales",
+   "datos curiosos",
+   "sabías que"
+  ]
+ }
+}

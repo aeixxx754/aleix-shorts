@@ -1,0 +1,73 @@
+{
+ "tema": "Mitos del frío (tendencia: invierno y Navidad)",
+ "formato": "vof",
+ "episodio": 51,
+ "hook_emoji": "❄️",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 22/12/2026: cielo de invierno y Úrsidas (máximo el 22/12); 2.º nicho: frío y Navidad · plan del 22/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "winter snow forest",
+  "snow hands",
+  "frozen lake",
+  "hot chocolate steam",
+  "cold breath winter"
+ ],
+ "cat": "SCIENCE_TECHNOLOGY",
+ "prueba_titulo": "¿Frotar nieve calienta las manos? ❄️",
+ "es": {
+  "hook": [
+   "¿FROTAR NIEVE CALIENTA LAS MANOS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🧤",
+    "Frotar con nieve las manos heladas las calienta",
+    false,
+    "Las daña más: se templan con agua tibia"
+   ],
+   [
+    "🥃",
+    "El alcohol te quita el frío",
+    false,
+    "Parece que calienta, pero pierdes calor"
+   ],
+   [
+    "🥶",
+    "Tiritar sirve para entrar en calor",
+    true,
+    "Los músculos al temblar generan calor"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Aciertas estos mitos?",
+   [
+    "Frotar nieve calienta las manos.",
+    "¡Falso! Las daña más."
+   ],
+   [
+    "El alcohol quita el frío.",
+    "¡Falso! Pierdes calor."
+   ],
+   [
+    "Tiritar calienta el cuerpo.",
+    "¡Verdadero! Genera calor."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #51: mitos del frío ❄️",
+  "descripcion": "¿Frotar nieve calienta las manos heladas? Tres mitos del frío. ❄️\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #invierno #VerdaderoOFalso",
+  "tags": [
+   "mitos del frío",
+   "frotar nieve en las manos",
+   "verdadero o falso",
+   "curiosidades del invierno",
+   "sabías que"
+  ]
+ }
+}
