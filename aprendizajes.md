@@ -3,6 +3,16 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-23
+- Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **19/12** (mismas cifras: gecko #44 869, adelanto de la noche 760, Luna Fría 736, tarsero #45 662; vof del 17-19/12 en 0; largos 0-3). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 22/12 (animal conocido o curioso + pregunta; cielo/Navidad visible funciona; la vof no despega).
+- Tendencia frente a no tendencia: sin datos nuevos; lo último medido sigue diciendo que «cielo que vas a mirar» + animales rinden y la noticia/tiempo no.
+- Qué se cambia hoy: petirrojo #49 (ave de Navidad) con gancho `pregunta-tu`; la vof #52 lleva en pantalla y en el título la pregunta visual «¿ES MORTAL LA FLOR DE NOCHEBUENA?» con la serie delante (en `prueba_titulo` la versión del plan). Mareas de la superluna (cielo que vas a mirar mañana) a las 17 h. Vof: segundo día de los tres de margen antes de proponer cambiar el formato.
+- Verificación: el plan (Irene, nota 8) y además esta mañana: escobas de Noruega (tradición muy documentada en medios, no en fuentes académicas: se cuenta como «según la tradición»), tarta de Navidad en Japón (Smithsonian, Atlas Obscura), misas en patines de Caracas (Latin Post 2013; en 2026 no hay noticias de cortes de calle → la voz pasa a pasado: «se cortaban calles»). Voz del gancho de las mareas «¿Marea de 16 metros?» no cabía → «¿Mareas gigantes?». Finales «¿Lo sabías? ¡Sígueme!» → «¡Suscríbete!» (no cabe).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balances anuales, Lotería de Navidad, política) → se mantiene el plan. Tendencia por vídeo: 11 h petirrojo #49 (relacionado: Navidad), 14 h vof #52 mitos de plantas navideñas (tendencia), 16 h vídeo largo 10 tradiciones de Navidad (tendencia, 4:27), 17 h mareas de la superluna (2.º nicho), 20 h anzuelo del largo (tendencia). Día de vídeo largo (48 días desde el 5/11).
+- Créditos ElevenLabs: 89 % (191.549) antes de renderizar, 88 % (189.587) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:27 con miniatura aceptada), todos con voz y primer comentario.
+
 ## 2026-12-22
 - Métricas: llegan datos hasta el **19/12** y hay un **salto grande de alcance**: gecko #44 869 reproducciones, adelanto del largo de la noche 760, Luna Fría 736, tarsero #45 662, dunas que cantan 228 (antes, lo normal eran 5-60). La retención baja algo con el alcance (3-6 s de 15,2: 20-40 %). Las **vof** del 17, 18 y 19/12 siguen en **0** (y los vídeos largos 0-3, aunque el de la noche retiene 48 s): la serie vof no despega haga lo que haga con el título.
 - Tendencia frente a no tendencia: el nicho del **cielo que vas a mirar** (Luna Fría, adelanto de la noche) y los **animales** (con relación suave a la tendencia) son lo que ha explotado; el nicho de noticia/tiempo (nieve, Egipto) no.
