@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos y peligros de las plantas y el árbol de Navidad (tendencia: Navidad)",
+ "formato": "vof",
+ "episodio": 52,
+ "hook_emoji": "🎄",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 23/12/2026: Nochebuena y Navidad por el mundo; 2.º nicho: la superluna del 24/12 · plan del 23/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "christmas tree lights",
+  "poinsettia plant",
+  "mistletoe branch",
+  "christmas tree close up",
+  "christmas ornaments"
+ ],
+ "cat": "EDUCATION",
+ "prueba_titulo": "¿Verdadero o falso? #52: peligros de Navidad 🎄",
+ "es": {
+  "hook": [
+   "¿ES MORTAL LA FLOR DE NOCHEBUENA?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🌺",
+    "La flor de Nochebuena es mortal",
+    false,
+    "Como mucho molesta al estómago"
+   ],
+   [
+    "🌿",
+    "Las bayas del muérdago son tóxicas",
+    true,
+    "Sientan mal: lejos de niños y mascotas"
+   ],
+   [
+    "🎄",
+    "Una aspirina en el agua conserva el abeto",
+    false,
+    "Basta agua limpia y que nunca falte"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Peligros en Navidad?",
+   [
+    "La flor de Nochebuena es mortal.",
+    "¡Falso! Solo molesta."
+   ],
+   [
+    "Las bayas del muérdago son tóxicas.",
+    "¡Verdadero! Cuidado."
+   ],
+   [
+    "Aspirina mantiene fresco el abeto.",
+    "¡Falso! Solo agua."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #52: ¿es mortal la flor de Nochebuena? 🎄",
+  "descripcion": "¿Verdadero o falso? #52: tres mitos y peligros de la Navidad. 🎄\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #Navidad #VerdaderoOFalso",
+  "tags": [
+   "mitos de Navidad",
+   "flor de Nochebuena",
+   "muérdago",
+   "verdadero o falso",
+   "curiosidades de Navidad",
+   "sabías que"
+  ]
+ }
+}

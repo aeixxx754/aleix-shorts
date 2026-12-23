@@ -1,0 +1,143 @@
+{
+ "tipo": "largo",
+ "tema": "10 tradiciones de Navidad del mundo que parecen inventadas",
+ "hook_emoji": "🎄",
+ "cat": "EDUCATION",
+ "tendencia": "Tendencia del 23/12/2026: Nochebuena y Navidad por el mundo; 2.º nicho: la superluna del 24/12 · plan del 23/12/2026",
+ "es": {
+  "intro": {
+   "clip": "christmas lights night",
+   "emoji": "🎄",
+   "texto": [
+    "10 TRADICIONES DE NAVIDAD",
+    "¿cuál no conocías?"
+   ],
+   "voz": "La Navidad se celebra en todo el mundo, pero no siempre como tú la conoces. Hoy te cuento diez tradiciones de Navidad que parecen inventadas, desde ir a misa en patines hasta un tronco que reparte regalos. Hay una que llegó a estar prohibida. Quédate hasta el final, porque el número uno te llevará muy lejos de casa."
+  },
+  "items": [
+   {
+    "emoji": "🍰",
+    "titulo": "Tarta de nata en Japón",
+    "texto": "En Japón se cena tarta de nata y fresas en Navidad.",
+    "voz": "Número 10: en Japón la Navidad no se celebra con turrón ni con pavo, sino con tarta. Es una tarta esponjosa de nata y fresas, y se come en la cena del 24 de diciembre. Lo curioso es que la Navidad no es fiesta en Japón, pero esta tarta se ha vuelto tan popular que muchísimas familias la compran. ¡Dulce y muy navideña!",
+    "clip": "strawberry cake"
+   },
+   {
+    "emoji": "🍽️",
+    "titulo": "Doce platos sin carne",
+    "texto": "En Polonia, 12 platos sin carne y un cubierto extra.",
+    "voz": "Número 9: en Polonia la cena de Nochebuena se llama Wigilia y empieza cuando sale la primera estrella. Tiene doce platos, y ninguno lleva carne. Además, ponen un cubierto de más en la mesa por si llega un invitado inesperado. Es una forma preciosa de decir que en Navidad siempre hay sitio para uno más.",
+    "clip": "dinner table candles"
+   },
+   {
+    "emoji": "🧹",
+    "titulo": "Escobas escondidas",
+    "texto": "En Noruega se esconden las escobas en Nochebuena.",
+    "voz": "Número 8: en Noruega, en Nochebuena, hay familias que esconden las escobas de la casa. Según la tradición, esa noche las brujas y los espíritus salen a buscar una escoba para volar, y así no encuentran ninguna. Es una costumbre muy antigua que algunas familias todavía mantienen. Menos mal que la aspiradora no vuela, ¿verdad?",
+    "clip": "broom"
+   },
+   {
+    "emoji": "🪵",
+    "titulo": "El tronco que da regalos",
+    "texto": "En Cataluña, un tronco con cara reparte regalos.",
+    "voz": "Número 7: en Cataluña existe el Tió de Nadal, un tronco con cara sonriente y una manta encima. Durante las semanas antes de Navidad, los niños lo «dan de comer» cada día. En Nochebuena lo golpean con palos mientras cantan una canción, y el tronco «suelta» regalos y dulces. Es como una piñata, pero con un tronco que parece vivo.",
+    "clip": "log fireplace"
+   },
+   {
+    "emoji": "🌺",
+    "titulo": "Árbol de Navidad rojo",
+    "texto": "En Nueva Zelanda, su árbol de Navidad florece rojo.",
+    "voz": "Número 6: en Nueva Zelanda la Navidad llega en pleno verano, y allí tienen un árbol de Navidad natural. Se llama pōhutukawa, y en diciembre se llena de flores rojas. No hace falta decorarlo: el propio árbol ya lleva el color de la fiesta. Mientras en España hace frío, allí mucha gente celebra la Navidad en la playa.",
+    "clip": "red flowers tree"
+   },
+   {
+    "emoji": "🛼",
+    "titulo": "Misa en patines",
+    "texto": "En Caracas hay quien va a misa en patines al amanecer.",
+    "voz": "Número 5: en Caracas, la capital de Venezuela, existe una costumbre muy especial: ir a misa en patines. Son las misas de aguinaldo, que se celebran de madrugada del 16 al 24 de diciembre. En algunos barrios se cortaban calles al tráfico para que las familias pudieran rodar hasta la iglesia. Imagina despertarte antes del amanecer, ponerte los patines y deslizarte por la ciudad.",
+    "clip": "city night lights"
+   },
+   {
+    "emoji": "📅",
+    "titulo": "Navidad el 7 de enero",
+    "texto": "En Etiopía, la Navidad es el 7 de enero.",
+    "voz": "Número 4: en Etiopía la Navidad no se celebra el 25 de diciembre, sino el 7 de enero. Allí se llama Ganna y sigue el calendario de la Iglesia ortodoxa etíope. Ese día muchas personas visten de blanco y van a la iglesia. No es que lleguen tarde a la fiesta: es que su calendario es distinto.",
+    "clip": "ethiopia landscape"
+   },
+   {
+    "emoji": "🐂",
+    "titulo": "El primer belén",
+    "texto": "El primer belén se montó en 1223 con animales de verdad.",
+    "voz": "Número 3: el primer belén de la historia se montó en 1223, en Greccio, un pueblo de Italia. Lo organizó san Francisco de Asís, que quiso que la gente viera cómo fue el nacimiento de Jesús. Llevó un buey y un asno de verdad, y puso paja junto a un pesebre. Todo empezó con una cueva y dos animales.",
+    "clip": "nativity scene"
+   },
+   {
+    "emoji": "🚫",
+    "titulo": "Navidad prohibida",
+    "texto": "En 1659 Massachusetts prohibió celebrar la Navidad.",
+    "voz": "Número 2: ¿te imaginas que celebrar la Navidad fuera ilegal? En 1659, la colonia de Massachusetts, donde está Boston, la prohibió. Quien la celebrara pagaba una multa de cinco chelines. Los puritanos pensaban que era una fiesta demasiado ruidosa y poco religiosa. La prohibición duró hasta 1681, es decir, más de veinte años sin Navidad.",
+    "clip": "old town winter street"
+   },
+   {
+    "emoji": "🌕",
+    "titulo": "Navidad en la Luna",
+    "texto": "En Nochebuena de 1968, el Apolo 8 dio la vuelta a la Luna.",
+    "voz": "Número 1: en Nochebuena de 1968, tres astronautas del Apolo 8 fueron los primeros humanos en dar la vuelta a la Luna. Aquella noche, desde la órbita lunar, enviaron un mensaje a la Tierra y leyeron el comienzo del Génesis. Muchísima gente los escuchó en todo el mundo. Celebraron la Nochebuena a unos 380.000 kilómetros de casa, ¡y mirando la Tierra desde allí!",
+    "clip": "moon earth space"
+   }
+  ],
+  "outro": {
+   "clip": "christmas tree lights",
+   "texto": [
+    "¿Cuál es tu favorita?",
+    "Comenta su número"
+   ],
+   "voz": "¿Cuál es tu número favorito? Cuéntamelo en los comentarios y suscríbete para más curiosidades, ¡y feliz Navidad!"
+  },
+  "miniatura": {
+   "colores": [
+    "#B91C1C",
+    "#15803D"
+   ],
+   "composicion": "emoji-centro",
+   "emoji": "🎄",
+   "etiqueta": "TOP 10",
+   "texto": "NAVIDAD AL REVÉS"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#7C3AED",
+     "#F59E0B"
+    ],
+    "composicion": "emoji-izquierda",
+    "emoji": "🛼",
+    "etiqueta": "¿REAL?",
+    "texto": "¿PATINES A MISA?"
+   },
+   {
+    "colores": [
+     "#0891B2",
+     "#F97316"
+    ],
+    "composicion": "emoji-derecha",
+    "emoji": "🚫",
+    "etiqueta": "#1 TE SORPRENDE",
+    "texto": "¿PROHIBIDA EN BOSTON?"
+   }
+  ],
+  "titulo": "10 tradiciones de Navidad del mundo que parecen inventadas 🎄",
+  "descripcion": "Diez tradiciones de Navidad del mundo que parecen inventadas: tarta de nata en Japón, escobas escondidas en Noruega, el Tió de Nadal, misas en patines en Caracas, una Navidad prohibida y una Nochebuena junto a la Luna. ¿Cuál es tu favorita?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:21 #10 Tarta de nata en Japón\n0:44 #9 Doce platos sin carne\n1:05 #8 Escobas escondidas\n1:29 #7 El tronco que da regalos\n1:53 #6 Árbol de Navidad rojo\n2:15 #5 Misa en patines\n2:43 #4 Navidad el 7 de enero\n3:03 #3 El primer belén\n3:26 #2 Navidad prohibida\n3:52 #1 Navidad en la Luna\n4:19 Final\n\n#Navidad #tradiciones #curiosidades #datoscuriosos",
+  "tags": [
+   "tradiciones de Navidad",
+   "Navidad en el mundo",
+   "curiosidades de Navidad",
+   "10 tradiciones",
+   "Nochebuena",
+   "Apolo 8",
+   "datos curiosos",
+   "top 10"
+  ],
+  "primer_comentario": "¿Cuál es tu número favorito? Comenta del 1 al 10 👇"
+ }
+}
