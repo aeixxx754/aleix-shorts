@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos del marisco de Nochebuena (tendencia: Navidad)",
+ "formato": "vof",
+ "episodio": 53,
+ "hook_emoji": "🦞",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 24/12/2026: superluna Fría de Nochebuena y Navidad por el mundo · plan del 24/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "lobster close up",
+  "shrimp close up",
+  "crab on sand",
+  "oyster shell close up",
+  "ocean waves"
+ ],
+ "cat": "EDUCATION",
+ "prueba_titulo": "¿Es roja una langosta viva? 3 mitos del marisco 🦞",
+ "es": {
+  "hook": [
+   "¿ES ROJA UNA LANGOSTA VIVA?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🦞",
+    "Las langostas vivas son rojas",
+    false,
+    "Son pardas o verdosas: el calor las enrojece"
+   ],
+   [
+    "🦐",
+    "Una gamba es pariente de los insectos",
+    true,
+    "Los insectos son un tipo de crustáceo"
+   ],
+   [
+    "🦪",
+    "Una ostra puede cambiar de sexo",
+    true,
+    "A menudo, y hasta más de una vez"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Sabes de marisco?",
+   [
+    "Las langostas vivas son rojas.",
+    "¡Falso! Son pardas."
+   ],
+   [
+    "Una gamba es pariente del insecto.",
+    "¡Verdadero! Son parientes."
+   ],
+   [
+    "Una ostra cambia de sexo.",
+    "¡Verdadero! Varias veces."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #53: ¿es roja una langosta viva? 🦞",
+  "descripcion": "¿Verdadero o falso? #53: tres mitos del marisco de Nochebuena. ¿Cuántos aciertas? 🦞\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #marisco #Navidad",
+  "tags": [
+   "mitos del marisco",
+   "langosta roja",
+   "insectos y crustáceos",
+   "ostras",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}
