@@ -3,6 +3,18 @@
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
 
+## 2026-12-24
+- Métricas: llegan datos hasta el **21/12** (8 Shorts nuevos del 20 y 21/12). Arriba: **verano en el sur 1.057**, **Úrsidas 970**, lobo gris #47 732, sombra del solsticio 411, anzuelo de cometas 370, murciélago #46 255. Abajo: **vof #49 3 y #50 1**, largo de cometas 0. Retención 4-7 s de 15,2 s (~30-45 %), algo mejor que la semana pasada.
+- Tendencia frente a no tendencia: lo que rinde es el **evento de calendario que la gente vive ese día** (Úrsidas, verano/Navidad en el sur, sombra del solsticio): 400-1.050. El animal conocido con relación suave aguanta 250-730. La vof de tendencia sigue en 0-3.
+- Conclusiones: (1) «3 datos» sobre algo que pasa hoy/esta noche es lo mejor del canal. (2) Animal muy conocido sigue funcionando. (3) **La vof lleva 4 episodios seguidos (#47-#50) en 0-3**: se acaba el margen de 3 días → propuesta a la oficina en el tablón: cambiar su formato (una sola pregunta con la respuesta al final, o pregunta visual con 2 opciones) o su hora. (4) Los vídeos largos siguen en 0.
+- Qué se cambia hoy: la luz de la Luna (superluna de esta noche) y Kiribati (dónde empieza la Navidad), los dos «evento que vives hoy». Burro #50 (animal muy conocido, belén) con gancho de misterio. Vof #53 con pregunta visual en pantalla y título («¿es roja una langosta viva?»); la versión sin serie en `prueba_titulo`.
+- Verificación: el plan (Irene, nota 8) y además esta mañana: NASA Moonlight (1/10 frente a 3/10, sombras nítidas), Manchester/Mental Floss/Live Science (crustacianina y astaxantina), Chesapeake Bay Foundation (ostras), Wikipedia/WorldAtlas (Kiritimati UTC+14, primer lugar habitado en el día nuevo), Discover Wildlife/Countryfile (orejas para soltar calor, rebuzno individual, ~6.000 años). Voz del gancho del burro «¿Orejas enormes? ¿Para qué?» no cabía → «¿Para qué esas orejas?». Kiribati: «13 horas antes que aquí» → «que a España» (también lo ve Latinoamérica). Finales «¡Sígueme!» → «¡Suscríbete!» de entrada.
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (Lotería, frío récord de Nochebuena, política) → se mantiene el plan. Tendencia por vídeo: burro #50 (relacionado: belén), vof #53 mitos del marisco (Navidad), luz de la Luna (superluna, tendencia principal), Kiribati (2.º nicho: Navidad por el mundo). Sin vídeo largo (49 días desde el 5/11, impar).
+- **Incidencia**: la ejecución se cortó tras renderizar (reinicio del proceso) y se retomó a las 18:35; las 11, 14 y 17 h ya habían pasado → reprogramados a 19:30 (Luna, cuadra con la superluna), 20:15 (Kiribati), 21:00 (burro #50) y 21:45 (vof #53). Comparar con cuidado: horas no habituales.
+- Créditos ElevenLabs: 88 % (189.587) antes de renderizar, 88 % (189.234) después; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-23
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **19/12** (mismas cifras: gecko #44 869, adelanto de la noche 760, Luna Fría 736, tarsero #45 662; vof del 17-19/12 en 0; largos 0-3). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 22/12 (animal conocido o curioso + pregunta; cielo/Navidad visible funciona; la vof no despega).
 - Tendencia frente a no tendencia: sin datos nuevos; lo último medido sigue diciendo que «cielo que vas a mirar» + animales rinden y la noticia/tiempo no.
