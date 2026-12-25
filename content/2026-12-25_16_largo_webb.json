@@ -1,0 +1,143 @@
+{
+ "tipo": "largo",
+ "tema": "10 cosas del telescopio espacial Webb que parecen inventadas (5 años de su lanzamiento, el día de Navidad)",
+ "hook_emoji": "🔭",
+ "cat": "SCIENCE_TECHNOLOGY",
+ "tendencia": "Tendencia del 25/12/2026: Navidad y 5 años del lanzamiento del telescopio Webb (25/12/2021) · plan del 25/12/2026",
+ "es": {
+  "intro": {
+   "clip": "stars galaxy night sky",
+   "emoji": "🔭",
+   "texto": [
+    "10 COSAS DEL TELESCOPIO WEBB",
+    "¿cuál no conocías?"
+   ],
+   "voz": "Hoy es Navidad, y hace justo cinco años un cohete lanzó al espacio el telescopio Webb, el ojo más potente que hemos puesto en el cielo. Te cuento diez cosas suyas que parecen inventadas, pero son ciertas. Hay una sobre un grano de arena que te va a dejar sin palabras. Quédate hasta el número uno."
+  },
+  "items": [
+   {
+    "emoji": "🚀",
+    "titulo": "Despegó en Navidad",
+    "texto": "Lanzado el 25 de diciembre de 2021.",
+    "voz": "Número 10: despegó el día de Navidad. El 25 de diciembre de 2021, un cohete salió de la Guayana Francesa con el Webb plegado en la punta, como un origami gigante. Tardó un mes en llegar a su destino y abrirse. Fue el mejor regalo de Navidad para los astrónomos, y hoy cumple cinco años trabajando en el espacio.",
+    "clip": "rocket launch"
+   },
+   {
+    "emoji": "☄️",
+    "titulo": "Golpes de polvo cósmico",
+    "texto": "Varios impactos de micrometeoroides.",
+    "voz": "Número 9: le caen granitos de polvo del espacio. Son diminutos, pero viajan a una velocidad enorme, y el Webb ya ha recibido varios impactos. Uno, en mayo de 2022, fue mayor de lo que esperaban los ingenieros. Aun así, el telescopio sigue funcionando por encima de lo que se le exigía. Es como un coche que aguanta una granizada y sigue corriendo.",
+    "clip": "space dust stars"
+   },
+   {
+    "emoji": "⛽",
+    "titulo": "Combustible para 20 años",
+    "texto": "Le queda gasolina para unos 20 años.",
+    "voz": "Número 8: tiene combustible para unos 20 años. Los ingenieros creían que le duraría diez, pero el lanzamiento salió tan preciso que gastó muy poco en corregir el rumbo. Ese combustible sirve para mantenerse en su sitio, a un millón y medio de kilómetros de la Tierra. Es como hacer un viaje larguísimo y casi no tener que mover el volante.",
+    "clip": "earth from space"
+   },
+   {
+    "emoji": "🧊",
+    "titulo": "Una nevera en el espacio",
+    "texto": "Trabaja por debajo de −220 °C.",
+    "voz": "Número 7: es una nevera gigante en el espacio. Para ver el calor débil de objetos lejanos, el telescopio tiene que estar helado. Trabaja por debajo de 220 grados bajo cero, y uno de sus instrumentos, llamado MIRI, baja hasta 266 grados bajo cero. Eso está a solo siete grados del cero absoluto, el frío más extremo que existe.",
+    "clip": "ice crystals macro"
+   },
+   {
+    "emoji": "😰",
+    "titulo": "300 cosas podían fallar",
+    "texto": "Más de 300 puntos únicos de fallo.",
+    "voz": "Número 6: tenía más de 300 puntos donde algo podía salir mal. Se llaman puntos únicos de fallo: si uno fallaba, la misión entera podía perderse. Además, tenía que abrirse sola en el espacio, con cientos de piezas, a un millón y medio de kilómetros, donde nadie podía arreglarla. Y salió bien. Es como montar un mueble gigante a oscuras, sin poder pedir ayuda.",
+    "clip": "nebula space"
+   },
+   {
+    "emoji": "🎾",
+    "titulo": "Parasol como una pista",
+    "texto": "Un parasol de 5 capas, como una pista de tenis.",
+    "voz": "Número 5: su parasol es del tamaño de una pista de tenis. Tiene cinco capas, y cada una es más fina que un cabello. Su trabajo es tapar el calor del Sol y de la Tierra para que el telescopio no se caliente. Gracias a él, un lado está a unos 85 grados de calor y el otro, a unos 233 grados bajo cero.",
+    "clip": "tennis court aerial"
+   },
+   {
+    "emoji": "🪞",
+    "titulo": "Espejo de 18 piezas",
+    "texto": "Espejo de 6,5 m con 18 hexágonos.",
+    "voz": "Número 4: su espejo tiene 18 piezas con forma de hexágono. Mide 6,5 metros, tanto que no cabía entero en el cohete, así que viajó plegado y se abrió en el espacio. Recoge unas seis veces más luz que el famoso Hubble. Por eso ve galaxias tan débiles que antes eran imposibles de ver.",
+    "clip": "honeycomb pattern"
+   },
+   {
+    "emoji": "🪐",
+    "titulo": "Anillos de Neptuno",
+    "texto": "La mejor vista de sus anillos en 30 años.",
+    "voz": "Número 3: sacó la mejor foto de los anillos de Neptuno en décadas. Neptuno está tan lejos que su luz tarda unas cuatro horas en llegar. Hasta entonces, las imágenes más nítidas de sus anillos eran las de la sonda Voyager 2, en 1989. El Webb los mostró con una claridad que no se veía desde hacía más de 30 años.",
+    "clip": "planet neptune blue"
+   },
+   {
+    "emoji": "🌍",
+    "titulo": "Dióxido de carbono",
+    "texto": "Dióxido de carbono a unos 700 años luz.",
+    "voz": "Número 2: encontró dióxido de carbono en un planeta de otra estrella. Se llama WASP-39 b, está a unos 700 años luz y es un gigante gaseoso muy caliente. Fue la primera vez que se vio con claridad este gas en la atmósfera de un planeta tan lejano. Es como oler desde casa el aire de un lugar que ni siquiera podemos visitar.",
+    "clip": "exoplanet space stars"
+   },
+   {
+    "emoji": "🏖️",
+    "titulo": "Un grano de arena",
+    "texto": "Un cielo del tamaño de un grano de arena.",
+    "voz": "Número 1: una foto del tamaño de un grano de arena que esconde miles de galaxias. En 2022 se publicó su primera imagen profunda. Cubre un trozo de cielo como un grano de arena sujeto con el brazo estirado. Y en ese minúsculo punto hay miles de galaxias, algunas con luz que viajó más de 13.000 millones de años. Estás viendo el pasado del universo.",
+    "clip": "sand grains macro"
+   }
+  ],
+  "outro": {
+   "clip": "milky way night sky",
+   "texto": [
+    "¿Cuál es tu favorito?",
+    "Comenta su número"
+   ],
+   "voz": "Esos eran los diez secretos del Webb. Dime tu número favorito en los comentarios y suscríbete para más curiosidades cada día."
+  },
+  "miniatura": {
+   "colores": [
+    "#4C1D95",
+    "#F59E0B"
+   ],
+   "composicion": "emoji-derecha",
+   "emoji": "🔭",
+   "etiqueta": "TOP 10",
+   "texto": "¿ESTO ES REAL?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#0E7490",
+     "#F97316"
+    ],
+    "composicion": "emoji-izquierda",
+    "emoji": "🏖️",
+    "etiqueta": "#1 TE SORPRENDE",
+    "texto": "UN GRANO DE ARENA"
+   },
+   {
+    "colores": [
+     "#B91C1C",
+     "#1E3A8A"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "🎄",
+    "etiqueta": "EN NAVIDAD",
+    "texto": "CUMPLE 5 AÑOS"
+   }
+  ],
+  "titulo": "10 cosas del telescopio Webb que parecen inventadas 🔭",
+  "descripcion": "Hoy, día de Navidad, se cumplen 5 años del lanzamiento del telescopio espacial Webb. Diez cosas suyas que parecen inventadas: despegó en Navidad, es una nevera en el espacio, su parasol es como una pista de tenis, vio los anillos de Neptuno, encontró dióxido de carbono en otro planeta y una foto del tamaño de un grano de arena. ¿Cuál es tu favorita?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:22 #10 Despegó en Navidad\n0:45 #9 Golpes de polvo cósmico\n1:11 #8 Combustible para 20 años\n1:34 #7 Una nevera en el espacio\n2:00 #6 300 cosas podían fallar\n2:28 #5 Parasol como una pista\n2:51 #4 Espejo de 18 piezas\n3:12 #3 Anillos de Neptuno\n3:35 #2 Dióxido de carbono\n3:59 #1 Un grano de arena\n4:25 Final\n\n#Navidad #telescopioWebb #espacio #curiosidades #Top10",
+  "tags": [
+   "telescopio Webb",
+   "telescopio espacial James Webb",
+   "curiosidades del espacio",
+   "Navidad 2026",
+   "datos curiosos",
+   "top 10",
+   "universo",
+   "galaxias"
+  ],
+  "primer_comentario": "¿Cuál es tu número favorito del Webb? Escríbelo aquí 👇 ¡Y feliz Navidad! 🎄"
+ }
+}

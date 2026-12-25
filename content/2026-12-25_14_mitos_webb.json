@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos del telescopio espacial Webb (tendencia: 5 años de su lanzamiento, el día de Navidad)",
+ "formato": "vof",
+ "episodio": 54,
+ "hook_emoji": "🔭",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 25/12/2026: Navidad y 5 años del lanzamiento del telescopio Webb (25/12/2021) · plan del 25/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "telescope night sky",
+  "space stars",
+  "gold texture",
+  "galaxy",
+  "night sky stars"
+ ],
+ "cat": "SCIENCE_TECHNOLOGY",
+ "prueba_titulo": "¿Orbita la Tierra el telescopio Webb? 3 mitos 🔭",
+ "es": {
+  "hook": [
+   "¿ORBITA EL WEBB LA TIERRA?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🌍",
+    "El Webb da vueltas alrededor de la Tierra",
+    false,
+    "Orbita el Sol, a 1,5 millones de km"
+   ],
+   [
+    "👀",
+    "El Webb ve una luz que tus ojos no ven",
+    true,
+    "Mira sobre todo en infrarrojo"
+   ],
+   [
+    "🪞",
+    "Los espejos del Webb son de oro macizo",
+    false,
+    "Son de berilio con una capa finísima de oro"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Sabes de telescopios?",
+   [
+    "El Webb orbita la Tierra.",
+    "¡Falso! Orbita el Sol."
+   ],
+   [
+    "Ve luz invisible.",
+    "¡Verdadero! Infrarroja."
+   ],
+   [
+    "Sus espejos son de oro macizo.",
+    "¡Falso! Solo bañados."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #54: ¿orbita el Webb la Tierra? 🔭",
+  "descripcion": "¿Verdadero o falso? #54: tres mitos del telescopio espacial Webb, que cumple 5 años. ¿Cuántos aciertas? 🔭\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #telescopioWebb #espacio",
+  "tags": [
+   "telescopio Webb",
+   "James Webb",
+   "mitos del espacio",
+   "telescopio espacial",
+   "verdadero o falso",
+   "curiosidades del espacio"
+  ]
+ }
+}
