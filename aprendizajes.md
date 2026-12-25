@@ -2,6 +2,17 @@
 
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
+## 2026-12-25
+- Métricas: llegan datos hasta el **22/12** (4 Shorts nuevos). **Villancicos 748** con 9 s de 15,2 (~59 %, la mejor retención del mes), estrella Polar 527, oso pardo #48 283 y, por fin, **una vof despega: #51 mitos del frío 256** (antes, #47-#50 en 0-3). La #51 fue la primera con la **pregunta visual en pantalla** sobre algo que vives tú («¿FROTAR NIEVE CALIENTA LAS MANOS?») y título con la serie delante.
+- Tendencia frente a no tendencia: siguen arriba los temas de **calendario que vives hoy** (Úrsidas 1.073, verano en el sur 1.061, villancicos 748); el animal conocido aguanta 250-870. Los vídeos largos siguen en 0-3.
+- Conclusiones: (1) la vof funciona cuando la portada es una pregunta concreta y visual, no «¿aciertas 3 mitos?»; (2) música/Navidad y cielo que miras siguen siendo lo mejor; (3) se aparca la propuesta de cambiar el formato de la vof hasta ver la #52 y la #53.
+- Qué se cambia hoy: la vof #54 lleva en pantalla «¿ORBITA EL WEBB LA TIERRA?» (el plan traía «¿ACIERTAS 3 MITOS DEL TELESCOPIO?») y el título con la serie delante (el del plan, en `prueba_titulo`). Idea nueva: aniversario de ciencia (5 años del Webb) como nicho de tendencia.
+- Verificación: plan de Irene (nota 8) y además esta mañana: Parks Australia (hasta 100.000 huevos); **los «~3 años escondidos en el bosque» no se confirmaron** (Wikipedia dice «los primeros años») → cambiado por «les cortan calles y tienen puentes propios» (muy documentado). NASA/Scientific American (impacto de mayo de 2022 mayor de lo modelado), JPL (MIRI <7 K, −266 °C), NASA (parasol 85 °C / −233 °C), ESA/NASA (anillos de Neptuno, los más nítidos desde Voyager 2 en 1989), NASA (COSTAR en 1993, 5 misiones 1993-2009). Voz del Hubble «gafas: espejos correctores» no cabía → «unas gafas especiales». Finales «¡Sígueme!» → «¡Suscríbete!». Título del punto #2 del largo «CO₂…» → «Dióxido de carbono» (la fuente no tiene subíndices).
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balances anuales, política) → se mantiene el plan. Tendencia por vídeo: 11 h cangrejo rojo #51 (2.º nicho: Isla de Navidad), 14 h vof #54 mitos del Webb (tendencia), 16 h vídeo largo 10 cosas del Webb (tendencia, 4:35), 17 h Hubble con gafas (tendencia), 20 h anzuelo del largo (tendencia). Día de vídeo largo (50 días desde el 5/11).
+- Créditos ElevenLabs: 88 % (189.234) antes de renderizar, 87 % (187.235) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:35 con miniatura aceptada), todos con voz y primer comentario.
+
 
 ## 2026-12-24
 - Métricas: llegan datos hasta el **21/12** (8 Shorts nuevos del 20 y 21/12). Arriba: **verano en el sur 1.057**, **Úrsidas 970**, lobo gris #47 732, sombra del solsticio 411, anzuelo de cometas 370, murciélago #46 255. Abajo: **vof #49 3 y #50 1**, largo de cometas 0. Retención 4-7 s de 15,2 s (~30-45 %), algo mejor que la semana pasada.
