@@ -2,6 +2,16 @@
 
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
+## 2026-12-26
+- Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **22/12** (mismas cifras: Úrsidas 1.073, verano en el sur 1.061, villancicos 748, lobo #47 735, estrella Polar 527, oso pardo #48 283, vof #51 256; largos 0-3). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 25/12 (calendario que vives hoy > animal conocido; la vof solo funciona con pregunta concreta y visual en pantalla).
+- Tendencia frente a no tendencia: sin datos nuevos; lo último medido sigue diciendo que el evento de calendario que la gente vive (Úrsidas, Navidad en el sur, villancicos) rinde el doble que el resto.
+- Qué se cambia hoy: la vof #55 lleva en pantalla y en el título la pregunta concreta «¿TODOS CELEBRAN EL 1 DE ENERO?» con la serie delante (el plan traía «¿ACIERTAS 3 DEL AÑO NUEVO?»; su título sin serie va en `prueba_titulo`). Idea nueva: Nochevieja con 5 días de antelación (uvas y fuegos), para ver si la tendencia «que llega» rinde como la «de hoy».
+- Verificación: el plan (Irene, nota 8) y además esta mañana: Smithsonian National Zoo (pollos gris-blancos que tardan años en ser rosas; los dos padres dan «leche» de buche, **roja** por los mismos pigmentos → el dato 2 pasa de «leche nutritiva» a «¡LECHE ROJA!»; la pata: «la investigación sugiere» → cierre con «quizá»). Año Nuevo chino 2027 el 6/2; azul del cobre; pólvora en la China Tang; uva Aledo embolsada del Vinalopó (DOP); colores por metal (manual de química). Finales «¡Sígueme!» → «¡Suscríbete!».
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balances del año, Lotería, política) → se mantiene el plan. Tendencia por vídeo: 11 h flamenco #52 (2.º nicho: el paso de los años), 14 h vof #55 mitos del Año Nuevo (tendencia), 17 h uvas de Nochevieja (tendencia), 20 h colores de los fuegos artificiales (tendencia). Sin vídeo largo (51 días desde el 5/11, impar).
+- Créditos ElevenLabs: 87 % (187.235) antes de renderizar, 87 % (186.934) después; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-25
 - Métricas: llegan datos hasta el **22/12** (4 Shorts nuevos). **Villancicos 748** con 9 s de 15,2 (~59 %, la mejor retención del mes), estrella Polar 527, oso pardo #48 283 y, por fin, **una vof despega: #51 mitos del frío 256** (antes, #47-#50 en 0-3). La #51 fue la primera con la **pregunta visual en pantalla** sobre algo que vives tú («¿FROTAR NIEVE CALIENTA LAS MANOS?») y título con la serie delante.
 - Tendencia frente a no tendencia: siguen arriba los temas de **calendario que vives hoy** (Úrsidas 1.073, verano en el sur 1.061, villancicos 748); el animal conocido aguanta 250-870. Los vídeos largos siguen en 0-3.
