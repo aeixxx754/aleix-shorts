@@ -2,6 +2,16 @@
 
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
+## 2026-12-27
+- Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **22/12** (mismas cifras: Úrsidas 1.073, verano en el sur 1.061, villancicos 748, lobo #47 735, estrella Polar 527, anzuelo de cometas 403, oso pardo #48 283, vof #51 256; largos 0). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 25/12 (calendario que vives > animal conocido; la vof solo funciona con pregunta concreta y visual en pantalla).
+- Tendencia frente a no tendencia: sin datos nuevos; lo último medido sigue diciendo que el evento de calendario que la gente vive rinde el doble que el resto.
+- Qué se cambia hoy: la vof #56 lleva en pantalla y en el título la pregunta concreta «¿UN SEGUNDO EXTRA EN NOCHEVIEJA?» con la serie delante (el plan traía «¿ACIERTAS 3 DE NOCHEVIEJA?»; su título sin serie va en `prueba_titulo`). Idea nueva: lluvia de estrellas con una semana de antelación (Cuadrántidas, máximo el 4/1) para ver si el «cielo que vas a mirar» funciona sin ser esa misma noche.
+- Verificación: el plan (Irene, nota 8) y además esta mañana: ornitorrinco (AMNH, PBS, Wikipedia: ojos, oídos y nariz cerrados al bucear, sin estómago, leche por poros de la piel), Cuadrántidas (máximo el 4/1 entre ~3:30 y 5:47 UTC según la fuente → solo «madrugada del 4»), calendario de cebolla rumano (Romania Insider, Atlas Obscura). Cerditos de Alemania: la voz ahora dice por qué (cerditos de mazapán, «tener cerdo» = tener suerte). Voz de las Cuadrántidas «La inventaron en 1795; en 1922 la quitaron.» no cabía → «Nació en 1795 y la borraron en 1922.». Finales «¡Sígueme!» → «¡Suscríbete!». Final del largo «Comenta su número».
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (Lotería, política, balances del año) → se mantiene el plan. Tendencia por vídeo: 11 h ornitorrinco #53 (sin relación: animal llamativo), 14 h vof #56 mitos de Nochevieja (tendencia), 16 h vídeo largo 10 tradiciones de Año Nuevo (tendencia, 4:28), 17 h Cuadrántidas 2027 (2.º nicho), 20 h anzuelo del largo (tendencia). Día de vídeo largo (52 días desde el 5/11).
+- Créditos ElevenLabs: 87 % (186.839) antes de renderizar, 86 % (184.822) después; se renuevan el 2027-01-02.
+- Programados 5 de 5 (4 Shorts + vídeo largo de 4:28 con miniatura aceptada), todos con voz y primer comentario.
+
 ## 2026-12-26
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **22/12** (mismas cifras: Úrsidas 1.073, verano en el sur 1.061, villancicos 748, lobo #47 735, estrella Polar 527, oso pardo #48 283, vof #51 256; largos 0-3). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 25/12 (calendario que vives hoy > animal conocido; la vof solo funciona con pregunta concreta y visual en pantalla).
 - Tendencia frente a no tendencia: sin datos nuevos; lo último medido sigue diciendo que el evento de calendario que la gente vive (Úrsidas, Navidad en el sur, villancicos) rinde el doble que el resto.
