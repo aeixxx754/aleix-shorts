@@ -1,0 +1,143 @@
+{
+ "tipo": "largo",
+ "tema": "10 tradiciones de Año Nuevo que parecen inventadas (tendencia: Nochevieja)",
+ "hook_emoji": "🎆",
+ "cat": "EDUCATION",
+ "tendencia": "Tendencia del 27/12/2026: fin de año y Nochevieja (tradiciones, calendario y tiempo); 2.º nicho: Cuadrántidas 2027 · plan del 27/12/2026",
+ "es": {
+  "intro": {
+   "clip": "new year fireworks",
+   "emoji": "🎆",
+   "texto": [
+    "10 TRADICIONES DE AÑO NUEVO",
+    "¿cuál no conocías?"
+   ],
+   "voz": "En pocos días acaba el año, y en España tomamos doce uvas. Pero en otros países se hacen cosas muy distintas. Hoy te cuento diez tradiciones de Año Nuevo que parecen inventadas, pero son reales. Quédate hasta el final, porque el número uno te va a dejar con la boca abierta."
+  },
+  "items": [
+   {
+    "emoji": "🐷",
+    "titulo": "Cerditos de la suerte",
+    "texto": "En Alemania, el cerdo trae buena fortuna.",
+    "voz": "Número 10: en Alemania, la suerte tiene forma de cerdito. En Año Nuevo se regalan figuritas de cerdo, muchas veces de mazapán, para desear un buen año. Allí el cerdo es un símbolo de buena fortuna, y hasta se dice «tener cerdo» para decir que has tenido suerte. Piensa en una hucha con forma de cerdito: es la misma idea, convertida en amuleto.",
+    "clip": "piggy bank"
+   },
+   {
+    "emoji": "🧅",
+    "titulo": "Cebolla en la puerta",
+    "texto": "En Grecia cuelgan una cebolla en la puerta.",
+    "voz": "Número 9: en Grecia cuelgan una cebolla en la puerta de casa. La ponen el 31 de diciembre, y el 1 de enero se la pasan suavemente por la cabeza a los niños. La cebolla simboliza crecimiento y renovación, así que es como un deseo para que crezcan mucho durante el año. Una verdura que sirve de amuleto: ¡y no hace falta cocinarla!",
+    "clip": "onion close up"
+   },
+   {
+    "emoji": "🥣",
+    "titulo": "Lentejas de la suerte",
+    "texto": "En Italia, las lentejas parecen monedas.",
+    "voz": "Número 8: en Italia, el año empieza con un plato de lentejas. Se comen en la cena de Nochevieja o justo después de la medianoche. ¿Por qué? Porque las lentejas se parecen a pequeñas monedas. Según la tradición, cuantas más comas, más abundancia te espera durante el año que empieza. Es la receta perfecta para quien sueña con una hucha bien llena.",
+    "clip": "lentils close up"
+   },
+   {
+    "emoji": "🥶",
+    "titulo": "Chapuzón en agua helada",
+    "texto": "El 1 de enero, un chapuzón para renacer.",
+    "voz": "Número 7: el 1 de enero, algunas personas se meten en agua helada. En el norte de Europa y en Norteamérica se celebra el llamado salto del oso polar: un chapuzón muy breve, a menudo en un evento organizado, con la intención de renacer. Es una forma de empezar el año con un buen susto de frío. Un estreno muy fresco.",
+    "clip": "frozen lake winter"
+   },
+   {
+    "emoji": "🧅",
+    "titulo": "El calendario de cebolla",
+    "texto": "En Rumanía, doce capas de cebolla predicen el tiempo.",
+    "voz": "Número 6: en Rumanía, una cebolla hace de calendario del tiempo. Se colocan doce trozos o capas de cebolla, a veces con un poco de sal, una por cada mes. Se dejan fuera durante la noche de Año Nuevo, y al día siguiente se mira cuánta humedad tiene cada una. Según la tradición, eso anuncia el tiempo que hará en ese mes.",
+    "clip": "onion layers"
+   },
+   {
+    "emoji": "🍊",
+    "titulo": "Doce frutas redondas",
+    "texto": "En Filipinas, doce frutas redondas, una por mes.",
+    "voz": "Número 5: en Filipinas, la mesa de Año Nuevo se llena de frutas redondas. Se suelen poner doce, una por cada mes del año, y todas tienen que ser redondas. Se cree que traen abundancia y un año feliz. Imagina una mesa llena de naranjas, uvas, manzanas y melones, y todas con una misión: asegurar que el año que llega sea muy dulce.",
+    "clip": "round fruits bowl"
+   },
+   {
+    "emoji": "🧳",
+    "titulo": "Maleta vacía",
+    "texto": "En Colombia salen a pasear con una maleta vacía.",
+    "voz": "Número 4: en Colombia, a medianoche hay quien sale a dar la vuelta a la manzana con una maleta vacía. Parece un plan muy raro, pero tiene su lógica: con la maleta se llama a los viajes, para que el nuevo año venga lleno de aventuras. Eso sí, a veces vuelven a casa sin haber ido a ninguna parte. ¡Pero con muchas ganas de viajar!",
+    "clip": "suitcase travel"
+   },
+   {
+    "emoji": "🔔",
+    "titulo": "108 campanadas",
+    "texto": "En Japón suenan 108 campanadas a medianoche.",
+    "voz": "Número 3: en Japón, la medianoche suena 108 veces. Los templos budistas tocan sus campanas 108 veces, una detrás de otra, justo al empezar el año. Cada golpe simboliza una pasión humana que se purifica para empezar limpio. Aquí tomamos doce uvas con doce campanadas. Allí, ¡nueve veces más campanadas y ninguna uva!",
+    "clip": "temple bell japan"
+   },
+   {
+    "emoji": "🌊",
+    "titulo": "Siete olas",
+    "texto": "En Brasil se saltan siete olas con un deseo.",
+    "voz": "Número 2: en Brasil se saltan siete olas. A medianoche, muchas personas van a la playa vestidas de blanco, el color de la paz. Saltan siete olas y, con cada una, piden un deseo. Después lanzan flores al mar. Imagina empezar el año chapoteando entre las olas con siete deseos en la cabeza. ¡Mucho más divertido que una lista de propósitos!",
+    "clip": "ocean waves beach"
+   },
+   {
+    "emoji": "🍽️",
+    "titulo": "Puerta de platos rotos",
+    "texto": "En Dinamarca, los platos rotos traen buena suerte.",
+    "voz": "Número 1: en Dinamarca, la suerte se mide en platos rotos. En Nochevieja, la gente rompe platos usados delante de la puerta de familiares y amigos. Cuantos más trozos se acumulen, mejor se supone que será el año en amistades. Mientras aquí abrir la puerta y encontrar un desastre sería un susto, allí es una gran noticia. ¡Y un motivo para sonreír!",
+    "clip": "broken plates"
+   }
+  ],
+  "outro": {
+   "clip": "night sky stars",
+   "texto": [
+    "¿Cuál es tu favorita?",
+    "Comenta su número"
+   ],
+   "voz": "¿Qué tradición te ha sorprendido más? Escribe su número en los comentarios, suscríbete y feliz Año Nuevo."
+  },
+  "miniatura": {
+   "colores": [
+    "#1D4ED8",
+    "#FACC15"
+   ],
+   "composicion": "emoji-izquierda",
+   "emoji": "🎆",
+   "etiqueta": "TOP 10",
+   "texto": "¿Y SI NO HAY UVAS?"
+  },
+  "miniatura_alternativas": [
+   {
+    "colores": [
+     "#BE123C",
+     "#F97316"
+    ],
+    "composicion": "emoji-centro",
+    "emoji": "🧳",
+    "etiqueta": "¿REAL?",
+    "texto": "TRADICIONES RARAS"
+   },
+   {
+    "colores": [
+     "#7C3AED",
+     "#10B981"
+    ],
+    "composicion": "emoji-derecha",
+    "emoji": "🔔",
+    "etiqueta": "#1 TE SORPRENDE",
+    "texto": "¿108 CAMPANADAS?"
+   }
+  ],
+  "titulo": "10 tradiciones de Año Nuevo que parecen inventadas 🎆",
+  "descripcion": "Diez tradiciones de Año Nuevo que parecen inventadas: cerditos de la suerte, cebollas, lentejas, frutas redondas, una maleta vacía, 108 campanadas, siete olas y mucho más. ¿Cuál es tu favorita?\nSuscríbete para datos nuevos cada día\n\n0:00 Intro\n0:19 #10 Cerditos de la suerte\n0:45 #9 Cebolla en la puerta\n1:08 #8 Lentejas de la suerte\n1:33 #7 Chapuzón en agua helada\n1:55 #6 El calendario de cebolla\n2:19 #5 Doce frutas redondas\n2:44 #4 Maleta vacía\n3:06 #3 108 campanadas\n3:31 #2 Siete olas\n3:56 #1 Puerta de platos rotos\n4:20 Final\n\n#AñoNuevo #Nochevieja #tradiciones #curiosidades #Top10",
+  "tags": [
+   "tradiciones de Año Nuevo",
+   "Nochevieja en el mundo",
+   "curiosidades de Nochevieja",
+   "tradiciones del mundo",
+   "costumbres de Año Nuevo",
+   "Año Nuevo 2027",
+   "datos curiosos",
+   "top 10"
+  ],
+  "primer_comentario": "¿Qué tradición probarías? Escribe el número 👇🎆"
+ }
+}
