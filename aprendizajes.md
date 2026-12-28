@@ -2,6 +2,16 @@
 
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
+## 2026-12-28
+- Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **22/12** (mismas cifras: Úrsidas 1.073, villancicos 748, lobo #47 735, estrella Polar 527, anzuelo de cometas 403, oso pardo #48 283, vof #51 256; largo de cometas 0). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 25/12 (calendario que vives > animal conocido; la vof solo funciona con pregunta concreta y visual en pantalla).
+- Tendencia frente a no tendencia: sin datos nuevos; lo último medido sigue diciendo que el evento de calendario que la gente vive rinde el doble que el resto. Hoy se prueba un evento de calendario «de bromas» (Inocentes), no de cielo ni de Navidad.
+- Qué se cambia hoy: la vof #57 lleva en pantalla y en el título la pregunta concreta y visual «¿EL ELEFANTE BEBE CON LA TROMPA?» con la serie delante (el plan traía «¿CAES EN ESTOS 3 ENGAÑOS?»; su título va en `prueba_titulo`). Idea nueva: ilusiones del cerebro (magenta, sacadas, postimágenes) con gancho de número «3 BROMAS DE TU CEREBRO».
+- Verificación: el plan (Irene, nota 8) y además esta mañana: **la Gran Muralla ya salió en la vof #2 (3/11)** → sustituida por «los elefantes beben por la trompa como con una pajita» (FALSO: la llenan y se echan el agua en la boca; Science News, Disney Animal Kingdom). También se descartaron como sustitutos el camaleón (#4) y el puercoespín (vof del 18/12), ya usados. Lemmings (ADF&G, Smithsonian, Wikipedia *White Wilderness* 1958), escorpión (EarthSky: brilla con UV, 6-12 meses sin comer, crías en la espalda), pez de abril (Connexion France, Atlas Obscura), magenta y postimágenes (Wikipedia, Frontiers 2017). Voz «Los lemmings saltan por acantilados» no cabía → «saltan al vacío»; final «¿Caíste? ¡Sígueme!» → «¡Suscríbete!». Emoji 📅 (salía «July 17») → 🎉.
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (Lotería, política, balances del año) → se mantiene el plan. Tendencia por vídeo: 11 h escorpión #54 (2.º nicho: animales; relación suave), 14 h vof #57 engaños de la naturaleza (tendencia), 17 h pez de abril (tendencia), 20 h bromas del cerebro (tendencia: engaños). Sin vídeo largo (53 días desde el 5/11, impar).
+- Créditos ElevenLabs: 86 % (184.822) antes de renderizar, 86 % (184.486) después; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-27
 - Métricas: **sin datos nuevos**: Metricool sigue trayendo solo hasta el **22/12** (mismas cifras: Úrsidas 1.073, verano en el sur 1.061, villancicos 748, lobo #47 735, estrella Polar 527, anzuelo de cometas 403, oso pardo #48 283, vof #51 256; largos 0). Menos de 10 Shorts nuevos → sin conclusiones nuevas; se mantienen las del 25/12 (calendario que vives > animal conocido; la vof solo funciona con pregunta concreta y visual en pantalla).
 - Tendencia frente a no tendencia: sin datos nuevos; lo último medido sigue diciendo que el evento de calendario que la gente vive rinde el doble que el resto.
