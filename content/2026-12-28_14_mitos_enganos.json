@@ -1,0 +1,74 @@
+{
+ "tema": "Engaños de la naturaleza: elefante, pulpo mimético y lemmings (tendencia: Día de los Inocentes)",
+ "formato": "vof",
+ "episodio": 57,
+ "hook_emoji": "🐘",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 28/12/2026: Día de los Inocentes (bromas, engaños e ilusiones); 2.º nicho: animales · plan del 28/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "elephant drinking water",
+  "elephant trunk water",
+  "octopus underwater",
+  "snowy tundra",
+  "coral reef"
+ ],
+ "cat": "PETS_ANIMALS",
+ "prueba_titulo": "¿Verdadero o falso? #57: ¿caes en estos engaños? 🎭",
+ "es": {
+  "hook": [
+   "¿EL ELEFANTE BEBE CON LA TROMPA?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🐘",
+    "Los elefantes beben por la trompa como con una pajita",
+    false,
+    "La llenan y se echan el agua en la boca"
+   ],
+   [
+    "🐙",
+    "Hay un pulpo que se disfraza de otros animales",
+    true,
+    "El pulpo mimético imita al pez león"
+   ],
+   [
+    "🐹",
+    "Los lemmings se lanzan en masa por los acantilados",
+    false,
+    "Fue un montaje de una película de 1958"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Bebe con la trompa?",
+   [
+    "El elefante bebe con la trompa.",
+    "¡Falso! Usa la boca."
+   ],
+   [
+    "Un pulpo se disfraza.",
+    "¡Verdadero! Imita a otros."
+   ],
+   [
+    "Los lemmings saltan al vacío.",
+    "¡Falso! Fue un montaje."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #57: ¿el elefante bebe con la trompa? 🐘",
+  "descripcion": "¿Verdadero o falso? #57: tres engaños de la naturaleza que casi todos nos creímos. ¿Cuántos aciertas? 🐘\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #animales #inocentadas",
+  "tags": [
+   "verdadero o falso",
+   "mitos de animales",
+   "elefante trompa",
+   "pulpo mimético",
+   "lemmings",
+   "inocentadas"
+  ]
+ }
+}
