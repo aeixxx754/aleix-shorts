@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de los Reyes Magos y el roscón (tendencia: Reyes)",
+ "formato": "vof",
+ "episodio": 58,
+ "hook_emoji": "👑",
+ "estilo_gancho": "reto",
+ "tendencia": "Tendencia del 29/12/2026: Reyes Magos y roscón (cuenta atrás al 6/1); 2.º nicho: robots (Google Trends ES) · plan del 29/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "three kings crown gold",
+  "old book pages",
+  "roman ruins",
+  "sweet bread ring",
+  "french pastry bakery"
+ ],
+ "cat": "EDUCATION",
+ "prueba_titulo": "¿Verdadero o falso? #58: mitos de los Reyes Magos 👑",
+ "es": {
+  "hook": [
+   "¿ERAN TRES LOS REYES MAGOS?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "📖",
+    "La Biblia dice que los Reyes Magos eran tres",
+    false,
+    "No dice cuántos: salió de los 3 regalos"
+   ],
+   [
+    "🫘",
+    "El haba del roscón viene de la antigua Roma",
+    true,
+    "De las Saturnales: quien la hallaba, era rey"
+   ],
+   [
+    "🍰",
+    "El roscón de Reyes se inventó en España",
+    false,
+    "Su antecedente es un dulce francés de Reyes"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Eran tres los Reyes?",
+   [
+    "La Biblia dice que eran tres.",
+    "¡Falso! No lo dice."
+   ],
+   [
+    "El haba viene de Roma.",
+    "¡Verdadero! Es romana."
+   ],
+   [
+    "El roscón nació en España.",
+    "¡Falso! Viene de Francia."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Verdadero o falso? #58: ¿eran tres los Reyes Magos? 👑",
+  "descripcion": "¿Verdadero o falso? #58: tres mitos de los Reyes Magos y el roscón. ¿Cuántos aciertas? 👑\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #ReyesMagos #roscón",
+  "tags": [
+   "mitos de los Reyes Magos",
+   "roscón de Reyes",
+   "origen del roscón",
+   "Reyes Magos",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}
