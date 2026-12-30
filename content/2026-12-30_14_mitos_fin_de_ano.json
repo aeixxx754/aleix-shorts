@@ -1,0 +1,74 @@
+{
+ "tema": "Mitos de fin de año: uvas, perihelio y solsticio (tendencia: Nochevieja)",
+ "formato": "vof",
+ "episodio": 59,
+ "hook_emoji": "🎆",
+ "estilo_gancho": "pregunta-tu",
+ "tendencia": "Tendencia del 30/12/2026: fin de año y Nochevieja (cuenta atrás al 31/12, calendario y números de 2027); 2.º nicho: Australia recibe antes el Año Nuevo · plan del 30/12/2026",
+ "primer_comentario": "¿Cuántas acertaste? Comenta 0, 1, 2 o 3 👇",
+ "clips": [
+  "grapes bowl",
+  "earth from space",
+  "sun close to earth",
+  "winter sunset",
+  "new year fireworks"
+ ],
+ "cat": "EDUCATION",
+ "prueba_titulo": "¿Verdadero o falso? #59: mitos de fin de año 🎆",
+ "es": {
+  "hook": [
+   "¿MÁS CERCA DEL SOL EN ENERO?",
+   "¿cuántos aciertas?"
+  ],
+  "facts": [
+   [
+    "🍇",
+    "Las 12 uvas son una tradición milenaria",
+    false,
+    "El testimonio más antiguo es de 1898"
+   ],
+   [
+    "🌍",
+    "La Tierra está más cerca del Sol en enero",
+    true,
+    "Hacia el 3 de enero: a 147 millones de km"
+   ],
+   [
+    "❄️",
+    "El 1 de enero coincide con el solsticio de invierno",
+    false,
+    "El solsticio cae hacia el 21 de diciembre"
+   ]
+  ],
+  "outro": [
+   "¿Cuántas acertaste?",
+   "Comenta cuántas"
+  ],
+  "voz": [
+   "¿Más cerca del Sol?",
+   [
+    "Las uvas son una tradición milenaria.",
+    "¡Falso! Es reciente."
+   ],
+   [
+    "En enero, más cerca del Sol.",
+    "¡Verdadero! Es el perihelio."
+   ],
+   [
+    "Enero empieza en el solsticio.",
+    "¡Falso! Es el 21."
+   ],
+   "¿Cuántas acertaste?"
+  ],
+  "titulo": "¿Más cerca del Sol en enero? 3 mitos de fin de año 🎆",
+  "descripcion": "¿Verdadero o falso? #59: tres mitos de fin de año, de las uvas al Sol. ¿Cuántos aciertas? 🎆\nSuscríbete para no perderte el próximo episodio\n\n#Shorts #VerdaderoOFalso #Nochevieja #AñoNuevo",
+  "tags": [
+   "mitos de fin de año",
+   "12 uvas de Nochevieja",
+   "perihelio",
+   "solsticio de invierno",
+   "verdadero o falso",
+   "sabías que"
+  ]
+ }
+}
