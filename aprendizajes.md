@@ -2,6 +2,17 @@
 
 Cada mañana se añade arriba una entrada: qué ha funcionado, qué no y qué se cambia ese día.
 
+## 2026-12-30
+- Métricas: llegan datos hasta el **27/12** (5 Shorts nuevos). Ornitorrinco #53 456 (7 s de 15,2), Cuadrántidas 251 (10 s: buena retención), anzuelo de Año Nuevo 220, largo de Año Nuevo 15; **vof #56 0**. Suben los de días anteriores: flamenco #52 747, fuegos 764, uvas 426. Menos de 10 nuevos → sin conclusiones nuevas fuertes.
+- Alerta: **la serie «¿Verdadero o falso?» lleva 4 episodios seguidos sin vistas** (#53 7, #54 0, #55 0, #56 0), aunque todos constan como publicados en Metricool; los demás Shorts del mismo día sí tienen vistas. Parece que YouTube no la reparte (¿plantilla repetida o título «¿Verdadero o falso? #N»?).
+- Tendencia frente a no tendencia: sigue igual: el calendario que la gente vive (Nochevieja, fuegos, uvas) ~400-760; animales muy conocidos ~450-830.
+- Qué se cambia hoy: **prueba de título en la vof #59 sin la serie delante** («¿Más cerca del Sol en enero? 3 mitos de fin de año»; el título con la serie va en `prueba_titulo`) y gancho concreto en pantalla «¿MÁS CERCA DEL SOL EN ENERO?». Si sigue en 0, plantear a Aleix cambiar el formato visual de la serie. Idea nueva: matemáticas (2027 primo) ligadas a la fecha.
+- Verificación: el plan (Irene, nota 8) y además esta mañana: 2027/2029 primos gemelos (t5k.org), años primos 2011, 2017, 2027, 2029 (programa), perihelio 3/1/2027 ~147,1 M km (EarthSky, timeanddate), canguro 3-8 m y ~60 km/h (NatGeo LA; otras fuentes 10 m/70 km/h descartadas), cola como apoyo (estudio 2014). Voz: «Año Nuevo coincide con el solsticio.» no cabía → «Enero empieza en el solsticio.»; «¿2027, año especial?» → «¿Un año especial?»; finales «¡Sígueme!» → «¡Suscríbete!». Emojis: 📅 → 🕰️ (salía una fecha), 👯 (personas) → ♊.
+- Clips de Pexels: **NO** (sigue faltando el secreto de red de api.pexels.com) → fondo de color.
+- Tendencias: por la mañana nada apto más fuerte (balances del año, política, lotería) → se mantiene el plan. Tendencia por vídeo: 11 h canguro #56 (2.º nicho: Australia y el Año Nuevo, relación suave), 14 h vof #59 mitos de fin de año (tendencia), 17 h 2027 primo (tendencia), 20 h calendario de 1582 (tendencia: calendario). Sin vídeo largo (55 días desde el 5/11, impar).
+- Créditos ElevenLabs: 85 % (182.376) antes de renderizar, 85 % (181.994) después; se renuevan el 2027-01-02.
+- Programados 4 de 4, todos con voz y primer comentario.
+
 ## 2026-12-29
 - Métricas: llegan datos hasta el **26/12** (13 Shorts nuevos). Arriba: **Kiribati, dónde empieza la Navidad 1.038** (17 s de media en 15,2 s: se repite en bucle, la mejor retención del canal), mareas de la superluna 860, burro #50 834, anzuelo de Navidad 789, fuegos artificiales 746, flamenco #52 742, luz de la Luna 723, **vof #52 flor de Nochebuena 611** (9 s de 16,4, ~55 %). Abajo: **todo el día del Webb (25/12) se hundió**: Hubble 86, cangrejo rojo #51 111, vof #54 0, anzuelo 0, largo 0; vof #53 7 y #55 0; uvas 384; petirrojo #49 58. Largos: 0-19.
 - Tendencia frente a no tendencia: el calendario que la gente vive (Navidad, superluna, fuegos de Nochevieja) rinde ~750-1.000; el aniversario científico (Webb) no rindió nada aunque era «tendencia» → una efeméride de ciencia no es un evento que la gente viva.
